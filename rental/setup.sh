@@ -11,8 +11,11 @@ MODELS=$WS/models
 REPO=bartowski/Meta-Llama-3.1-8B-Instruct-GGUF
 QUANTS=(Q8_0 Q6_K Q5_K_M Q4_K_M Q3_K_M)
 
-nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
+export PATH="/usr/local/cuda/bin:$PATH"   # RunPod images ship nvcc here without adding it to PATH
 command -v nvcc >/dev/null || { echo "nvcc not found: use an image with the CUDA toolkit (devel)"; exit 1; }
+mkdir -p logs
+{ nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv; nvcc --version | tail -2; } \
+  | tee logs/rental_env.txt
 
 # llama.cpp at the same release tag as the pilot
 if [ ! -x "$WS/llama.cpp/build/bin/llama-server" ]; then
@@ -21,7 +24,7 @@ if [ ! -x "$WS/llama.cpp/build/bin/llama-server" ]; then
         -DLLAMA_CURL=OFF
   cmake --build "$WS/llama.cpp/build" --target llama-server -j "$(nproc)"
 fi
-"$WS/llama.cpp/build/bin/llama-server" --version
+"$WS/llama.cpp/build/bin/llama-server" --version 2>&1 | tee -a logs/rental_env.txt
 
 # Python env for the pipeline (inference only needs requests + pyyaml)
 python3 -m venv .venv
