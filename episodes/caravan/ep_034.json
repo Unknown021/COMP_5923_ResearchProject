@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e034",
+ "title": "The Overturned Cart",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Around a bend we find a farmer's cart on its side in the ditch, turnips everywhere, and an old man sitting in the mud. I jump down to help him."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *hangs back, scanning the trees* \"Careful. Oldest ambush there is. Who sits in mud waiting, eh, friend?\"\nTobbe: *already striding past him* \"Old man is hurt. Tobbe does not care about ambush.\"\nMira: \"The axle pin has sheared clean through, which looks like a genuine accident to me, though I concede I am not an expert in roadside deception.\""
+  },
+  {
+   "role": "user",
+   "content": "The old man's ankle is swollen. I bind it with a strip of cloth while Tobbe looks over the cart."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *squats and gets his shoulder under the cart* \"Tobbe lifts. Someone push the turnips out of the way.\"\nThe cart groans upright in one heave. The old man gasps.\nBrennic: *picking up turnips* \"Seven feet of show-off. I'll gather. Don't expect thanks.\""
+  },
+  {
+   "role": "user",
+   "content": "The farmer presses a sack of turnips on us, and I tell him we'll whittle him a new axle pin before we go."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *already carving* \"Ash. Should hold to town. Not past it.\"\nMira: \"Would you tell me the name of your village, sir? Halvard's Atlas shows only empty hills here, and I do not think that is fair to the people who live in them.\"\nTobbe: *hefts the sack, humming* \"Turnip stew tonight. Tobbe is happy.\""
+  }
+ ]
+}

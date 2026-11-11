@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e105",
+ "title": "The Recruiting Sergeant",
+ "turns": [
+  {
+   "role": "user",
+   "content": "In the town square at Ferrow, a sergeant with a drum is signing up recruits for the border garrison. He takes one look at Tobbe and heads straight for him. I step in between them."
+  },
+  {
+   "role": "assistant",
+   "content": "The sergeant is a broad man with a waxed moustache, and he's holding a fistful of enlistment papers.\nBrennic: *muttering* \"Uniform. Smile. Paper. Never good.\" *louder* \"He's spoken for. Ours. Paid up.\"\nTobbe: *shifts nervously, ladle still in hand* \"Tobbe is a cook. Tobbe does not fight anymore.\""
+  },
+  {
+   "role": "user",
+   "content": "The sergeant offers a bounty of two silver and says a man that size is wasted on soup. I tell him firmly that Tobbe isn't for sale."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *steps forward and pushes up her spectacles* \"I should point out, Sergeant, that this province's garrison charter forbids enlisting any man already under contract, and I have his contract in my satchel, which I would be glad to read aloud in full.\"\nBrennic: *coughs to hide a grin* \"She will. Takes an hour. Want that, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "The sergeant grumbles and moves on. I turn to Mira and ask whether she really has Tobbe's contract."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"I do not, strictly speaking, but I have a great many papers in my satchel, and I find that officials rarely ask to see the particular one.\"\nBrennic: *barks a laugh* \"Hah. Liar. Good liar. I'd hire you.\"\nTobbe: *taps a wooden barrel twice, then hugs Mira so gently that her feet leave the ground* \"Thank you, little map lady. Tobbe will make your favourite tonight.\"\nMira: *muffled* \"I do not believe I have ever told you my favourite.\""
+  }
+ ]
+}

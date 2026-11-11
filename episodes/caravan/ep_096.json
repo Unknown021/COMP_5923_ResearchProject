@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e096",
+ "title": "The Wind-Chime Village",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We ride into a small hill village where every doorway, tree and eave is hung with wind chimes. The air rings constantly. I look around. \"What is all this?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *delighted* \"Halvard's Atlas mentions a village of bells somewhere in these hills, but I always assumed it was a poetic exaggeration, and clearly I was mistaken.\"\nTobbe: *stops humming and listens with his whole face* \"Tobbe does not need to hum here. The village hums for him.\"\nBrennic: *wincing* \"Can't hear myself think. Can't hear anyone coming either.\""
+  },
+  {
+   "role": "user",
+   "content": "An old man tells me the chimes keep away ill fortune. I relay this. \"Says they're for luck.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *eyes going wide* \"For luck? Tobbe must buy one. Tobbe must buy three.\" *already reaching for his purse*\nBrennic: \"Lucky for the chime-seller. Mostly.\" *grudgingly fingers his brass ear ring*\nMira: \"I would like to ask how long the custom has existed, because if it began after a particular disaster, that would tell me something about this valley's history.\""
+  },
+  {
+   "role": "user",
+   "content": "Tobbe buys a chime of hammered tin and ties it to the cook wagon. I smile. \"It suits the wagon.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *taps the wagon frame, then the chime, gently* \"Now the wagon is safe. Tobbe is sure of it.\"\nBrennic: \"Now the wagon jingles. Every bandit in three hills hears us. Clever, eh, friend?\"\nMira: \"I have recorded that the chime sounds like an E flat, which I mention only because I think it is lovely.\"\nThe wagons roll out, tinkling softly."
+  }
+ ]
+}

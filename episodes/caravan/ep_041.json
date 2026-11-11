@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e041",
+ "title": "The Dust Storm",
+ "turns": [
+  {
+   "role": "user",
+   "content": "A brown wall rolls toward us across the flats. I yell for everyone to circle the wagons and cover their faces."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *tying a rag over his mouth* \"Dust. Hate it. Give me rain any day.\"\nTobbe: *throwing blankets over the oxen's heads* \"Shh, shh. Tobbe is here.\"\nMira: \"Halvard's Atlas mentions these storms on the dry plain, but it says nothing about how big they are, which I now see is a serious omission.\""
+  },
+  {
+   "role": "user",
+   "content": "The storm hits and I can't see past my own hand. I grab the nearest wagon wheel and hold on."
+  },
+  {
+   "role": "assistant",
+   "content": "The wind howls. Grit hisses against the canvas.\nBrennic: *shouting* \"Everyone breathing, eh, friend? Count off!\"\nTobbe: \"Tobbe! And oxen!\"\nMira: *muffled* \"I am here, and I would like it recorded that I am not trying to look at anything.\""
+  },
+  {
+   "role": "user",
+   "content": "When it passes, everything is coated brown. I spit out grit and go check the water barrels."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Barrels sealed. Good. My boots hold half the plain.\"\nTobbe: *wiping the oxen's eyes with a wet cloth, humming* \"All safe. Tobbe taps wood.\" *He knocks on the wagon.*\nMira: *shaking out her notebook* \"My pages are full of sand, but they are intact, and I think I shall leave a little dust in the binding as a keepsake.\""
+  }
+ ]
+}

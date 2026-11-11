@@ -1,0 +1,66 @@
+# Ceiling check on the local GTX 1650 before renting: Q4_K_M at the 32K depth, one seed.
+# If recall here is near 100%, Q8_0 will be too and the facts are too easy (paper section 3.7).
+# Decision aid only: never pooled with the full-run data.
+
+run_name: ceiling_local
+
+server:
+  binary: C:/School/COMP_5923_Research/tools/llama.cpp-b11936/llama-server.exe
+  build: b11936
+  host: 127.0.0.1
+  port: 8080
+  ctx_size: 33792
+  n_gpu_layers: null              # let llama.cpp fit what it can on the 4 GB card
+  n_parallel: 1
+  cache_ram_mib: 0
+  flash_attn: "on"
+  request_timeout_s: 3600         # the first 32K prefill takes ~14 min on the GTX 1650
+
+model:
+  name: Llama-3.1-8B-Instruct
+  source: bartowski/Meta-Llama-3.1-8B-Instruct-GGUF
+  dir: C:/School/COMP_5923_Research/models
+  quants:
+    Q4_K_M: {file: Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf}
+
+sampling:
+  temperature: 0.6
+  top_p: 0.9
+  max_tokens_recall: 150
+  max_tokens_persona: 400
+  cache_prompt: true
+
+seeds: [1]
+
+depths: [32768]
+
+position_tolerance: 0.02
+
+scenarios: [caravan]
+
+control:
+  enabled: false
+  quant: Q4_K_M
+
+judge:
+  backend: cli
+  model: claude-opus-5-5
+  effort: medium
+  shuffle_seed: 0
+  repeat_fraction: 0.0
+  prompt_file: prompts/judge_persona.md
+
+generator:
+  backend: cli
+  model: claude-opus-5-5
+  effort: medium
+
+paths:
+  scenarios: scenarios
+  characters: characters
+  facts: facts
+  episodes: episodes
+  transcripts: transcripts
+  raw: results/raw
+  scored: results/scored
+  judged: results/judged

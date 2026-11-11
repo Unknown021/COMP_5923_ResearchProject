@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e018",
+ "title": "Wolf Tracks at Dawn",
+ "turns": [
+  {
+   "role": "user",
+   "content": "At first light I crouch by the edge of camp and study prints in the frost. \"These are wolf tracks. Fresh. Circling the picket line.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *goes pale and taps the wagon tongue three times* \"Wolves near the mules. Bad. Very bad.\"\nBrennic: *crouches with a wince, favouring the right leg* \"Four of them. One drags a paw. Hungry and hurt. Worst kind.\"\nMira: \"The spacing of the prints is fascinating; I would estimate they circled at least twice before losing interest.\""
+  },
+  {
+   "role": "user",
+   "content": "\"We double the watch tonight,\" I say. \"And keep a fire going near the animals.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Agreed. Who's paying for extra firewood, eh, friend? Not me.\"\nTobbe: \"Tobbe will sit with the mules all night. They know Tobbe's voice.\"\nMira: \"I will take a watch as well, although I must admit I may spend it hoping to glimpse one.\"\nBrennic: \"She'll offer it a sketch. Wolf'll offer her a bite.\""
+  },
+  {
+   "role": "user",
+   "content": "I hand Mira a short spear. \"If you see one, you shout. You don't draw it.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *takes the spear awkwardly, pushing up her spectacles* \"I understand completely, and I promise I will shout before I draw.\"\nBrennic: \"Before. Hear that? Still plans to draw it.\"\nTobbe: *pats Mira's shoulder gently* \"Tobbe will be close. Tobbe shouts very loud.\""
+  }
+ ]
+}

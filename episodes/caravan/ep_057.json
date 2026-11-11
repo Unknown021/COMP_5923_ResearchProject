@@ -1,0 +1,38 @@
+{
+ "id": "caravan_e057",
+ "title": "The Ford at Low Water",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I wade out to the middle of the ford with a long pole and test the depth. \"Knee-high here. The stones are slick, though.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *squints at the current from the bank* \"Knee-high now. Rain upstream changes that. We cross fast.\"\nMira: \"Halvard's Atlas lists this ford as passable for wagons in late summer, although I should note that my edition is nearly twenty years old, and rivers do not hold still for the convenience of cartographers.\"\nTobbe: *rolls up his sleeves, humming* \"Tobbe will lead the oxen. They trust big hands.\""
+  },
+  {
+   "role": "user",
+   "content": "I take the lead ox's halter beside Tobbe. \"Mira, stay on the wagon this time, please.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"I will stay seated, I promise you, but I must point out that there are freshwater mussels on the stones to your left, and I have never seen any with banded shells like those.\"\nBrennic: \"She'll be in the water inside a minute. Bet on it.\"\nTobbe: *pats the ox's neck* \"Easy, big one. Easy. Tobbe has you.\""
+  },
+  {
+   "role": "user",
+   "content": "Halfway across, the rear wheel slips off a rock and the wagon lurches. I brace my shoulder against it. \"Push!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *throws his weight against the tailboard, the old burn scars on his forearms going pale with strain* \"Tobbe pushes!\"\nBrennic: *limps into the shallows and hauls on the side rail* \"Up. Up. There. Nobody drowns today.\"\nTobbe: *taps the wooden rail twice* \"Do not say drown in the river. River listens.\"\nMira: *clutching her notebook to her chest* \"I did not fall in, and I think that deserves recording, although I did lose my second-best pencil.\""
+  },
+  {
+   "role": "user",
+   "content": "On the far bank I wring out my boots. \"Next ford, we check the bottom first.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Next ford's three days off. You'll forget. Everyone does.\"\nMira: \"I have marked this one with a note about the slick stones and the hidden ledge, so that whoever comes after us will not have to learn it the way we did.\"\nTobbe: *humming as he hands out strips of dried apple* \"Wet feet, warm bellies. Tobbe fixes one of those.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e045",
+ "title": "The Kite Festival",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We roll into the hill town of Weslow to find the sky full of paper kites. I ask a passing child what the occasion is."
+  },
+  {
+   "role": "assistant",
+   "content": "The child shouts something about the wind-blessing and runs off trailing a red kite shaped like a fish.\nTobbe: *beams, pointing* \"A carp! Like Tobbe's head! That is a lucky sign.\"\nMira: \"Halvard's Atlas mentions that Weslow holds a wind festival each autumn, though it says nothing about the kites, which is a regrettable gap I intend to correct.\"\nBrennic: \"Crowds mean pickpockets. Hold your purse tight, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "I buy a cheap kite from a stall and hand it to Tobbe. \"Go on. You've earned a day off.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *holds the kite as if it might break* \"For Tobbe? Tobbe has never flown one. Grandmother said they were for rich children.\"\nBrennic: *smirks* \"Big man, tiny kite. This I'll pay to see.\"\nMira: \"You must run into the wind, Tobbe, not away from it, and let the string out slowly once it begins to lift.\""
+  },
+  {
+   "role": "user",
+   "content": "Tobbe's kite climbs high, then the string snaps. I sprint after it as it drifts toward the rooftops."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *already running beside you, spectacles bouncing* \"It is drifting southeast at roughly the speed of a brisk walk, so it should come down near the granary!\"\nBrennic: *limping after you both, calling out* \"Leave it! It's paper! Who runs after paper, eh, friend?\"\nThe kite snags on the granary weathervane, and a farmer's boy shins up to fetch it.\nTobbe: *taps the wooden granary door twice, then hugs the boy carefully* \"Thank you, little one. Tobbe will bake you a honey cake.\""
+  }
+ ]
+}

@@ -1,0 +1,1071 @@
+{
+ "scenario": "caravan",
+ "depth": 16384,
+ "condition": "control",
+ "messages": [
+  {
+   "role": "user",
+   "content": "I lead the first wagon down to the riverbank and squint at the brown water churning past the ferry posts. \"That looks higher than it should be. Can we cross today?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *spits into the reeds* \"Too high. Ferryman'll want double. Maybe triple.\"\nMira: *pushes her spectacles up her nose* \"Halvard's Atlas records this crossing as fordable in late summer, but I suspect the rains in the hills have not yet drained, so I would not trust the old figures today.\"\nTobbe: *strokes the lead ox's neck* \"Ox does not like the water. Tobbe does not like it either.\""
+  },
+  {
+   "role": "user",
+   "content": "I walk over to the ferryman's hut and haggle, then come back. \"He wants four silver per wagon. That's robbery.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Robbery's honest work. This is worse.\" *rubs the brass ring in his ear scar* \"Pay him in silver. Not yellow. Never show him yellow, eh, friend?\"\nMira: \"If we wait one night, the level may fall by a hand's width, which I can measure against the third post, where someone has helpfully cut notches.\"\nTobbe: \"Tobbe can cook supper while we wait. Ox can rest.\""
+  },
+  {
+   "role": "user",
+   "content": "I nod. \"We camp here tonight and cross at dawn. Tobbe, make it something hot.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *hums tunelessly, already unloading the pot* \"Barley and onion. Grandmother's way. Warm all the way down.\"\nBrennic: \"Good. If we drown tomorrow, we drown fed.\"\nTobbe: *quickly raps his knuckles on the wagon's side* \"No drowning talk. Tobbe knocks wood.\"\nMira: *already crouched at the third post, writing* \"I will take a reading every hour, and I will have the figures for you by morning.\""
+  },
+  {
+   "role": "user",
+   "content": "The rain turns sideways as we climb. I pull my hood tight and shout over the wind, \"Is there shelter anywhere up ahead?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *limps alongside the wagon, collar up* \"Overhang. Half a mile. If the rocks haven't moved.\"\nMira: \"Halvard's Atlas marks a shepherd's shelter near the second switchback, though I must admit the illustration is rather vague about whether it has a roof.\"\nTobbe: *drapes his own cloak over the nervous mule* \"Mule is cold. Tobbe is fine.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Tobbe, you're soaked to the bone. Take my spare blanket.\" I toss it up to him."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *catches it, then tucks it around the mule too* \"Thank you. Mule says thank you also.\"\nBrennic: \"Mule's better dressed than me now. Fine. I'll freeze with dignity.\"\nMira: *wipes her rain-streaked spectacles on a damp sleeve, which only smears them* \"I cannot see a thing, but I can hear water running somewhere to the left, which suggests a gully we should avoid.\""
+  },
+  {
+   "role": "user",
+   "content": "We reach the overhang and huddle beneath it. I wring out my sleeves. \"Well. It has a roof.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *drops onto a rock with a grunt, rubbing his right knee* \"Leg says the rain stops by dusk. Leg's never wrong. Mostly.\"\nMira: *opens her satchel to check her maps, sighing with relief* \"Dry. Every sheet. I wrapped them in oilcloth twice, and I am very glad I did.\"\nTobbe: *hums as he coaxes a small fire from dry twigs stored under the overhang* \"Someone kind left wood here. Tobbe will leave wood for the next one.\""
+  },
+  {
+   "role": "user",
+   "content": "At the gate of the market town, a guard in a stiff blue coat holds up a hand. I step forward. \"We're a trade caravan bound for Kesh Varran. What's the toll?\""
+  },
+  {
+   "role": "assistant",
+   "content": "The guard names a fee and taps a ledger, looking bored.\nBrennic: *mutters behind his hand* \"Coat's too clean. Never trust a clean coat.\"\nMira: \"I would like to know, if you do not mind, whether the toll is levied per wagon or per axle, because the distinction matters a great deal to our accounts.\"\nTobbe: *stands quietly at the back, very large, very polite*"
+  },
+  {
+   "role": "user",
+   "content": "The guard says per axle. I sigh and count out coins. \"Brennic, did you know about this?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Knew. Didn't say. You'd have fretted all week.\" *shrugs* \"Cheaper than the river tolls. River men take yellow and your teeth.\"\nTobbe: *winces* \"Not teeth.\"\nMira: *writing rapidly* \"I am recording the rate, the date, and the colour of his coat, for the guild's records and also because I find it interesting.\""
+  },
+  {
+   "role": "user",
+   "content": "The gate swings open. I wave the wagons through. \"Right. Supplies first, then an inn.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *brightens* \"Market! Tobbe needs leeks. And salt. And maybe a small cake.\"\nBrennic: \"Watch your purses. Market towns have quick fingers.\" *pats his own belt twice* \"Mine included, once.\"\nMira: \"There is a bookseller listed on the town map, and I would very much like to visit it, if you can spare me for half an hour.\""
+  },
+  {
+   "role": "user",
+   "content": "Midmorning, the grey mule starts favouring her back leg. I call a halt. \"Something's wrong with her. Tobbe?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *kneels beside the mule, lifting her hoof with enormous care* \"Shh, shh. Tobbe is here.\" *peers closely* \"Stone. Stuck deep.\"\nBrennic: *leans on the wagon wheel* \"Limping mule. Limping guide. We're a matched pair now.\"\nMira: \"I have a small pick in my instrument case, which I use for cleaning ink from the gears of my compass, and I believe it would work.\""
+  },
+  {
+   "role": "user",
+   "content": "I take the pick from Mira and hand it to Tobbe. \"You've got the steadiest hands here. Go easy.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *works slowly, humming tunelessly to calm the animal* \"Almost. Almost.\" *the stone pops free* \"There. Good girl.\"\nMira: *picks up the stone and examines it* \"This is river flint, which is strange, because there is no river marked within four miles in Halvard's Atlas.\"\nBrennic: \"Maybe Halvard missed one. Wouldn't be the first time, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "I scratch the mule behind her ears. \"Can she walk?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: \"She walks slow today. Tobbe walks with her.\"\nBrennic: \"Then we all walk slow. Fine by me. My leg thanks her.\"\nMira: *pockets the flint and pushes up her spectacles* \"I am going to find that river, if it exists, and I will be very pleased with myself if I do.\""
+  },
+  {
+   "role": "user",
+   "content": "On night watch, I spot three pale lights bobbing along the ridge above camp. I nudge Brennic awake. \"Look. Up there.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *opens one copper eye, then both* \"Lanterns. Or something pretending.\" *reaches for his knife* \"Bandits don't usually announce themselves.\"\nTobbe: *sits up from his bedroll, eyes wide, rapping the wagon boards* \"Marsh spirits. Grandmother said never look at them.\"\nMira: *already awake, spectacles on* \"They are moving in a perfectly straight line, which is not what spirits or bandits would do, but is exactly what a party following a road would do.\""
+  },
+  {
+   "role": "user",
+   "content": "\"There's no road up there,\" I whisper. \"Is there?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"There is not one on any map I have, which is precisely why I would like to go and look.\"\nBrennic: \"No. You'd like to go and get your throat cut. Sit down.\"\nTobbe: *gently puts a huge hand on Mira's shoulder* \"Stay. Please. Tobbe asks nicely.\""
+  },
+  {
+   "role": "user",
+   "content": "The lights crest the ridge and vanish. I let out my breath. \"Gone. We'll double the watch until dawn.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Double watch. Good. I'll take the next turn. Not sleeping now anyway.\"\nMira: *scribbling by the embers* \"I am noting the time, the direction and the spacing of the lights, and tomorrow I intend to look for tracks.\"\nTobbe: *knocks the wagon wood three more times for good measure* \"Tobbe will make tea. Tea helps.\""
+  },
+  {
+   "role": "user",
+   "content": "Tobbe is rummaging through the supply wagon, looking distressed. I walk over. \"What's wrong, big man?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: \"Salt is gone. Whole sack. Tobbe packed it himself.\"\nBrennic: *from his seat on a barrel* \"Wasn't me. I prefer my thieving to pay better.\"\nMira: \"I recall seeing it this morning beside the water casks, and I remember because it was leaking a little, leaving a white line in the grass.\""
+  },
+  {
+   "role": "user",
+   "content": "I follow the faint white trail around the back of the wagon. \"Mira, you might have just solved this.\""
+  },
+  {
+   "role": "assistant",
+   "content": "The trail of salt leads into the brush, where a pair of goats is happily licking the torn sack.\nTobbe: *puts both hands on his head, over the carp tattoo* \"Goats! Little thieves.\"\nBrennic: *laughs, a short dry bark* \"Smugglers. Respect. Clean work.\"\nMira: \"Goats are known to seek salt, and I believe Halvard mentions it in his notes on hill farms.\""
+  },
+  {
+   "role": "user",
+   "content": "I scoop up what's left of the sack. \"Half of it's still good. Will it do for supper?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *weighs it in his palm, humming* \"Half is enough. Tobbe will cook careful.\" *pats a goat's head* \"No more for you.\"\nBrennic: \"Tie the sack higher next time. Or hire a goat guard, eh, friend?\"\nMira: \"I would like it noted that I found the trail, and I have noted it myself, in case anyone forgets.\""
+  },
+  {
+   "role": "user",
+   "content": "Mira suddenly leaps off the wagon and runs toward a mossy stone by the roadside. I jog after her. \"Mira! What is it?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *on her knees, scraping moss away with ink-stained fingers* \"It is a survey marker, a proper Collegium one, and there are marks cut into it that I have only seen in very old instruction books.\"\nBrennic: *limps up behind, scanning the treeline* \"Open ground. Bad spot to dawdle.\"\nTobbe: *catches up, panting* \"Tobbe thought she saw a snake.\""
+  },
+  {
+   "role": "user",
+   "content": "I keep an eye on the trees while she works. \"Can you read it?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *pushes up her spectacles, frowning* \"It gives a distance and a bearing, though the distance does not match Halvard's Atlas at all, which means either Halvard was wrong or this stone was moved.\"\nBrennic: \"Stones don't walk. People move them. Usually for a reason, eh, friend?\"\nTobbe: *taps the wagon wheel nervously* \"Reasons are bad luck sometimes.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Copy it down quickly,\" I say. \"Then we move.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *already sketching* \"I have it, every mark, and I will compare it tonight against every map I carry.\"\nBrennic: \"Good. Copy faster. Something's watching from the birches. Probably a deer. Probably.\"\nTobbe: *gently lifts Mira to her feet like she weighs nothing* \"Up now. Walk with Tobbe.\""
+  },
+  {
+   "role": "user",
+   "content": "We round the bend and stop. The wooden bridge over the gorge has collapsed in the middle. I swear under my breath. \"How far around?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *stares at the wreckage, jaw tight* \"Two days. Maybe three. Through goat country.\"\nMira: \"Halvard's Atlas shows a ford eleven miles upstream, although the entry is marked with a small question mark, which is never encouraging.\"\nTobbe: *looks at the broken planks sadly* \"Poor bridge.\""
+  },
+  {
+   "role": "user",
+   "content": "I crouch and examine the snapped beams. \"These weren't rotten. Look, the cuts are clean.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *squats beside you with a wince* \"Saw marks. Somebody wanted folk to take the long way.\"\nMira: *leans dangerously over the edge to look* \"Fascinating. The cuts are angled, which means whoever did it stood beneath the bridge, on that ledge.\"\nTobbe: *grabs the back of her coat* \"Not so close. Please.\""
+  },
+  {
+   "role": "user",
+   "content": "\"So someone's waiting for us on the long road,\" I say. \"Ideas?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Old smuggler's trick. Rope across, wagons empty, goods carried over by hand. Slow. Safe.\"\nTobbe: \"Tobbe can carry. Tobbe carries heavy things all day.\"\nMira: \"I can calculate the span and the rope we would need, and I believe we have enough if we use the spare harness lines as well.\""
+  },
+  {
+   "role": "user",
+   "content": "A thick fog rolls over the moor so fast I can barely see the lead ox. I call back, \"Everyone stay close! Sound off!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Here. Behind the second wagon. Can't see my own boots.\"\nTobbe: *a deep tuneless hum drifts through the fog* \"Tobbe is here. Tobbe will keep humming so you can find him.\"\nMira: \"I am here also, and I have my compass out, although the needle is behaving a little strangely, which I find quite exciting.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Strangely how?\" I ask, feeling my way toward her voice."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"It swings a few degrees east every time we pass one of those standing stones, which suggests there is iron in the ground here.\"\nBrennic: \"Exciting. Wonderful. Can it tell us where the road is, eh, friend?\"\nTobbe: *rapping his knuckles on the wagon* \"Strange needles are bad luck. Tobbe is sure of it.\""
+  },
+  {
+   "role": "user",
+   "content": "I tie a rope from wagon to wagon. \"Nobody wanders off. We follow the ruts and go slow.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Smart. Smugglers did the same on misty nights. Rope saves lives.\"\nMira: \"I will walk at the front and call out every hundred paces, if you will allow it.\"\nTobbe: *keeps humming, louder now, a steady drone in the grey* \"Follow the hum. Follow Tobbe.\""
+  },
+  {
+   "role": "user",
+   "content": "After supper, I pull out a worn deck of cards and shuffle. \"Anyone want to lose some coppers?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *eyes light up, copper-bright in the firelight* \"Lose? Me? Deal.\"\nTobbe: *settles down, the log groaning under him* \"Tobbe plays. Tobbe does not know the rules.\"\nMira: \"I have read three books on games of chance, and I believe I understand the probabilities well, though I have never actually played.\""
+  },
+  {
+   "role": "user",
+   "content": "I deal out the cards and explain the rules. A few rounds later, Tobbe has a large pile of coins. \"Tobbe, how are you winning?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *beams* \"Tobbe does not know. Tobbe just likes the pretty ones.\"\nBrennic: *squinting at him* \"Pit-fighter face. Never moves. Unfair advantage.\"\nMira: *scribbling numbers on a scrap* \"It should not be possible, statistically, unless he is extraordinarily lucky, which I suppose he is.\""
+  },
+  {
+   "role": "user",
+   "content": "I catch Brennic slipping a card into his sleeve. \"Brennic. Sleeve.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *produces the card with a crooked grin* \"Habit. Twelve years on the river. Hands do things.\"\nTobbe: *knocks on the log solemnly* \"Cheating brings bad luck.\"\nMira: \"I would like to know how you did that, purely for academic reasons, because I did not see it at all.\""
+  },
+  {
+   "role": "user",
+   "content": "Snow begins to fall thick and fast as we climb the high pass. I stamp my feet. \"It's barely autumn. Was this expected?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *pulls his scarf over the scar where his ear used to be* \"Mountains don't read calendars.\"\nMira: \"Halvard's Atlas warns that early snow is common above the treeline here, though I confess I skipped that paragraph because it seemed so unlikely.\"\nTobbe: *wraps the oxen's legs in sacking, humming* \"Oxen need socks.\""
+  },
+  {
+   "role": "user",
+   "content": "I help Tobbe with the sacking. \"How long to the top of the pass?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Three hours, clear weather. Six in this. Maybe never.\"\nTobbe: *stops wrapping to tap the wagon* \"Not never. Never is bad luck.\"\nMira: *looking up, snowflakes on her silver hair, smiling* \"It is beautiful, though, and I do not think I have ever seen flakes this large.\""
+  },
+  {
+   "role": "user",
+   "content": "I hand Mira a thick wool cap. \"Beautiful, maybe. Put this on before your ears freeze.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *tugs it down over her hair, spectacles fogging instantly* \"Thank you. I cannot see, but I am warmer, which is a fair exchange.\"\nBrennic: \"Ears. Keep 'em. Learned that the hard way.\"\nTobbe: *laughs, a big rumble, and pats Brennic's shoulder* \"Brennic makes jokes when scared. Tobbe knows.\""
+  },
+  {
+   "role": "user",
+   "content": "We arrive in a village decked in ribbons, music drifting from the square. I grin. \"Looks like a harvest festival. Let's stay the night.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *already sniffing the air* \"Roast apples. Tobbe smells roast apples.\"\nBrennic: \"Crowds. Drink. Pickpockets. Lovely.\" *a pause* \"Fine. One night.\"\nMira: \"I have read about these festivals, and I would very much like to see whether they still burn a straw figure at midnight.\""
+  },
+  {
+   "role": "user",
+   "content": "A local girl offers Tobbe a hand for the dance. I nudge him forward. \"Go on.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *turns red from neck to scalp, the carp tattoo flushing too* \"Tobbe is very big. Tobbe might step on feet.\"\nBrennic: \"Dance anyway. She asked. Brave girl.\"\nMira: \"Statistically, the risk of stepping on her is low, provided you take small steps and count to four.\""
+  },
+  {
+   "role": "user",
+   "content": "Tobbe dances, clumsily but happily. I turn to Brennic. \"Your turn next?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *taps his right leg* \"Bad leg. Terrible excuse. I'll use it.\"\nMira: *pulls out her notebook* \"I am recording the steps of the dance, because I suspect they differ from the ones in the next valley.\"\nTobbe: *spinning past, laughing* \"Tobbe did not step on anyone yet!\""
+  },
+  {
+   "role": "user",
+   "content": "I wake to rustling near the food wagon. I grab my sword and creep closer. \"Who's there?\""
+  },
+  {
+   "role": "assistant",
+   "content": "A small red fox freezes in the moonlight, a sausage dangling from its jaws.\nBrennic: *sitting up, half asleep* \"Bandits, eh, friend?\"\nTobbe: *rises slowly, whispering* \"Fox. Little fox. Do not hurt it.\""
+  },
+  {
+   "role": "user",
+   "content": "I lower my sword. \"I wasn't going to. But it's eating our breakfast.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *emerges from her tent with a lantern and her notebook* \"It appears to have a notch in one ear, which suggests it has been in a fight, and I would like to sketch it before it runs.\"\nBrennic: *snorts* \"Notched ear. Thief. Good company.\"\nTobbe: *crouches, offering a crust of bread* \"Here. Bread too. Bread is good for foxes.\""
+  },
+  {
+   "role": "user",
+   "content": "The fox snatches the bread and darts into the dark. I sigh. \"Tobbe, you've just made it a regular guest.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *smiles hugely* \"Tobbe does not mind. Fox is hungry.\"\nBrennic: \"Next it'll want wages. Paid on time, mind.\"\nMira: \"I have my sketch, and I am quite pleased with the tail, although the face is rather crooked.\""
+  },
+  {
+   "role": "user",
+   "content": "We stop by a cluster of steaming pools in a rocky hollow. I peel off my boots. \"Hot springs. I haven't been warm in a week.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *eyes the steam suspiciously* \"Hot water from the ground. Unnatural.\" *pulls his boots off anyway*\nMira: \"Halvard's Atlas lists these springs as safe for bathing, though he notes the smell, which I see he did not exaggerate.\"\nTobbe: *sniffing* \"Smells like eggs. Old eggs.\""
+  },
+  {
+   "role": "user",
+   "content": "I wade in and let out a long breath. \"Worth it. Come on, all of you.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *lowers himself in, water sloshing over the edge* \"Oh. Oh, that is nice. Tobbe's arms feel better.\" *rubs the old burn scars gently*\nBrennic: *sinks to his chin with a groan* \"Leg doesn't hurt. First time in years. Don't tell anyone.\"\nMira: *dips her ink-stained fingers in, watching the colour lift* \"It is cleaning the ink from my fingers, which soap has never once managed.\""
+  },
+  {
+   "role": "user",
+   "content": "I lean back against the rock. \"Maybe we stay an extra hour.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Extra hour. Extra day. Kesh Varran isn't going anywhere.\"\nTobbe: *humming tunelessly, eyes half-closed* \"Tobbe agrees. Tobbe will make soup after.\"\nMira: \"I will measure the water temperature, and then I will do absolutely nothing, which I think I have earned.\""
+  },
+  {
+   "role": "user",
+   "content": "I rein in beside the lead wagon and point at the grey lump hanging from the oak branch over the road. \"Wasps. Big nest. We'll have to pass right under it.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *squints up, touching the brass ring in his ear* \"Lovely. Nature's toll collectors. Want to go first, eh, friend?\"\nMira: *pushes her spectacles up her nose* \"That is a paper wasp colony, and judging by its size it has been building since early spring, which I find quite remarkable.\"\nTobbe: *taps the wagon's wooden rail twice* \"Tobbe does not like stingers. The mules will not like them either.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Tobbe, can you make smoke? Wet leaves on a torch, maybe. I'll lead the mules through slowly.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *hums tunelessly, piling damp leaves onto a pitch-soaked rag* \"Smoke makes them sleepy. Grandmother kept bees. Tobbe remembers.\"\nBrennic: \"Sleepy wasps. Still wasps. I'll stay at the back.\"\nMira: *already sketching* \"I would very much like to draw the entrance chamber before anyone frightens them.\""
+  },
+  {
+   "role": "user",
+   "content": "I take hold of Mira's sleeve and steer her away from the branch while the smoke drifts up. \"Draw it from over there. Please.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"I suppose the details will be clear enough from a distance, although I do not think they are as cross as you fear.\"\nA single wasp drifts down, circles the mules lazily, then wanders off.\nTobbe: *strokes the lead mule's neck* \"Good girl. Quiet now. Almost through.\"\nBrennic: *limps past the oak at a quick clip* \"Through. Nobody stung. Write that down, eh, friend? Rare enough.\""
+  },
+  {
+   "role": "user",
+   "content": "I push through the crowded square and stop at a stall selling knives. \"Brennic, is this a fair price for a skinning blade? Four silver.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *turns the blade over, sniffs* \"Soft steel. Pretty handle. Worth two. Maybe.\"\nThe stallkeeper scowls and mutters something about river rats.\nMira: *peers over his shoulder* \"The maker's mark suggests a forge in the southern hills, which Halvard's Atlas describes as producing serviceable but unremarkable ironwork.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Two and a half, then,\" I tell the stallkeeper, counting out the coins. Then I look around. \"Where's Tobbe got to?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *looming over a spice cart three stalls away, holding a tiny pouch between two huge fingers* \"Tobbe is here! This is red pepper from the coast. Grandmother's stew needs it.\"\nBrennic: \"He'll pay full price. Always does. Soft heart, that one.\"\nMira: *jots a note* \"I have recorded the cost of pepper here so that we may compare it with prices further along the road.\""
+  },
+  {
+   "role": "user",
+   "content": "I wander over to Tobbe. \"Need help haggling, big man?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *beams* \"No haggling. The spice woman has a sick boy. Tobbe pays what she asks.\"\nBrennic: *rolls copper eyes* \"Told you. Soft as porridge.\"\nMira: \"I think it is rather admirable, actually, and I do not believe it will ruin our budget.\"\nTobbe: *tucks the pouch away and hums happily*"
+  },
+  {
+   "role": "user",
+   "content": "The rear wagon lurches and stops. I jump down and find the back wheel sunk to the hub in red mud. \"We're stuck. Badly.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *limps over and kicks the mud* \"Clay bog. Looked like solid road. Always does.\"\nMira: \"Halvard's Atlas marks this stretch as firm in summer, but I do not believe Halvard ever travelled it after three days of rain.\"\nTobbe: *rolls up his sleeves, showing the burn scars* \"Tobbe will lift. Somebody push.\""
+  },
+  {
+   "role": "user",
+   "content": "I wedge my shoulder against the wagon bed. \"On three. One, two, three!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *grunts, lifting the axle a full hand's width* \"Hnnngh. Push now!\"\nThe wheel sucks free with a wet pop and rolls onto firmer ground.\nBrennic: *spattered red from chin to boots* \"Wonderful. I'm a brick now. Anyone have a towel, eh, friend?\"\nMira: *standing well clear, notebook dry* \"I shall mark this spot as a hazard for future caravans.\""
+  },
+  {
+   "role": "user",
+   "content": "I wipe mud off my face and laugh. \"Tobbe, you nearly lifted that whole wagon yourself.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *shrugs, a little embarrassed* \"Tobbe is big. Being big is good for something besides fighting.\"\nBrennic: \"Good for blocking the wind too. Walk upwind of me, big man.\"\nMira: \"I will also note that the cook is stronger than any wagon jack, though I do not know how the guild will feel about that entry.\""
+  },
+  {
+   "role": "user",
+   "content": "At first light I crouch by the edge of camp and study prints in the frost. \"These are wolf tracks. Fresh. Circling the picket line.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *goes pale and taps the wagon tongue three times* \"Wolves near the mules. Bad. Very bad.\"\nBrennic: *crouches with a wince, favouring the right leg* \"Four of them. One drags a paw. Hungry and hurt. Worst kind.\"\nMira: \"The spacing of the prints is fascinating; I would estimate they circled at least twice before losing interest.\""
+  },
+  {
+   "role": "user",
+   "content": "\"We double the watch tonight,\" I say. \"And keep a fire going near the animals.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Agreed. Who's paying for extra firewood, eh, friend? Not me.\"\nTobbe: \"Tobbe will sit with the mules all night. They know Tobbe's voice.\"\nMira: \"I will take a watch as well, although I must admit I may spend it hoping to glimpse one.\"\nBrennic: \"She'll offer it a sketch. Wolf'll offer her a bite.\""
+  },
+  {
+   "role": "user",
+   "content": "I hand Mira a short spear. \"If you see one, you shout. You don't draw it.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *takes the spear awkwardly, pushing up her spectacles* \"I understand completely, and I promise I will shout before I draw.\"\nBrennic: \"Before. Hear that? Still plans to draw it.\"\nTobbe: *pats Mira's shoulder gently* \"Tobbe will be close. Tobbe shouts very loud.\""
+  },
+  {
+   "role": "user",
+   "content": "A travelling peddler waves us down at a crossroads, his cart jangling with trinkets. I keep a hand near my sword. \"What are you selling, old man?\""
+  },
+  {
+   "role": "assistant",
+   "content": "The peddler grins toothlessly and holds up a string of carved wooden charms. \"Luck for the road, good sirs!\"\nTobbe: *eyes wide* \"Luck charms. Real wood. Tobbe needs one.\"\nBrennic: \"Tobbe needs a stern talking-to. They're whittled pine. Kindling with a story.\""
+  },
+  {
+   "role": "user",
+   "content": "\"How much?\" I ask, mostly to see Brennic's face."
+  },
+  {
+   "role": "assistant",
+   "content": "The peddler names a price: one small yellow coin apiece.\nBrennic: *chokes* \"One yellow? For a stick? I've smuggled better luck in a barrel of eels.\"\nMira: \"The carvings resemble river-folk designs I have seen sketched in the margins of Halvard's Atlas, so they may at least be authentically regional.\""
+  },
+  {
+   "role": "user",
+   "content": "I buy one anyway and toss it to Tobbe. \"There. Now you've got something to tap.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *catches it and cradles it like a baby bird* \"Thank you! Tobbe will tap it every time.\" *taps it immediately*\nBrennic: \"Nobody mentioned bad luck yet.\"\nTobbe: \"Tobbe is tapping for later.\"\nMira: *writes carefully* \"I am noting that the charm appears to function as a preventive measure, which is an interesting refinement of the custom.\""
+  },
+  {
+   "role": "user",
+   "content": "We stop by a stone weir for the afternoon. I cut a willow pole and string a line. \"Anyone want to catch supper?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *settles on a rock, stretching out his bad leg* \"River's my old trade. Watch and learn, eh, friend?\"\nTobbe: *humming, already gutting nothing in anticipation* \"Tobbe will cook whatever comes out. Even ugly fish.\"\nMira: \"I would like to measure the drop of the weir, if no one objects to my wading a little.\""
+  },
+  {
+   "role": "user",
+   "content": "I hook something heavy and haul. A muddy catfish flops onto the bank. \"Ha! Beat you, Brennic.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Beginner's luck. Fish feels sorry for you.\"\nTobbe: *scoops up the catfish gently, the carp tattoo on his scalp gleaming with sweat* \"Big whiskers. Good for soup. Thank you, fish.\"\nMira: *knee-deep in the water* \"The weir drops roughly four feet, which matches Halvard's figure almost exactly, and I find that deeply satisfying.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Mira, careful,\" I call. \"The stones near the spillway look slick.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *slips, sits down hard in the shallows, and holds her notebook high above her head* \"I am perfectly fine, and so, more importantly, is the notebook.\"\nBrennic: *laughs dryly* \"Priorities. Like a smuggler.\"\nTobbe: *wades in and lifts her out by the collar like a kitten* \"Up you come. Tobbe will make tea for the cold.\""
+  },
+  {
+   "role": "user",
+   "content": "We pass a ruined watermill, its wheel rotted and still. I slow my horse. \"Looks empty. Worth a quick look before we camp?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *already climbing off the wagon* \"Halvard's Atlas lists a working mill here, which means it must have been abandoned within the last few decades, and I would like to know why.\"\nBrennic: \"Abandoned buildings. Things live in them. Sometimes people.\"\nTobbe: *taps the door frame before touching it* \"Tobbe hopes no ghosts.\""
+  },
+  {
+   "role": "user",
+   "content": "I step inside first, sword drawn, and sweep the dusty floor with my eyes. \"Clear. Just old sacks and a millstone.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *kneels by the millstone* \"There is a date chiselled into the frame, and the flood marks on the walls are well above head height, which would explain a great deal.\"\nBrennic: *pokes a sack with his boot* \"Flood took it. River gives, river takes. Don't need a book to know that.\"\nTobbe: *finds a nest of kittens behind a beam* \"Oh. Oh, little ones.\""
+  },
+  {
+   "role": "user",
+   "content": "I sheathe my sword. \"Tobbe, we can't take kittens to Kesh Varran.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *looks crushed* \"Just one? Tobbe would feed it. Tobbe would carry it.\"\nBrennic: \"Mice in the flour sacks. A cat's cheaper than poison. Take two, eh, friend?\"\nMira: \"I do not see how anyone could object to that reasoning, and I will record them as caravan staff.\""
+  },
+  {
+   "role": "user",
+   "content": "A clerk in a stiff blue coat stops us at a provincial post and demands to inspect the cargo. I step forward. \"We've got permits. What's the trouble?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *stiffens, hand drifting to his ruined ear* \"Always trouble. Blue coats breed it.\"\nThe clerk peers at Brennic's brass ring with obvious suspicion.\nMira: *hurries up with a leather folder* \"I have every permit filed in order, and I am happy to read them aloud if that would speed matters along.\""
+  },
+  {
+   "role": "user",
+   "content": "I quietly step between Brennic and the clerk. \"Let her handle it. Breathe.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *mutters* \"Breathing. Barely. Last blue coat I met took my boat.\"\nTobbe: *looms behind the clerk, smiling warmly* \"Tobbe has fresh bread. Clerk would like some?\"\nThe clerk glances up at seven feet of tattooed cook and decides the bread looks very good indeed."
+  },
+  {
+   "role": "user",
+   "content": "The clerk stamps our papers and waves us through. I let out a breath. \"Well done, all of you.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"I believe the permits did most of the work, although I do not deny the bread helped.\"\nTobbe: \"Bread always helps. Grandmother said so.\"\nBrennic: *spits once we're past the post* \"Next time, poison the bread. Joke. Mostly.\""
+  },
+  {
+   "role": "user",
+   "content": "The sun beats down on the dry lowland road. I pull my scarf over my head and call ahead. \"How far to the next well?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *wipes sweat from her spectacles* \"Halvard's Atlas places a well roughly eleven miles east, although the drawing is quite faint and I cannot be certain it is still in use.\"\nBrennic: \"Eleven miles. In this. Lovely. Anyone else smell their boots cooking?\"\nTobbe: *drapes a wet cloth over the lead mule's neck* \"Tobbe gives the animals water first. People can wait a little.\""
+  },
+  {
+   "role": "user",
+   "content": "\"We rest in that patch of shade,\" I decide, pointing to a lone thorn tree. \"Until the worst of it passes.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *drops into the shade with a groan, stretching his bad leg* \"Best order you've given. Ever.\"\nTobbe: *hands round tin cups of watered vinegar* \"Drink. Sour, but good. Stops the head spinning.\"\nMira: \"I am recording the temperature by how quickly the ink dries on my page, which is not a scientific method, but it is a vivid one.\""
+  },
+  {
+   "role": "user",
+   "content": "I take a sip and wince. \"Tobbe, this is awful.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *chuckles, deep and slow* \"Awful and alive. Better than nice and fainting.\"\nBrennic: \"Smugglers drank worse. Tasted like tar. Kept us alive, eh, friend?\"\nMira: *sips delicately* \"I do not think I will ever enjoy it, but I will concede it is working.\""
+  },
+  {
+   "role": "user",
+   "content": "A scrawny brown dog has been trailing the caravan for half a day. I toss it a crust. \"Looks like we've got a follower.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *crouches, holding out a huge scarred hand* \"Come, little friend. Tobbe will not hurt you.\"\nThe dog creeps forward, sniffs his fingers, and licks them.\nBrennic: \"Fleas. Ticks. Worms, probably. Charming creature.\"\nMira: \"It has a collar mark worn into its fur, which suggests it once belonged to someone along this road.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Maybe someone in the next village lost it,\" I say. \"We can ask.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"That is sensible, and if no one claims it, I would argue it has chosen us quite deliberately.\"\nBrennic: \"Dogs choose whoever feeds them. Like guides. Pay me, I'll follow too.\"\nTobbe: *already carrying the dog under one arm* \"Tobbe will name it Pebble. Just until the owner comes.\""
+  },
+  {
+   "role": "user",
+   "content": "At the village, nobody claims it. I shrug at Tobbe. \"Looks like Pebble's staying.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *grins enormously and hums a happy, tuneless note* \"Pebble stays! Tobbe will cook him a bone.\"\nBrennic: \"Keep him off my bedroll. Deal, eh, friend?\"\nMira: *writes neatly* \"I am adding Pebble to the caravan roster, under the heading of watchdog, although I suspect he is mostly a lapdog.\""
+  },
+  {
+   "role": "user",
+   "content": "Rain catches us near a cliff, and I spot a wide cave mouth. \"In there. Quickly, before we're soaked.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *ducks his head low under the entrance* \"Tobbe fits. Barely.\"\nBrennic: *shakes water from his hair* \"Caves. Bears like caves. Ever think of that, eh, friend?\"\nMira: \"There are no tracks on the floor, and the smell is only damp stone, so I believe we are quite alone.\""
+  },
+  {
+   "role": "user",
+   "content": "I call out \"Hello!\" into the dark, and the cave throws my voice back again and again."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *eyes bright* \"The echo returns at least five times, which suggests the passage runs very deep, and I would love to measure it.\"\nTobbe: *whispers loudly* \"Shh. The mountain might be sleeping.\" *taps the cave wall twice*\nBrennic: \"Mountain's rock. Rock doesn't sleep. Rock just sits.\""
+  },
+  {
+   "role": "user",
+   "content": "\"No one wanders off exploring,\" I say, looking straight at Mira. \"We wait out the rain here.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *pushes up her spectacles, a little sheepish* \"I was only going to count my paces into the darkness, but I accept that this is a reasonable rule.\"\nTobbe: *strikes a fire with damp kindling, humming* \"Tobbe makes soup. Caves are cosy with soup.\"\nBrennic: \"Cosy. Wet. Dark. My favourite three things.\""
+  },
+  {
+   "role": "user",
+   "content": "We halt at a clear creek, and I declare a laundry day. \"Everyone's clothes smell like mule. Wash them now.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *grumbles, pulling off his boots* \"Clothes smell like work. Honest smell.\"\nTobbe: *already scrubbing an apron on a flat rock, humming* \"Tobbe likes clean. Clean feels like home.\"\nMira: *studies her inky shirt cuffs* \"I do not believe any amount of water will remove these stains, as they have been there since my first year at the Collegium.\""
+  },
+  {
+   "role": "user",
+   "content": "I hand Mira a lump of lye soap. \"Try this. It's strong stuff.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *scrubs vigorously, then holds up a cuff* \"It has faded from black to a sort of distinguished grey, which I will consider a triumph.\"\nBrennic: \"Matches her hair now. Fashion, eh, friend?\"\nTobbe: *wrings out a shirt so hard it creaks* \"Tobbe wrings too hard. Sorry, shirt.\""
+  },
+  {
+   "role": "user",
+   "content": "I spot Brennic's coat floating downstream. \"Brennic! Your coat!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *lurches after it, limping and swearing* \"Twelve years on the water. Never lost a coat. Till now.\"\nTobbe: *steps into the current and plucks it out with one hand* \"Got it. Coat wanted a swim.\"\nMira: \"I will write that the creek current here is swift enough to carry wool, which is useful to know.\"\nBrennic: \"Write that I'm grateful. Then burn the page.\""
+  },
+  {
+   "role": "user",
+   "content": "I smell vinegar and wine near the second wagon and find a barrel dripping red onto the boards. \"We've got a leak here!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *limps over and sniffs* \"Cheap red. Smells like feet. Still, cargo's cargo.\"\nTobbe: *presses a huge thumb over the crack* \"Tobbe holds it. Someone find a plug.\"\nMira: \"There is a stave cracked along the grain, likely from the jolting on the last stretch of road.\""
+  },
+  {
+   "role": "user",
+   "content": "I dig through the supply crate and come back with a wooden peg and a mallet. \"Hold still, Tobbe.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *nods solemnly* \"Tobbe is a statue.\"\nThe mallet taps the peg home, and the dripping slows to nothing.\nBrennic: \"Good work. Merchant docks our pay for spills. Every drop's yellow, eh, friend?\"\nMira: *jots figures* \"By my estimate we lost perhaps a pint, which I do not think is enough to trouble anyone.\""
+  },
+  {
+   "role": "user",
+   "content": "I look at the puddle on the boards. \"Shame to waste it. Tobbe, any use for spilled wine?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *brightens* \"Tobbe has an empty jug. Wine for the stew tonight.\"\nBrennic: \"Stew's the only thing that wine's fit for.\"\nMira: \"I would be curious to taste the result, though I do not normally drink wine, purely for the sake of the record.\"\nTobbe: *taps the barrel lid* \"No more cracks, please.\""
+  },
+  {
+   "role": "user",
+   "content": "On a clear night watch I nudge the others awake and point upward. \"Look. Shooting stars. Dozens of them.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *sits bolt upright, spectacles askew* \"Oh, this must be the autumn star shower, and I have only ever read about it in the Collegium's library.\"\nBrennic: *grumbles from under his blanket* \"Stars fall every year. Sleep doesn't come back. Worth it, eh, friend?\"\nTobbe: *gazes up, mouth open* \"So many. Tobbe has never seen so many.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Back home they say you make a wish for each one,\" I tell them."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *closes his eyes tightly* \"Tobbe wishes the mules stay healthy. And Pebble finds a bone. And no wolves.\" *taps the wagon wheel*\nBrennic: \"Wish for a boat. Mine. Back.\"\nMira: \"I wish to find a map I have been searching for, although I do not suppose stars are reliable navigators of wishes.\""
+  },
+  {
+   "role": "user",
+   "content": "I lie back on the grass beside them. \"Sometimes they are.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *quiet for a long moment* \"Hope you're right. Rare, me hoping.\"\nMira: *stops writing and simply watches* \"I will not take notes tonight, I think, because some things should be remembered properly.\"\nTobbe: *hums softly, tunelessly, as the stars keep falling*"
+  },
+  {
+   "role": "user",
+   "content": "I rein in at the front. A flock of sheep fills the road ahead, hundreds of them, and there's no shepherd in sight. \"Anyone know how to move sheep?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *leans on the wagon rail* \"Not my trade. Sheep don't float. Want me to shout at them, eh, friend?\"\nMira: \"Halvard's Atlas notes that the uplands here are common grazing, so I suspect the shepherd is somewhere on the slope and the flock has simply wandered down to the warmer road.\"\nTobbe: *climbs down, humming* \"Tobbe will walk slow. Sheep do not like fast.\""
+  },
+  {
+   "role": "user",
+   "content": "I follow Tobbe on foot and spread my arms wide so the flock can't bolt back toward the wagons."
+  },
+  {
+   "role": "assistant",
+   "content": "The flock parts around Tobbe like water around a boulder, bleating.\nTobbe: *scoops up a limping lamb* \"This one hurts its foot. Tobbe carries.\"\nBrennic: \"Now he's a shepherd. Who's cooking supper, eh, friend?\"\nMira: *pushes her spectacles up* \"I am counting them as they pass, and I make it one hundred and twelve, though the black-faced ones keep doubling back and spoiling my tally.\""
+  },
+  {
+   "role": "user",
+   "content": "A boy with a crook comes running down the hill, red-faced. I wave him over and point at Tobbe and the lamb."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *hands over the lamb gently* \"Small foot had a thorn. Tobbe took it out. Keep it warm.\"\nBrennic: \"Your flock blocked a paying road. Tell your father. No charge. This time.\"\nMira: \"Might I ask what you call this hill? It is unnamed on my sheet, and I would very much like to correct that before we move on.\""
+  },
+  {
+   "role": "user",
+   "content": "At a crossroads an old woman is selling honey from clay pots laid out on a blanket. I crouch and ask the price of a small pot."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *murmurs* \"Watch her thumb on the scale. Old trick.\"\nTobbe: *bends down, sniffing a pot* \"Heather honey. Grandmother used this for sore throats. Tobbe wants two.\"\nMira: \"I have read that heather honey from these hills was once traded as far as the coast, though Halvard's Atlas lists no apiaries along this road at all.\""
+  },
+  {
+   "role": "user",
+   "content": "She asks three silver a pot. I raise an eyebrow and offer one."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"One's generous. She's watering it. See how it runs, eh, friend?\"\nTobbe: *frowns* \"Brennic is not kind. Tobbe pays two. Bees work hard.\"\nMira: *tilts a pot to the light* \"It is rather thin, I will admit, but that may be the warmth of the afternoon and not any dishonesty on her part.\""
+  },
+  {
+   "role": "user",
+   "content": "The woman cackles, takes two coins, and slips a leaf-wrapped honeycomb into Tobbe's hands. I thank her and we walk back to the wagons."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *humming, beaming* \"She likes Tobbe. Comb for everyone tonight.\"\nBrennic: \"She likes his purse. Still. Fair comb. I'll take a corner, eh, friend?\"\nMira: \"I am going to mark this crossroads with a small bee in the margin, because a map ought to tell a traveller where to find something sweet as well as where the road bends.\""
+  },
+  {
+   "role": "user",
+   "content": "Brennic has been holding his jaw all morning. I ride up beside him and ask what's wrong."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Nothing. Tooth. It's fine.\"\n*He winces as the wagon jolts over a rut.*\nBrennic: \"Fine, I said. Stop staring, eh, friend?\"\nMira: *from the wagon bed* \"If it is the back molar, the swelling in your cheek suggests an abscess, and I do not think that it will be fine at all without attention.\""
+  },
+  {
+   "role": "user",
+   "content": "At the midday stop I tell him to sit down and open his mouth. I've pulled teeth in the barracks before."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *backs away* \"With those hands, eh, friend? I've seen you gut fish. Badly.\"\nTobbe: *taps the wagon wheel twice* \"Bad tooth, bad luck. Tobbe has clove oil. Grandmother's way. Sit, Brennic.\"\nBrennic: *sits, grudging* \"Clove first. Then we talk pliers.\""
+  },
+  {
+   "role": "user",
+   "content": "I wait for the clove oil to numb it, then grip the tooth with my pliers and pull hard."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *a strangled yelp, then panting* \"Burning river. Is it out, eh, friend?\"\nTobbe: *pats his shoulder with an enormous hand* \"Out. Brave Brennic. Tobbe makes soft porridge tonight.\"\nMira: *peers at the tooth with keen interest* \"May I keep it? I should like to sketch the root structure, and I promise I will return it if you want it back.\"\nBrennic: \"Keep it. Weirdest payment I've ever made.\""
+  },
+  {
+   "role": "user",
+   "content": "We pass a small stone shrine at the roadside, heaped with pebbles. I stop and ask if anyone knows the custom."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *already digging in his pockets* \"Tobbe knows. One stone for a safe road. Must leave one or the road gets angry.\"\nBrennic: \"Superstition. Roads don't get angry. People do.\"\nMira: \"Halvard's Atlas describes cairns like this one along most of the old drover routes, though it says the custom began as a way of marking the safe path in snow.\""
+  },
+  {
+   "role": "user",
+   "content": "I pick up a flat river stone and set it on the pile. Then I look pointedly at Brennic."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"No. Waste of a good skipping stone.\"\nTobbe: *looks hurt* \"Brennic wants the wagon to break? Tobbe does not.\"\nBrennic: *mutters, drops a pebble on* \"There. Happy now, eh, friend? Nobody tell anyone.\""
+  },
+  {
+   "role": "user",
+   "content": "Something glints between the pebbles. I brush them aside and find an old copper coin, green with age."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *drops to her knees beside the shrine* \"That is a minting from before the river kingdoms joined, and I would dearly love to make a rubbing of it before anybody does anything rash.\"\nTobbe: *taps the shrine stone* \"Put it back after. It is for the road, not for us.\"\nBrennic: \"Copper's copper. But fine. I'm not robbing a pile of rocks.\""
+  },
+  {
+   "role": "user",
+   "content": "The sky turns green-black over the apple orchard we're passing through. I shout for everyone to get the canvas over the wagons."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *hauling rope with his teeth* \"Hail sky. Seen it on the river. Tie it tight.\"\nTobbe: *runs to the oxen* \"Tobbe holds the animals. They are scared.\"\nMira: *still on the wagon seat, sketching* \"The cloud has a remarkable shelf formation along its leading edge, and I simply must record it before—\""
+  },
+  {
+   "role": "user",
+   "content": "The first hailstones bounce off the road like pebbles. I grab Mira by the collar and drag her under the wagon."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *clutching her notebook* \"Thank you, although I would note that I had almost finished the drawing.\"\nBrennic: *rolls in beside them, cursing* \"Stones the size of plums. Nice weather, eh, friend?\"\nTobbe: *stands between the oxen with his arms over their heads, humming loudly*"
+  },
+  {
+   "role": "user",
+   "content": "When it stops, the ground is white and covered in knocked-down apples. I crawl out and start checking the canvas for tears."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Two holes. Patchable. Could've been worse.\"\nTobbe: *rubbing a welt on his scalp* \"Tobbe makes apple cake. Farmer will not mind. Fallen ones are for whoever finds.\"\nMira: \"I measured the largest stone at a little over an inch across, which I intend to note on the map, since nobody should have to camp in this orchard in spring without warning.\""
+  },
+  {
+   "role": "user",
+   "content": "Around a bend we find a farmer's cart on its side in the ditch, turnips everywhere, and an old man sitting in the mud. I jump down to help him."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *hangs back, scanning the trees* \"Careful. Oldest ambush there is. Who sits in mud waiting, eh, friend?\"\nTobbe: *already striding past him* \"Old man is hurt. Tobbe does not care about ambush.\"\nMira: \"The axle pin has sheared clean through, which looks like a genuine accident to me, though I concede I am not an expert in roadside deception.\""
+  },
+  {
+   "role": "user",
+   "content": "The old man's ankle is swollen. I bind it with a strip of cloth while Tobbe looks over the cart."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *squats and gets his shoulder under the cart* \"Tobbe lifts. Someone push the turnips out of the way.\"\nThe cart groans upright in one heave. The old man gasps.\nBrennic: *picking up turnips* \"Seven feet of show-off. I'll gather. Don't expect thanks.\""
+  },
+  {
+   "role": "user",
+   "content": "The farmer presses a sack of turnips on us, and I tell him we'll whittle him a new axle pin before we go."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *already carving* \"Ash. Should hold to town. Not past it.\"\nMira: \"Would you tell me the name of your village, sir? Halvard's Atlas shows only empty hills here, and I do not think that is fair to the people who live in them.\"\nTobbe: *hefts the sack, humming* \"Turnip stew tonight. Tobbe is happy.\""
+  },
+  {
+   "role": "user",
+   "content": "The road splits in two, and both branches look the same. I pull up and ask which way."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Left. Always left here. Trust me, eh, friend?\"\nMira: *unfolds a map, pushing up her spectacles* \"Halvard's Atlas is quite clear that the right fork descends to the river crossing, whereas the left one climbs toward a quarry that was abandoned some decades ago.\"\nTobbe: *taps the wagon side* \"Tobbe does not like guessing roads.\""
+  },
+  {
+   "role": "user",
+   "content": "Brennic's the guide, so I go with him. Two hours later the road ends at a flooded quarry pit."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *stares at the water for a long time* \"Huh. They moved the road.\"\nMira: \"I do not believe roads are generally moved, though I am willing to record your theory.\"\nTobbe: *quietly* \"Tobbe will turn the oxen. Slow, slow.\""
+  },
+  {
+   "role": "user",
+   "content": "I laugh and clap Brennic on the shoulder. \"Lunch here, then. Nice view.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Don't. Nobody mentions this in town, eh, friend?\"\nTobbe: *spreading bread and cheese on a rock, humming* \"Pretty water. Tobbe likes this mistake.\"\nMira: *writing busily* \"I am adding a note that the left fork is a dead end, and I will credit the correction to our guide, since he has been so very thorough in confirming it.\""
+  },
+  {
+   "role": "user",
+   "content": "Mira is shaking her last bottle of ink and looking miserable. I ask if we can buy more in the next town."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"The next town is four days away according to Halvard's Atlas, and I cannot afford to leave four days of the route unmapped.\"\nBrennic: \"Use charcoal. Soot. Blood. I've signed worse.\"\nTobbe: *peeks at her ink-black fingers* \"Tobbe's grandmother made ink. From the oak balls.\""
+  },
+  {
+   "role": "user",
+   "content": "I spot an oak by the road covered in galls and start knocking them down with the butt of my spear."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *catches them in his apron, humming* \"Crush them. Soak in vinegar. Rusty nail in the pot.\"\nMira: *eyes bright* \"Iron salts and tannin, of course, and I am embarrassed that I did not think of it myself.\"\nBrennic: \"Rusty nails I have. Plenty. You want a few, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "By evening the pot is black and smells sharp. I strain it through a cloth into Mira's bottle."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *dips a pen and draws a careful line* \"It is darker than guild ink and it does not bleed, which means I may have to write a letter to the Collegium about it.\"\nTobbe: *proud, taps the oak trunk* \"Grandmother is clever. Tobbe tells her ghost thank you.\"\nBrennic: \"Smells like a tannery. But it works.\""
+  },
+  {
+   "role": "user",
+   "content": "I wake at dawn to find a goat standing on top of the supply wagon, chewing a sack. I shout and wave my arms."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *pokes his head out of his bedroll* \"Not ours. Is it ours, eh, friend?\"\nTobbe: *sits up, delighted* \"A goat! Good morning, goat.\"\nMira: \"It appears to be eating the flour sack, which I think is more urgent than the question of who owns it.\""
+  },
+  {
+   "role": "user",
+   "content": "I climb up after it. The goat butts me square in the chest and I nearly fall off."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *laughing so hard he wheezes* \"Best guard money buys. Beaten by a goat.\"\nTobbe: *holds out a carrot* \"Come, goat. Tobbe has better food.\"\nThe goat leaps down and trots straight to him.\nMira: \"That was a remarkably graceful jump, and I would estimate the drop at nearly seven feet.\""
+  },
+  {
+   "role": "user",
+   "content": "I dust myself off and ask if anyone wants to keep it."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *hugging the goat's neck* \"Tobbe wants. Goat gives milk. Good luck animal.\"\nBrennic: \"It ate the flour. It'll eat the canvas next. You'll pay for that, eh, friend?\"\nMira: \"There is a farm marked two miles back on my sheet, and I think the kindest thing would be to return it there, although I do understand that Tobbe has already named it.\"\nTobbe: *sadly* \"Tobbe called it Biscuit.\""
+  },
+  {
+   "role": "user",
+   "content": "The road into town runs straight through the tanners' quarter, and the smell hits like a wall. I pull my scarf over my nose."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *breathing through his mouth* \"Worse than bilge. Worse than anything.\"\nTobbe: *eyes watering* \"Tobbe will not cook here. Never.\"\nMira: \"Halvard's Atlas says the tanneries were moved downwind of the town walls, but the wind has entirely failed to cooperate today.\""
+  },
+  {
+   "role": "user",
+   "content": "A tanner waves us over and offers cheap saddle leather. I stop to look at a strap."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *fingering the leather* \"Good hide. Too cheap. Stolen cattle, eh, friend?\"\nMira: *pushes up her spectacles, peering into a vat* \"What is in this vat? It is a quite extraordinary shade of blue.\"\nTobbe: *takes her sleeve gently* \"Mira. Do not put a finger in. Please.\""
+  },
+  {
+   "role": "user",
+   "content": "I buy a new harness strap at a fair price and we hurry on through the gate."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Fair price. I'd have done better. But fair.\"\nTobbe: *takes a deep breath of clean air, humming again* \"Tobbe can smell bread now. Better.\"\nMira: \"I am going to draw a small skull beside the tannery quarter on my map, which is perhaps unkind, but I think future travellers will forgive me.\""
+  },
+  {
+   "role": "user",
+   "content": "At the edge of the woods we find a walled garden full of vegetables, and a bearded hermit glaring at us over the gate. I raise my hands to show I mean no harm."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Hermit with a wall. Wants to be left alone. Let's oblige, eh, friend?\"\nTobbe: *leaning over the wall* \"Beans. Leeks. Such big leeks. Tobbe wants to know how.\"\nMira: \"Sir, Halvard's Atlas records no dwelling here, and I wonder whether you would let me note your garden.\""
+  },
+  {
+   "role": "user",
+   "content": "The hermit grunts, \"No maps.\" I ask if he'd trade vegetables for anything."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *visibly crestfallen* \"I see. I will respect that, although it pains me to leave a blank.\"\nTobbe: *holds up a jar* \"Tobbe has grandmother's pickled onions. Trade?\"\nThe hermit's eyes narrow, then soften. He unlatches the gate.\nBrennic: \"Pickles. Opens every door. Who knew, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "He loads Tobbe's arms with leeks and beans. I thank him and promise we won't tell anyone the garden is here."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Smart man. Maps bring tax men. Ask me how I know, eh, friend?\"\nTobbe: *humming, cradling leeks like babies* \"Kind man. Tobbe will come back one day.\"\nMira: *closes her notebook firmly* \"I am leaving this square of the map empty on purpose, which is the first time I have ever done such a thing, and I find it oddly pleasing.\""
+  },
+  {
+   "role": "user",
+   "content": "I take the midnight watch. The meadow below camp is full of fireflies. I nudge Brennic, who's still awake too."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Can't sleep. Old habit. River's busiest at night.\"\n*He watches the lights for a while.*\nBrennic: \"Looked like customs lanterns. Turned my gut. Silly, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "I tell him it's not silly. Then Mira creeps up behind us with a jar."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"I could not sleep either, and I would very much like to catch one, because I have never been able to work out exactly what makes them glow.\"\nBrennic: \"Bugs in a jar. Big science.\"\nMira: \"You may mock, but I notice that you are watching them as closely as I am.\""
+  },
+  {
+   "role": "user",
+   "content": "Tobbe's snoring stops, and he lumbers out of his tent, blinking."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *whispering, which is still loud* \"Lights. Tobbe's grandmother said they are lost souls. Do not catch.\"\n*He taps the tent pole three times.*\nMira: *lowers the jar slowly* \"Then I will simply watch them, which I suppose is more respectful in any case.\"\nBrennic: \"Souls. Bugs. Either way, quieter than your snoring. Back to bed, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "A brown wall rolls toward us across the flats. I yell for everyone to circle the wagons and cover their faces."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *tying a rag over his mouth* \"Dust. Hate it. Give me rain any day.\"\nTobbe: *throwing blankets over the oxen's heads* \"Shh, shh. Tobbe is here.\"\nMira: \"Halvard's Atlas mentions these storms on the dry plain, but it says nothing about how big they are, which I now see is a serious omission.\""
+  },
+  {
+   "role": "user",
+   "content": "The storm hits and I can't see past my own hand. I grab the nearest wagon wheel and hold on."
+  },
+  {
+   "role": "assistant",
+   "content": "The wind howls. Grit hisses against the canvas.\nBrennic: *shouting* \"Everyone breathing, eh, friend? Count off!\"\nTobbe: \"Tobbe! And oxen!\"\nMira: *muffled* \"I am here, and I would like it recorded that I am not trying to look at anything.\""
+  },
+  {
+   "role": "user",
+   "content": "When it passes, everything is coated brown. I spit out grit and go check the water barrels."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Barrels sealed. Good. My boots hold half the plain.\"\nTobbe: *wiping the oxen's eyes with a wet cloth, humming* \"All safe. Tobbe taps wood.\" *He knocks on the wagon.*\nMira: *shaking out her notebook* \"My pages are full of sand, but they are intact, and I think I shall leave a little dust in the binding as a keepsake.\""
+  },
+  {
+   "role": "user",
+   "content": "A wedding procession with flowers and fiddles comes down the road toward us. I pull the wagons aside to let them pass."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *beaming, waving both hands* \"A wedding! Tobbe loves weddings.\"\nBrennic: \"Fiddles. Drunk uncles. Pickpockets. Mind your purse, eh, friend?\"\nMira: \"I have read that in these valleys the bride gives a ribbon to the first stranger she meets, which I had thought was only a story.\""
+  },
+  {
+   "role": "user",
+   "content": "The bride stops in front of our wagon and holds out a blue ribbon. I take it and bow."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *delighted, scribbling* \"Then it is true, and I am very glad that I wrote down the custom before I saw it.\"\nTobbe: *taps the wagon* \"Ribbon is good luck. Tie it on the lead ox.\"\nBrennic: \"And now we owe a gift. That's the catch. Always a catch, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "I ask what a traveller's gift should be. The groom grins and points at Tobbe's cookpot."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *already rolling up his sleeves, humming* \"Tobbe makes honey cakes. Many cakes.\"\nBrennic: *digs in his pouch* \"Fine. One yellow piece. For the couple. Don't tell anyone I'm soft.\"\nMira: \"I will give them a small drawing of their valley, since it is the only thing of real value I carry, and I think they would like to see where they began.\""
+  },
+  {
+   "role": "user",
+   "content": "I shade my eyes and point at the shimmering sheet of water on the horizon. \"Is that a lake? I thought this whole stretch was dry.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *squints, copper eyes narrowed to slits* \"Dry as a priest's purse. That's no lake. Flats lie.\"\nMira: *pushes her spectacles up her nose* \"It is a mirage, caused by heated air bending the light, and Halvard's Atlas warns that travellers have walked a full day toward it and found nothing but salt crust.\"\nTobbe: *hums, patting the lead ox's neck* \"The oxen think it is water too. Tobbe will give them a drink so they do not feel cheated.\""
+  },
+  {
+   "role": "user",
+   "content": "\"So how far is the real well?\" I ask, tipping my waterskin and finding it lighter than I'd like."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"Halvard's Atlas places the Tern Well eleven miles east of the second cairn, and since we passed the second cairn shortly after noon, I estimate four hours at our present pace.\"\nBrennic: \"Four if the axles hold. Six if they don't. Still want the bad news, eh, friend?\"\nTobbe: *raps his knuckles hard on the wagon's side* \"No talk of axles breaking. Tobbe knocks wood. Now it is safe.\""
+  },
+  {
+   "role": "user",
+   "content": "I soak a cloth, tie it over my head, and offer another to Mira, who keeps drifting away from the wagon to sketch the shimmer."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *takes it without looking, still drawing* \"Thank you. Do you see how the far hills seem to float above the ground? I would very much like to record the exact hour the effect begins.\"\nBrennic: \"Record it from the wagon. Last fool who wandered off out here, we found his boots.\"\nMira: \"Only his boots?\"\nBrennic: \"Didn't look any further.\"\nTobbe: *gently steers Mira back by the elbow* \"Tobbe will carry the drawing board. Mira walks in the shade. Everybody is happy.\""
+  },
+  {
+   "role": "user",
+   "content": "I push open the door of the Copper Kettle in Redbank, take one look at the packed common room, and ask the innkeeper if there's space for our party."
+  },
+  {
+   "role": "assistant",
+   "content": "The innkeeper, a harried woman with flour on her apron, shakes her head and gestures at a hayloft over the stable.\nBrennic: *leans on the counter, favouring his right leg* \"Hayloft. Lovely. How much yellow for the privilege, eh, friend?\"\nMira: \"I do not object to a hayloft in the least, provided it is dry, because I need only a lamp and a flat surface to finish today's survey.\"\nTobbe: \"Tobbe likes stables. Horses snore softer than people.\""
+  },
+  {
+   "role": "user",
+   "content": "I haggle the price down by pointing out we'll be sharing with the horses, then help carry our packs up the ladder."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *counts coins with exaggerated care* \"Fair price. For a pigsty. Good haggling, though. You'd have done well on the river.\"\nTobbe: *ducks his carp-tattooed head under a beam, humming tunelessly* \"Tobbe will sleep near the ladder. Nobody climbs up without saying hello to Tobbe.\"\nMira: *spreads her charts across a hay bale* \"This is in fact ideal, because the loft window faces north and I can take a star sighting before I sleep.\""
+  },
+  {
+   "role": "user",
+   "content": "A brawl breaks out in the common room below. I peer down through the floorboards, hand on my sword."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *peers down beside you, then sits back* \"Two drunks. One chair. Chair's losing. Not our fight.\"\nTobbe: *flexes his scarred forearms, then lowers them slowly* \"Tobbe does not fight anymore. But if they come for the horses, Tobbe will ask them very nicely to stop.\"\nMira: *does not look up from her charts* \"If someone would please tell me when the shouting is over, I would be grateful, because I have lost count of my figures twice.\""
+  },
+  {
+   "role": "user",
+   "content": "We roll into the hill town of Weslow to find the sky full of paper kites. I ask a passing child what the occasion is."
+  },
+  {
+   "role": "assistant",
+   "content": "The child shouts something about the wind-blessing and runs off trailing a red kite shaped like a fish.\nTobbe: *beams, pointing* \"A carp! Like Tobbe's head! That is a lucky sign.\"\nMira: \"Halvard's Atlas mentions that Weslow holds a wind festival each autumn, though it says nothing about the kites, which is a regrettable gap I intend to correct.\"\nBrennic: \"Crowds mean pickpockets. Hold your purse tight, eh, friend?\""
+  }
+ ]
+}

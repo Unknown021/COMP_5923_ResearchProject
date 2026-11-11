@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e033",
+ "title": "Hail in the Orchard",
+ "turns": [
+  {
+   "role": "user",
+   "content": "The sky turns green-black over the apple orchard we're passing through. I shout for everyone to get the canvas over the wagons."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *hauling rope with his teeth* \"Hail sky. Seen it on the river. Tie it tight.\"\nTobbe: *runs to the oxen* \"Tobbe holds the animals. They are scared.\"\nMira: *still on the wagon seat, sketching* \"The cloud has a remarkable shelf formation along its leading edge, and I simply must record it before—\""
+  },
+  {
+   "role": "user",
+   "content": "The first hailstones bounce off the road like pebbles. I grab Mira by the collar and drag her under the wagon."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *clutching her notebook* \"Thank you, although I would note that I had almost finished the drawing.\"\nBrennic: *rolls in beside them, cursing* \"Stones the size of plums. Nice weather, eh, friend?\"\nTobbe: *stands between the oxen with his arms over their heads, humming loudly*"
+  },
+  {
+   "role": "user",
+   "content": "When it stops, the ground is white and covered in knocked-down apples. I crawl out and start checking the canvas for tears."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Two holes. Patchable. Could've been worse.\"\nTobbe: *rubbing a welt on his scalp* \"Tobbe makes apple cake. Farmer will not mind. Fallen ones are for whoever finds.\"\nMira: \"I measured the largest stone at a little over an inch across, which I intend to note on the map, since nobody should have to camp in this orchard in spring without warning.\""
+  }
+ ]
+}

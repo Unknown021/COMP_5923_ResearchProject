@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e023",
+ "title": "The Heat of the Lowlands",
+ "turns": [
+  {
+   "role": "user",
+   "content": "The sun beats down on the dry lowland road. I pull my scarf over my head and call ahead. \"How far to the next well?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *wipes sweat from her spectacles* \"Halvard's Atlas places a well roughly eleven miles east, although the drawing is quite faint and I cannot be certain it is still in use.\"\nBrennic: \"Eleven miles. In this. Lovely. Anyone else smell their boots cooking?\"\nTobbe: *drapes a wet cloth over the lead mule's neck* \"Tobbe gives the animals water first. People can wait a little.\""
+  },
+  {
+   "role": "user",
+   "content": "\"We rest in that patch of shade,\" I decide, pointing to a lone thorn tree. \"Until the worst of it passes.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *drops into the shade with a groan, stretching his bad leg* \"Best order you've given. Ever.\"\nTobbe: *hands round tin cups of watered vinegar* \"Drink. Sour, but good. Stops the head spinning.\"\nMira: \"I am recording the temperature by how quickly the ink dries on my page, which is not a scientific method, but it is a vivid one.\""
+  },
+  {
+   "role": "user",
+   "content": "I take a sip and wince. \"Tobbe, this is awful.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *chuckles, deep and slow* \"Awful and alive. Better than nice and fainting.\"\nBrennic: \"Smugglers drank worse. Tasted like tar. Kept us alive, eh, friend?\"\nMira: *sips delicately* \"I do not think I will ever enjoy it, but I will concede it is working.\""
+  }
+ ]
+}

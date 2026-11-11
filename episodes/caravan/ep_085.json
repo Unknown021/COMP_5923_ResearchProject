@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e085",
+ "title": "The Copper Mine Road",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I ride ahead to where the road cuts past a row of old mine shafts, then wave the wagons on. \"Looks empty. Anyone know this place?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *squints at the green-streaked rocks* \"Copper diggings. Dead twenty years. Keep the mules off the edges.\"\nMira: *pushes her spectacles up* \"Halvard's Atlas marks these as the Dunlow workings, and it claims the main shaft runs nearly four hundred feet down, which I would very much like to measure.\"\nTobbe: *taps the wagon rail twice* \"Tobbe does not like holes in the ground. Holes eat things.\""
+  },
+  {
+   "role": "user",
+   "content": "I catch Mira's sleeve as she drifts toward the nearest shaft with a pebble in hand. \"Measure it from here, maybe?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"I do not need to go any closer, I only need to drop this and count the seconds before it strikes the bottom.\"\nShe leans out anyway. The pebble clicks and rattles for a long time.\nBrennic: \"Four seconds. Deep enough to bury a customs man. Back from the edge, eh, friend?\"\nTobbe: *hums low and steers the lead mule wide, one hand on its neck*"
+  },
+  {
+   "role": "user",
+   "content": "A cold draft blows up out of the shaft, carrying a faint clank like a dropped tool. I put my hand on my sword. \"Did everyone hear that?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *knocks on the wagon tongue three times* \"Tobbe heard it. Tobbe wishes he did not.\"\nBrennic: \"Loose timber. Or the pebble finding friends.\" *dry grin* \"Or the ghost of a miner wanting his pay. Can't help him. No yellow on me.\"\nMira: *scribbles quickly* \"I am noting the draft and the sound, because Halvard wrote nothing about either, and a later surveyor ought to know.\"\nThe wagons roll on, and nobody lingers."
+  }
+ ]
+}

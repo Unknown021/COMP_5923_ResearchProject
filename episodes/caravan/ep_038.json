@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e038",
+ "title": "The Tanners' Quarter",
+ "turns": [
+  {
+   "role": "user",
+   "content": "The road into town runs straight through the tanners' quarter, and the smell hits like a wall. I pull my scarf over my nose."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *breathing through his mouth* \"Worse than bilge. Worse than anything.\"\nTobbe: *eyes watering* \"Tobbe will not cook here. Never.\"\nMira: \"Halvard's Atlas says the tanneries were moved downwind of the town walls, but the wind has entirely failed to cooperate today.\""
+  },
+  {
+   "role": "user",
+   "content": "A tanner waves us over and offers cheap saddle leather. I stop to look at a strap."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *fingering the leather* \"Good hide. Too cheap. Stolen cattle, eh, friend?\"\nMira: *pushes up her spectacles, peering into a vat* \"What is in this vat? It is a quite extraordinary shade of blue.\"\nTobbe: *takes her sleeve gently* \"Mira. Do not put a finger in. Please.\""
+  },
+  {
+   "role": "user",
+   "content": "I buy a new harness strap at a fair price and we hurry on through the gate."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Fair price. I'd have done better. But fair.\"\nTobbe: *takes a deep breath of clean air, humming again* \"Tobbe can smell bread now. Better.\"\nMira: \"I am going to draw a small skull beside the tannery quarter on my map, which is perhaps unkind, but I think future travellers will forgive me.\""
+  }
+ ]
+}

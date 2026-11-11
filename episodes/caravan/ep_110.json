@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e110",
+ "title": "The Blister",
+ "turns": [
+  {
+   "role": "user",
+   "content": "By evening my feet are in agony. I pull off a boot and find a blister the size of a coin on my heel. I groan out loud."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *crouches beside you, frowning gently* \"Ow. Tobbe sees. You must not walk on that tomorrow.\"\nBrennic: *glances over from the strap he's mending* \"New boots. Walked in them all day. Fool's mistake. Nobody warned you, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "\"Nobody warned me,\" I admit. \"What do I do?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Don't pop it. Wrap it. Lard inside the heel of the boot.\" *tosses you a strip of clean linen* \"River trick.\"\nMira: \"I have read that a thin layer of wool between the sock and the heel stops the rubbing, and I happen to have spare wool for cleaning my pens, which you are entirely welcome to.\"\nTobbe: *comes back with a bowl of warm salt water* \"Feet in here first. Tobbe's grandmother did this for everyone.\""
+  },
+  {
+   "role": "user",
+   "content": "I soak my foot and sigh with relief. I ask Brennic how he copes with his limp on long marches."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *quiet for a moment* \"I don't. It copes with me.\" *dry smile* \"Ride when I can. Complain when I can't.\"\nMira: \"I have noticed that you always take the wagon seat after noon, which I had assumed was laziness, and I see now that it is not, and I am sorry for assuming.\"\nBrennic: \"It's also laziness.\"\nTobbe: *humming, he wraps your heel in the linen with surprising care* \"Tomorrow you ride with Tobbe. Tobbe will tell you stories.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e063",
+ "title": "The Burnt Stew",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I come back from patrol to a cloud of black smoke over the cook fire. \"Tobbe? Everything all right?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *standing over the pot, shoulders slumped* \"Tobbe burned the stew. Tobbe never burns the stew. Grandmother would be ashamed.\"\nBrennic: *fanning smoke from his face* \"Smells like a tannery fire. Tastes worse, I'd wager.\"\nMira: \"It was my fault, I am afraid, because I asked Tobbe to hold my compass needle steady while I took a bearing on the ridge, and neither of us remembered the pot for a quarter of an hour.\""
+  },
+  {
+   "role": "user",
+   "content": "I peer into the pot. \"The bottom's black, but the top looks fine. Can we save it?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *brightens a little* \"Maybe. Ladle off the top, do not scrape. Add onion. Add the sharp cheese.\"\nBrennic: \"I've eaten worse. Ate eel skins in a cell once. Customs hospitality.\"\nMira: \"I have read that a peeled potato boiled in a scorched broth will draw out the bitterness, although I confess I read it in a book about painting with natural pigments, which is not the same thing as cooking.\""
+  },
+  {
+   "role": "user",
+   "content": "We salvage the stew and I take the first bowl. \"Honestly? Smoky. But good.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *humming again, relieved* \"Smoky stew. Tobbe will say he meant it.\"\nBrennic: *takes a second bowl* \"Don't tell the merchant. He'll want it every night.\"\nMira: \"I am writing it down as a new recipe, with the compass as the key ingredient, so that Tobbe never has to admit to anything.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e022",
+ "title": "The Customs Clerk",
+ "turns": [
+  {
+   "role": "user",
+   "content": "A clerk in a stiff blue coat stops us at a provincial post and demands to inspect the cargo. I step forward. \"We've got permits. What's the trouble?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *stiffens, hand drifting to his ruined ear* \"Always trouble. Blue coats breed it.\"\nThe clerk peers at Brennic's brass ring with obvious suspicion.\nMira: *hurries up with a leather folder* \"I have every permit filed in order, and I am happy to read them aloud if that would speed matters along.\""
+  },
+  {
+   "role": "user",
+   "content": "I quietly step between Brennic and the clerk. \"Let her handle it. Breathe.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *mutters* \"Breathing. Barely. Last blue coat I met took my boat.\"\nTobbe: *looms behind the clerk, smiling warmly* \"Tobbe has fresh bread. Clerk would like some?\"\nThe clerk glances up at seven feet of tattooed cook and decides the bread looks very good indeed."
+  },
+  {
+   "role": "user",
+   "content": "The clerk stamps our papers and waves us through. I let out a breath. \"Well done, all of you.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"I believe the permits did most of the work, although I do not deny the bread helped.\"\nTobbe: \"Bread always helps. Grandmother said so.\"\nBrennic: *spits once we're past the post* \"Next time, poison the bread. Joke. Mostly.\""
+  }
+ ]
+}

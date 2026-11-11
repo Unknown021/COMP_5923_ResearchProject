@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e106",
+ "title": "The Tortoise in the Rut",
+ "turns": [
+  {
+   "role": "user",
+   "content": "The lead ox stops dead. I walk up and find a tortoise the size of a shield sitting in the wheel rut. \"Well. That's new.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *already off the wagon and kneeling in the dust* \"Oh, this is remarkable, because the shell is ridged like a highland species, yet Halvard's Atlas places no such tortoises within two hundred miles of this road.\"\nBrennic: \"Then it walked far. Slow walker. Long life.\" *leans on the wagon* \"Move it or wait for it, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "I try to lift it, but it's heavy and it hisses at me. I call for Tobbe."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *hums as he crouches, talking softly to the tortoise* \"Old grandfather. Tobbe will carry you. No biting.\" *lifts it as gently as an egg*\nMira: \"If you would hold him there for a moment, I would like to count the rings on his shell plates, because they will give us a rough idea of how old he is.\"\nBrennic: \"Count fast. Ox is bored.\""
+  },
+  {
+   "role": "user",
+   "content": "I ask Tobbe where he wants to put it."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: \"Near water. Tortoise likes shade. Tobbe saw a pond back there.\" *walks off cradling it against his chest*\nMira: *calling after him* \"I counted at least sixty rings, which would make him older than the three of us put together, or very nearly.\"\nBrennic: *watching Tobbe go* \"Sixty years. Still faster than our mules.\" *pause* \"Don't tell the mules.\"\nTobbe: *comes back and taps the wagon's wood once* \"Old things on the road are good luck. Tobbe is sure.\""
+  }
+ ]
+}

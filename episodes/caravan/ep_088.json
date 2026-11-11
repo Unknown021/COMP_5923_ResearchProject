@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e088",
+ "title": "The Stolen Ladle",
+ "turns": [
+  {
+   "role": "user",
+   "content": "At breakfast camp, Tobbe is turning the cook wagon upside down. I come over. \"What are you looking for?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *wringing his scarred hands* \"Tobbe's ladle. Grandmother's ladle. The copper one. It was on the hook, and now there is no ladle.\"\nBrennic: *sipping from a tin cup* \"Someone in camp needs yellow badly enough to steal soup tools? Doubt it.\"\nMira: \"I saw it at dawn, and I noticed it because the sun struck it very brightly, which is perhaps relevant.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Bright and shiny.\" I look up at the trees. \"Magpies?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *pushes up her spectacles, delighted* \"Oh, that is a very good thought. There is a large nest in the third elm, and I sketched it last night without knowing it was a den of thieves.\"\nBrennic: *grins* \"Bird smuggler. Respect it.\"\nTobbe: *peers up, worried* \"Tobbe is too heavy for that tree. The branch would break and then Tobbe would break.\" *taps the wagon wheel*"
+  },
+  {
+   "role": "user",
+   "content": "I climb the elm carefully and reach into the nest, ignoring an angry magpie. \"Got something. A ladle, three buttons and a brass thimble.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *holds out both hands as if catching a baby* \"The ladle! Tobbe's ladle! Thank you, thank you.\"\nBrennic: \"Keep the thimble. Pawn it. Easy coin, eh, friend?\"\nMira: \"The buttons are military issue, and I would very much like to know which soldier lost them, but I suspect the magpie will not tell me.\"\nTobbe: *hums as he hangs the ladle back up, then ties it on with string, twice*"
+  }
+ ]
+}

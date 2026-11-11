@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e097",
+ "title": "The Rival Caravan",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Late afternoon, a second caravan comes up behind us, racing toward the only good campsite by the river. I ride back to the lead wagon. \"They're trying to beat us to the meadow.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *snaps the reins* \"Not today. River's mine. Hold on.\"\nThe lead wagon lurches forward.\nTobbe: *clutching his pots as they rattle* \"Tobbe's pots! Tobbe's soup will be everywhere!\"\nMira: \"I would like to point out that Halvard's Atlas shows a second meadow just beyond the bend, so there is no need to race, although I admit this is very exciting.\""
+  },
+  {
+   "role": "user",
+   "content": "We reach the meadow first, barely. The other caravan's leader rides up, angry, and demands we share. I step between him and Brennic. \"Let's be reasonable.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *arms folded* \"Reasonable. We were first. That's reason.\"\nTobbe: *steps forward, all seven feet of him, and smiles kindly* \"There is room. Tobbe will make enough stew for everyone.\"\nThe rival leader looks up at Tobbe, and his anger visibly drains away.\nMira: \"There is also the second meadow, which I would be glad to show you on my map.\""
+  },
+  {
+   "role": "user",
+   "content": "The rival leader decides to share. That night both caravans eat together. I sit next to Brennic. \"Not so bad, is it?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *chewing* \"Their guide owes me a coin from years back. Not mentioning it. Yet.\"\nTobbe: *ladling seconds to strangers, humming happily* \"Tobbe likes big suppers. Big suppers are good luck.\" *raps the cart wheel anyway*\nMira: \"Their cartographer has a map of the eastern marshes, and I have been invited to copy it tonight, so I think this is the best evening of the entire journey.\"\nBrennic: \"Told you racing was worth it, eh, friend?\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e074",
+ "title": "The Cliffside Shortcut",
+ "turns": [
+  {
+   "role": "user",
+   "content": "A goatherd tells us there's a ledge path that cuts half a day off the route. I look at Brennic. \"Worth it?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *eyes the narrow ledge, then his own right leg* \"For goats. Not for wagons. Not for me.\"\nMira: \"Halvard's Atlas does not show this path at all, which means that if we took it I would be the first to chart it properly.\"\nTobbe: *looking over the edge, then quickly away* \"Tobbe is too big for that path. The mountain would notice him.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Then we keep the road. But I'll walk the first stretch with Mira so she can sketch it. Brennic, wait here.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Fine. If you fall, I keep your pay. Fair, eh, friend?\"\nMira: *already halfway onto the ledge, pushing up her spectacles* \"The rock here is layered slate, and there are old chisel marks, so someone cut this path deliberately a very long time ago.\"\nTobbe: *calls after you* \"Hold her coat! Mira looks at rocks, not at feet!\""
+  },
+  {
+   "role": "user",
+   "content": "I hook two fingers through Mira's belt as she leans out to look at a carving. \"Close enough. Draw it from here.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"Thank you, I had not noticed I was leaning quite so far. The carving is a waymark, I am almost certain of it.\"\nYou walk her back. Tobbe lets out a breath that could fill a sail.\nTobbe: *taps a fence post* \"Tobbe was holding his breath for both of you.\"\nBrennic: \"Back on the road. Slow and boring. My favourite.\""
+  }
+ ]
+}

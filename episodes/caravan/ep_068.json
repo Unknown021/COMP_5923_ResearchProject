@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e068",
+ "title": "The Owl in the Hayloft",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We shelter for the night in a farmer's barn. Something screeches in the hayloft above me and I nearly jump out of my skin."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *half-drawn knife already in hand* \"What was that? Tell me that was a bird, eh, friend?\"\nTobbe: *looking up, wide-eyed, tapping a beam* \"Owl. White owl. Grandmother said white owl in the roof means a death in the house.\"\nMira: \"It is a barn owl, and with respect to your grandmother, Tobbe, the farmer told me it has lived up there for six years and nobody has died yet except a great many mice.\""
+  },
+  {
+   "role": "user",
+   "content": "I climb the ladder slowly to get a look. The owl hisses at me from a nest of straw."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *climbing right behind you, notebook in her teeth, then taking it out to speak* \"There are chicks, three of them, and they look like little balls of dandelion fluff with angry faces.\"\nBrennic: \"Two of you in the loft. With a hissing owl. Come down before it takes an eye.\"\nTobbe: \"Do not scare the babies. Tobbe will sleep far away. Owls do not like big men.\""
+  },
+  {
+   "role": "user",
+   "content": "I climb down and leave the owls alone. \"Tobbe, they seem harmless.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *thinks hard* \"Maybe the owl was guarding. Maybe that is good luck instead.\" *taps wood once, to be safe*\nBrennic: \"Owl keeps the rats off our grain. Best guard we've hired. Works for mice.\"\nMira: \"I will sleep by the ladder so I can hear them feeding, and I promise you I will not climb up again, at least not until the morning.\""
+  }
+ ]
+}

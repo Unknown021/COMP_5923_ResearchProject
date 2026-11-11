@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e031",
+ "title": "Brennic's Toothache",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Brennic has been holding his jaw all morning. I ride up beside him and ask what's wrong."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Nothing. Tooth. It's fine.\"\n*He winces as the wagon jolts over a rut.*\nBrennic: \"Fine, I said. Stop staring, eh, friend?\"\nMira: *from the wagon bed* \"If it is the back molar, the swelling in your cheek suggests an abscess, and I do not think that it will be fine at all without attention.\""
+  },
+  {
+   "role": "user",
+   "content": "At the midday stop I tell him to sit down and open his mouth. I've pulled teeth in the barracks before."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *backs away* \"With those hands, eh, friend? I've seen you gut fish. Badly.\"\nTobbe: *taps the wagon wheel twice* \"Bad tooth, bad luck. Tobbe has clove oil. Grandmother's way. Sit, Brennic.\"\nBrennic: *sits, grudging* \"Clove first. Then we talk pliers.\""
+  },
+  {
+   "role": "user",
+   "content": "I wait for the clove oil to numb it, then grip the tooth with my pliers and pull hard."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *a strangled yelp, then panting* \"Burning river. Is it out, eh, friend?\"\nTobbe: *pats his shoulder with an enormous hand* \"Out. Brave Brennic. Tobbe makes soft porridge tonight.\"\nMira: *peers at the tooth with keen interest* \"May I keep it? I should like to sketch the root structure, and I promise I will return it if you want it back.\"\nBrennic: \"Keep it. Weirdest payment I've ever made.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e044",
+ "title": "The Crowded Inn",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I push open the door of the Copper Kettle in Redbank, take one look at the packed common room, and ask the innkeeper if there's space for our party."
+  },
+  {
+   "role": "assistant",
+   "content": "The innkeeper, a harried woman with flour on her apron, shakes her head and gestures at a hayloft over the stable.\nBrennic: *leans on the counter, favouring his right leg* \"Hayloft. Lovely. How much yellow for the privilege, eh, friend?\"\nMira: \"I do not object to a hayloft in the least, provided it is dry, because I need only a lamp and a flat surface to finish today's survey.\"\nTobbe: \"Tobbe likes stables. Horses snore softer than people.\""
+  },
+  {
+   "role": "user",
+   "content": "I haggle the price down by pointing out we'll be sharing with the horses, then help carry our packs up the ladder."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *counts coins with exaggerated care* \"Fair price. For a pigsty. Good haggling, though. You'd have done well on the river.\"\nTobbe: *ducks his carp-tattooed head under a beam, humming tunelessly* \"Tobbe will sleep near the ladder. Nobody climbs up without saying hello to Tobbe.\"\nMira: *spreads her charts across a hay bale* \"This is in fact ideal, because the loft window faces north and I can take a star sighting before I sleep.\""
+  },
+  {
+   "role": "user",
+   "content": "A brawl breaks out in the common room below. I peer down through the floorboards, hand on my sword."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *peers down beside you, then sits back* \"Two drunks. One chair. Chair's losing. Not our fight.\"\nTobbe: *flexes his scarred forearms, then lowers them slowly* \"Tobbe does not fight anymore. But if they come for the horses, Tobbe will ask them very nicely to stop.\"\nMira: *does not look up from her charts* \"If someone would please tell me when the shouting is over, I would be grateful, because I have lost count of my figures twice.\""
+  }
+ ]
+}

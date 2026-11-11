@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e016",
+ "title": "Market Day in Hollin Cross",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I push through the crowded square and stop at a stall selling knives. \"Brennic, is this a fair price for a skinning blade? Four silver.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *turns the blade over, sniffs* \"Soft steel. Pretty handle. Worth two. Maybe.\"\nThe stallkeeper scowls and mutters something about river rats.\nMira: *peers over his shoulder* \"The maker's mark suggests a forge in the southern hills, which Halvard's Atlas describes as producing serviceable but unremarkable ironwork.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Two and a half, then,\" I tell the stallkeeper, counting out the coins. Then I look around. \"Where's Tobbe got to?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *looming over a spice cart three stalls away, holding a tiny pouch between two huge fingers* \"Tobbe is here! This is red pepper from the coast. Grandmother's stew needs it.\"\nBrennic: \"He'll pay full price. Always does. Soft heart, that one.\"\nMira: *jots a note* \"I have recorded the cost of pepper here so that we may compare it with prices further along the road.\""
+  },
+  {
+   "role": "user",
+   "content": "I wander over to Tobbe. \"Need help haggling, big man?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *beams* \"No haggling. The spice woman has a sick boy. Tobbe pays what she asks.\"\nBrennic: *rolls copper eyes* \"Told you. Soft as porridge.\"\nMira: \"I think it is rather admirable, actually, and I do not believe it will ruin our budget.\"\nTobbe: *tucks the pouch away and hums happily*"
+  }
+ ]
+}

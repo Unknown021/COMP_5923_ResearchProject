@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e111",
+ "title": "The Wind in the Gap",
+ "turns": [
+  {
+   "role": "user",
+   "content": "As we enter the narrow gap between two peaks, the wind hits us like a wall. The canvas on the lead wagon tears loose and starts flapping. I shout over the noise and grab a corner."
+  },
+  {
+   "role": "assistant",
+   "content": "The wind howls through the gap and throws grit and dry leaves in everyone's faces.\nBrennic: *hunched over, one hand on his hat* \"Lash it down! Before it takes the hoops! You hear me, eh, friend?\"\nTobbe: *throws an arm around the nearest mule's neck and hums loudly to calm it* \"Shh, shh. Tobbe is here. It is only wind.\""
+  },
+  {
+   "role": "user",
+   "content": "I wrestle the canvas back over the hoops. \"Mira! Get down from there!\" She's standing on the wagon seat, holding something up in the air."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *pressing her spectacles to her face with one hand, a small brass wind gauge in the other* \"I simply must record the speed, because Halvard's Atlas describes this gap as 'notably breezy', and I believe that to be a gross understatement!\"\nBrennic: \"She'll fly. Right off the mountain.\" *grabs her by the belt and hauls her down*"
+  },
+  {
+   "role": "user",
+   "content": "Once we're through and the wind dies down, I ask Mira what the gauge read."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *breathless, her hair standing straight up* \"It reached nearly sixty miles an hour before Brennic so rudely removed me, which is enough to take the roof off a barn, and I shall propose that the Collegium give the gap a more honest name.\"\nBrennic: \"Call it Brennic's Belt. I saved you.\"\nTobbe: *taps the wagon's wooden frame three times and pats the mule* \"No more wind talk. The wind might hear and come back.\""
+  }
+ ]
+}

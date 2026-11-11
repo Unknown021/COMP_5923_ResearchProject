@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e098",
+ "title": "The Lost Spectacles",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Mid-morning, Mira suddenly stops writing and starts patting her pockets frantically. I ride closer. \"What's wrong?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *squinting blindly* \"My spectacles are gone, and without them I cannot see the page, the road, or you, which I realise is the most important of the three.\"\nBrennic: \"On your head. Always the head, eh, friend?\"\nMira: *pats her silver hair* \"They are not on my head, and I resent that this was the first suggestion.\"\nTobbe: *already climbing down* \"Tobbe will look. Tobbe has good eyes.\""
+  },
+  {
+   "role": "user",
+   "content": "I turn my horse and ride back slowly along the road, scanning the ruts. \"When did you last have them?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"I had them at the milestone, because I read it, and I remember pushing them up while I compared it to Halvard's figures.\"\nBrennic: \"Milestone's a mile back. Mules won't like turning.\"\nTobbe: *walking alongside, bent nearly double over the road* \"Tobbe is looking at every stone. Every single one. Tobbe will find them.\" *hums as he searches*"
+  },
+  {
+   "role": "user",
+   "content": "I spot a glint in the grass beside the milestone and pick up the brass-rimmed spectacles, one lens slightly scratched. \"Found them!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *puts them on and blinks, the world snapping into focus* \"Thank you, sincerely, and I am going to tie a ribbon to them so that this never happens again.\"\nTobbe: *knocks on the milestone twice* \"Good stone. Kept them safe.\"\nBrennic: \"Scratched lens. Still see the road? Good. Back on the wagon, eh, friend?\"\nMira writes 'spectacles recovered' in her notes, underlined twice."
+  }
+ ]
+}

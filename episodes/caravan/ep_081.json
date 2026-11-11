@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e081",
+ "title": "The Shepherd's Hut",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Cold wind on the high pasture. I find an empty stone shepherd's hut with a dry roof and wave the others over."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *sniffs the doorway* \"Sheep. Smoke. Nothing dead. That's a palace, friend.\"\nTobbe: *ducks very low to get in, still bumps his head on the lintel* \"Ow. Tobbe likes small houses. Small houses do not like Tobbe.\"\nMira: *running her hand along the wall* \"There are scratches here in rows of five, which I think must be a shepherd counting days, and there are a great many of them.\""
+  },
+  {
+   "role": "user",
+   "content": "I check the hearth. \"There's a little stack of firewood here. Shepherd's custom says we replace whatever we burn.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Honest folk up here. Strange. I'll fetch wood tomorrow. Before you nag, eh, friend?\"\nTobbe: *nods solemnly and taps the wooden door frame* \"Good custom. Take wood, give wood. Tobbe's grandmother said the same about soup.\"\nMira: \"I shall write the custom down, because I do not believe it appears anywhere in Halvard's Atlas, and it should.\""
+  },
+  {
+   "role": "user",
+   "content": "Once the fire's going, I add a fresh notch to the wall beside the shepherd's marks."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *watching you, smiling* \"Now we are part of the count. I find that rather lovely.\"\nTobbe: *stirring a pot of barley, humming* \"Tobbe will leave some salt too. For the shepherd.\"\nBrennic: *stretching his bad leg toward the fire* \"Warm. Dry. Nobody shouting. Could stay a week.\""
+  }
+ ]
+}

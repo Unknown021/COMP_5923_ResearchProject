@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e107",
+ "title": "The River Funeral",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We're following the river road at dusk when a burning boat drifts past, with mourners singing on the bank. I signal the caravan to stop and take off my hat."
+  },
+  {
+   "role": "assistant",
+   "content": "A low wooden boat wrapped in flame drifts by, its amber smoke curling over the dark water.\nTobbe: *takes off his cap, taps the wagon rail three times, and bows his shaved head* \"Tobbe is sorry for them. Tobbe will be quiet.\"\nBrennic: *watches the boat, jaw tight* \"River folk send their dead off this way. Fishermen. Boatmen.\" *quietly* \"Smugglers, sometimes.\""
+  },
+  {
+   "role": "user",
+   "content": "I quietly ask Brennic whether he knew anyone who went that way."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"A few. Old partner. Last one before the raid.\" *touches the brass ring at his scar* \"River takes everyone in the end, eh, friend?\"\nMira: *speaking very softly, her notebook closed for once* \"I have read that the Saltmere people believe the current carries their dead out to sea, where they become mist, and I do not think I have ever seen anything so sad and so beautiful at once.\""
+  },
+  {
+   "role": "user",
+   "content": "Once the boat has gone by, one of the mourners walks up the bank to us. I offer her some water."
+  },
+  {
+   "role": "assistant",
+   "content": "The woman is grey-haired, her hands black with pyre oil. She drinks and thanks you.\nTobbe: *holds out a heel of bread wrapped in cloth* \"For the walk home. Tobbe's grandmother's bread.\"\nBrennic: *nods to her once* \"Fair waters to him.\"\nMira: \"If it would not be an intrusion, may I ask his name, so that I can write it in my journal beside today's date and keep it there?\""
+  }
+ ]
+}

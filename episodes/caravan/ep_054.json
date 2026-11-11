@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e054",
+ "title": "Mushrooms in the Birchwood",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Camping in a birch forest after rain, I find a ring of pale mushrooms and carry a few back to Tobbe. \"Are these any good?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *snatches them away, tapping a birch trunk three times* \"No, no! White caps in a ring are fairy food. Bad luck and a sore belly. Tobbe knocks wood for you.\"\nBrennic: *chuckling* \"Tried to poison the cook. Bold move. Was it the pay, eh, friend?\"\nMira: \"May I have one, please? I do not intend to eat it, only to draw the gills before they wilt.\""
+  },
+  {
+   "role": "user",
+   "content": "I wash my hands thoroughly and ask Tobbe which mushrooms are safe, so I don't make the same mistake twice."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *crouches by a fallen log, humming as he points* \"Brown ones that smell like bread. Under the bark. Grandmother called them stump ears. Very good with butter.\"\nMira: *sketching beside him* \"That is a fine description, Tobbe, and I shall label the drawing with your grandmother's name for them rather than the Collegium's dreadful Latin.\"\nBrennic: \"Stump ears. Lovely. I've only got the one ear, so I'll eat double.\""
+  },
+  {
+   "role": "user",
+   "content": "I help Tobbe gather a basketful and keep watch while he fries them over the fire."
+  },
+  {
+   "role": "assistant",
+   "content": "The smell of butter and earth drifts through the birches.\nBrennic: *takes a bite and closes his eyes* \"Fine. Fine. Best thing I've eaten in a month. Tell anyone and I'll deny it.\"\nTobbe: *beaming, scars shining in the firelight* \"Tobbe will not tell. Tobbe will only smile.\"\nMira: \"I will tell, because I am writing it down, and accuracy is a cartographer's first duty.\""
+  }
+ ]
+}

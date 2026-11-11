@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e099",
+ "title": "The Hawk on the Canvas",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I'm riding on the lead wagon when a hawk drops onto the canvas roof right above me. I freeze and whisper, \"Nobody move.\""
+  },
+  {
+   "role": "assistant",
+   "content": "The hawk settles on the wagon's ridgepole, its talons hooked through the canvas.\nMira: *pushes her spectacles up, already reaching for her notebook* \"That is a marsh harrier, and it should not be this far from the river flats; Halvard's Atlas places the nearest wetland some eleven miles south of here.\"\nBrennic: *keeps his hands on the reins* \"Bird's lost. Or it wants your hat. Which, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "I slowly take off my hat. \"If it wants the hat it can have it. Tobbe, have you got any scraps?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *rises from the second wagon, humming tunelessly, holding up a strip of raw mutton* \"Tobbe has scraps. Hungry bird is scared bird. Fed bird is calm bird.\"\nMira: \"If you would hold it a little higher, Tobbe, I could sketch the barring on its wing feathers before it flies away.\"\nBrennic: \"She'd sketch it eating her fingers.\" *glances up* \"Don't spook the mule.\""
+  },
+  {
+   "role": "user",
+   "content": "I hold still while Tobbe offers the meat. Once the bird has eaten, I ask Brennic whether a hawk landing on you is good luck or bad."
+  },
+  {
+   "role": "assistant",
+   "content": "The hawk snatches the mutton, tears it apart in three quick bites, and lifts away over the hedgerow.\nBrennic: \"River folk say a bird on the roof means a death in the house.\" *dry grin* \"Lucky us. No house.\"\nTobbe: *taps the wagon's wooden rail twice, then a third time to be safe* \"No death talk. Tobbe fed the bird. Now the bird owes Tobbe.\"\nMira: *still writing* \"I do not believe there is any evidence for either omen, but I will record both sayings, because folk beliefs often show where a species was once common.\""
+  }
+ ]
+}

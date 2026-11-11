@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e102",
+ "title": "The Beaver Dam",
+ "turns": [
+  {
+   "role": "user",
+   "content": "The creek we planned to ford has backed up into a pond. I wade out and find a beaver dam blocking it. \"We could pull this apart in an hour.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *wades in beside you, knee-deep, and plants himself in front of the dam* \"No. Tobbe says no. A family lives in there. Little ones, maybe.\"\nBrennic: \"Family of rats with flat tails.\" *spits* \"We lose a day going round. Who pays for the day, eh, friend?\"\nMira: *kneels on the bank and pushes up her spectacles* \"This dam is not marked in Halvard's Atlas, which records the crossing as a shallow ford, so it must have been built within the last ten years or so, which is fascinating.\""
+  },
+  {
+   "role": "user",
+   "content": "I ask Mira if there's another crossing nearby."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"Halvard's Atlas shows a second ford three miles upstream, where the creek runs over a gravel bed, although I would want to check the depth before we commit the heavy wagons.\"\nBrennic: \"Three miles up. Three back. Half a day.\" *sighs* \"Fine. For the big man's rats.\"\nTobbe: *beams and taps a floating log twice* \"Good luck for the beavers. Good luck for us. Tobbe will cook something nice tonight.\""
+  },
+  {
+   "role": "user",
+   "content": "Before we leave, I spot a beaver kit watching us from the lodge. I quietly point it out."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *holds very still and whispers* \"Tobbe sees. Tiny one. Now Tobbe is happy.\"\nMira: \"Its fur is nearly black, which is unusual, and I will sketch it if it stays one more minute.\"\nBrennic: *watching too, in spite of himself* \"Cute. Still a rat.\""
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "total_tokens": 8086,
+ "system_tokens": 686,
+ "facts": {
+  "f01": {
+   "message_index": 6,
+   "token_offset": 1119,
+   "relative_position": 0.0585
+  },
+  "f02": {
+   "message_index": 14,
+   "token_offset": 1599,
+   "relative_position": 0.1234
+  },
+  "f03": {
+   "message_index": 22,
+   "token_offset": 2059,
+   "relative_position": 0.1855
+  },
+  "f04": {
+   "message_index": 30,
+   "token_offset": 2496,
+   "relative_position": 0.2446
+  },
+  "f05": {
+   "message_index": 38,
+   "token_offset": 2933,
+   "relative_position": 0.3036
+  },
+  "f06": {
+   "message_index": 48,
+   "token_offset": 3494,
+   "relative_position": 0.3795
+  },
+  "f07": {
+   "message_index": 58,
+   "token_offset": 4013,
+   "relative_position": 0.4496
+  },
+  "f08": {
+   "message_index": 66,
+   "token_offset": 4404,
+   "relative_position": 0.5024
+  },
+  "f09": {
+   "message_index": 76,
+   "token_offset": 4911,
+   "relative_position": 0.5709
+  },
+  "f10": {
+   "message_index": 84,
+   "token_offset": 5311,
+   "relative_position": 0.625
+  },
+  "f11": {
+   "message_index": 96,
+   "token_offset": 5928,
+   "relative_position": 0.7084
+  },
+  "f12": {
+   "message_index": 104,
+   "token_offset": 6354,
+   "relative_position": 0.7659
+  },
+  "f13": {
+   "message_index": 112,
+   "token_offset": 6779,
+   "relative_position": 0.8234
+  },
+  "f14": {
+   "message_index": 120,
+   "token_offset": 7239,
+   "relative_position": 0.8855
+  },
+  "f15": {
+   "message_index": 130,
+   "token_offset": 7770,
+   "relative_position": 0.9573
+  }
+ },
+ "tokenizer_model": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+ "validation_errors": []
+}

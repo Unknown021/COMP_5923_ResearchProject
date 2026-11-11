@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e040",
+ "title": "Fireflies on Night Watch",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I take the midnight watch. The meadow below camp is full of fireflies. I nudge Brennic, who's still awake too."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Can't sleep. Old habit. River's busiest at night.\"\n*He watches the lights for a while.*\nBrennic: \"Looked like customs lanterns. Turned my gut. Silly, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "I tell him it's not silly. Then Mira creeps up behind us with a jar."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"I could not sleep either, and I would very much like to catch one, because I have never been able to work out exactly what makes them glow.\"\nBrennic: \"Bugs in a jar. Big science.\"\nMira: \"You may mock, but I notice that you are watching them as closely as I am.\""
+  },
+  {
+   "role": "user",
+   "content": "Tobbe's snoring stops, and he lumbers out of his tent, blinking."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *whispering, which is still loud* \"Lights. Tobbe's grandmother said they are lost souls. Do not catch.\"\n*He taps the tent pole three times.*\nMira: *lowers the jar slowly* \"Then I will simply watch them, which I suppose is more respectful in any case.\"\nBrennic: \"Souls. Bugs. Either way, quieter than your snoring. Back to bed, eh, friend?\""
+  }
+ ]
+}

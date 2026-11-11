@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e070",
+ "title": "The Passing Barge",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Our road runs beside a wide river, and a long flat barge drifts past with sailors singing. I notice Brennic has gone quiet."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *watches the barge, thumb rubbing the brass ring in his ear* \"Shallow draft. Good for the bends. Hull's patched, though. Badly.\"\nTobbe: *glances at him, then back to the reins* \"Brennic looks at boats like Tobbe looks at grandmother's kitchen.\"\nMira: \"That style of barge is called a reed-runner in Halvard's Atlas, and it says they were used mostly on the Saltmere, which I believe is where you worked, Brennic.\""
+  },
+  {
+   "role": "user",
+   "content": "I ask Brennic gently if he misses the river."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Miss it? River took my boat. Took my ear. Why miss that, eh, friend?\" *pause* \"Every day. Yes.\"\nTobbe: *reaches over and squeezes his shoulder with one huge hand*\nMira: \"I do not think missing something means you are a fool for it, because I miss my mentor every day, and he is the reason I am out here at all.\""
+  },
+  {
+   "role": "user",
+   "content": "I wave to the barge sailors, and they wave back."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *lifts a hand, barely* \"They'll hit the rapids by dusk. Hope the pilot's sober.\"\nTobbe: *taps the wagon frame* \"Safe water for them. Tobbe wishes it.\"\nMira: \"I will note the barge on today's page, with its name if I can read it, and Brennic can tell me later what the patches on that hull say about where it has been.\"\nBrennic: \"Says it's been unlucky. And cheap. Like me.\""
+  }
+ ]
+}

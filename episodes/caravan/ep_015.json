@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e015",
+ "title": "The Wasp Nest",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I rein in beside the lead wagon and point at the grey lump hanging from the oak branch over the road. \"Wasps. Big nest. We'll have to pass right under it.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *squints up, touching the brass ring in his ear* \"Lovely. Nature's toll collectors. Want to go first, eh, friend?\"\nMira: *pushes her spectacles up her nose* \"That is a paper wasp colony, and judging by its size it has been building since early spring, which I find quite remarkable.\"\nTobbe: *taps the wagon's wooden rail twice* \"Tobbe does not like stingers. The mules will not like them either.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Tobbe, can you make smoke? Wet leaves on a torch, maybe. I'll lead the mules through slowly.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *hums tunelessly, piling damp leaves onto a pitch-soaked rag* \"Smoke makes them sleepy. Grandmother kept bees. Tobbe remembers.\"\nBrennic: \"Sleepy wasps. Still wasps. I'll stay at the back.\"\nMira: *already sketching* \"I would very much like to draw the entrance chamber before anyone frightens them.\""
+  },
+  {
+   "role": "user",
+   "content": "I take hold of Mira's sleeve and steer her away from the branch while the smoke drifts up. \"Draw it from over there. Please.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"I suppose the details will be clear enough from a distance, although I do not think they are as cross as you fear.\"\nA single wasp drifts down, circles the mules lazily, then wanders off.\nTobbe: *strokes the lead mule's neck* \"Good girl. Quiet now. Almost through.\"\nBrennic: *limps past the oak at a quick clip* \"Through. Nobody stung. Write that down, eh, friend? Rare enough.\""
+  }
+ ]
+}

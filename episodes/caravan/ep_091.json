@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e091",
+ "title": "The Storyteller at the Crossroads",
+ "turns": [
+  {
+   "role": "user",
+   "content": "At a crossroads an old woman sits beside a small fire, offering stories for a coin. I toss her a copper and sit down. \"Tell us something about the road ahead.\""
+  },
+  {
+   "role": "assistant",
+   "content": "The old woman smiles toothlessly and begins a tale of a river that ran backwards for one night.\nBrennic: *mutters* \"Rivers don't run backwards. Ran one twelve years. Never did.\"\nMira: *already writing* \"Halvard's Atlas does mention a tidal bore on the lower reaches, which could explain the legend, if you will let her finish.\"\nTobbe: *sitting cross-legged, enormous and rapt* \"Tobbe wants to hear the ending.\""
+  },
+  {
+   "role": "user",
+   "content": "The woman says the backwards river carried away a drowned man's curse. I lean in. \"What curse?\""
+  },
+  {
+   "role": "assistant",
+   "content": "The woman whispers that anyone who speaks the drowned man's name loses something precious within a week.\nTobbe: *immediately knocks on the log he sits on, three times* \"Then nobody say the name. Tobbe means it.\"\nBrennic: \"Lost my ear without help. Curse came late, eh, friend?\"\nMira: \"I would like to know the name purely for the record, and I promise I will not say it aloud.\""
+  },
+  {
+   "role": "user",
+   "content": "I drop another coin. \"Thank you, grandmother. We'd better move before dark.\""
+  },
+  {
+   "role": "assistant",
+   "content": "The old woman nods and pokes the fire.\nMira: *closing her notebook* \"I have written down four place names from her story that do not appear in any atlas, and that alone was worth the copper.\"\nTobbe: *gives the woman a heel of bread from his pack* \"For your supper. Tobbe liked the story, even the scary part.\"\nBrennic: *already limping toward the wagons* \"Good stories. Bad directions. Let's go.\""
+  }
+ ]
+}

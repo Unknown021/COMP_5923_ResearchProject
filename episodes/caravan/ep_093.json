@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e093",
+ "title": "The Deer at the Salt Lick",
+ "turns": [
+  {
+   "role": "user",
+   "content": "On dawn watch I spot a herd of red deer at a salt lick near camp. I wake the others softly. \"Quiet. Come look.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *creeps out on his knees, impossibly quiet for his size* \"Oh. Tobbe has never seen so many.\"\nMira: *fumbling her spectacles on* \"There are fourteen of them, and one stag with at least ten points, which I must draw before they leave.\"\nBrennic: *yawning* \"Venison. Good price in town. Got a bow, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "Tobbe looks at me with pleading eyes. I lower my bow. \"No hunting. We have enough food.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *whispers* \"Thank you. Tobbe could not cook one. Not after seeing them like this.\"\nBrennic: \"Soft. All of you.\" *but he sits down to watch anyway, chin in his hand*\nMira: *sketching fast* \"I am grateful, because I would not have been able to finish the drawing if you had frightened them away.\""
+  },
+  {
+   "role": "user",
+   "content": "A stick cracks under my boot and the herd bolts into the trees. \"Sorry. Sorry.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *looks at her page* \"I have the stag and seven of the does, which is more than enough, so please do not apologise.\"\nBrennic: \"Loud boots. Bad for smuggling. Good for scaring off wolves.\"\nTobbe: *taps the nearest tree trunk* \"The deer are safe. That is good luck. Tobbe will make porridge with extra honey.\"\nHe hums all the way back to the cook fire."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e056",
+ "title": "The Puppet Show",
+ "turns": [
+  {
+   "role": "user",
+   "content": "A travelling puppet troupe sets up in the village square of Linmoor. I find a spot on the steps and save seats for everyone."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *squeezes in, knees nearly to his chin* \"Puppets! Tobbe loves puppets. Is there a dragon?\"\nBrennic: \"Puppets. For children. Why am I here, eh, friend?\"\nMira: \"You are here because you followed us, Brennic, and because I saw you buy a sugared plum from the vendor not two minutes ago.\""
+  },
+  {
+   "role": "user",
+   "content": "The show turns out to be a farce about a bumbling river customs officer. I glance sideways at Brennic."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *trying not to smile and failing* \"Oh, that's good. Look at him. Fat hat. Fat head. True to life.\"\nMira: \"I suspect the playwright has never met a real customs officer, because the puppet keeps falling into the river.\"\nBrennic: \"Real ones should. Hope you're right about the playwright, eh, friend? Or he's my kind of man.\"\nTobbe: *laughing so hard the step creaks* \"He fell in again! Tobbe cannot breathe!\""
+  },
+  {
+   "role": "user",
+   "content": "When the troupe passes the hat, I drop a few coins in and nudge the others to do the same."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *drops in a honey cake wrapped in cloth* \"Tobbe has no coins. But Tobbe has cake.\"\nMira: \"I am giving them a small sketch of the stage as well, because they asked whether anyone could draw them a new poster.\"\nBrennic: *grumbling, tossing in a coin* \"There. Paid for my laugh. On time. Like an honest man.\"\nThe puppeteer bows, and the customs puppet waves a wooden hand as the curtain falls."
+  }
+ ]
+}

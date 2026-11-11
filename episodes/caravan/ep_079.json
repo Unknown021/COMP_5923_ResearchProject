@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e079",
+ "title": "The Night Market",
+ "turns": [
+  {
+   "role": "user",
+   "content": "The town we stop in holds its market after dark, all paper lamps and smoke. I keep close to the others as we push through the crowd."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *stopped dead in front of a stall of old brass instruments* \"That is a surveyor's compass, and a very old one, and I do not think I can leave without at least looking at it.\"\nBrennic: *hand on his purse* \"Pickpockets love lamps. Light on the goods. Dark on the hands.\"\nTobbe: *already at a food stall, sniffing* \"Tobbe smells fried dough. And pepper. And something sad. Old oil.\""
+  },
+  {
+   "role": "user",
+   "content": "I stand behind Mira so no one can get at her bag while she's distracted. \"Ask the price. I'll watch your back.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"Thank you. He wants a full piece of yellow metal for it, which is far more than I carry, but there are initials scratched inside the lid and I would like to copy them.\"\nBrennic: *leans in* \"Yellow, she says. Good girl. Learning.\" *to the seller* \"Half. Lid's dented. Needle's slow.\"\nTobbe: *returns with three greasy paper cones* \"Tobbe bought dough for the haggling. Haggling is hungry work.\""
+  },
+  {
+   "role": "user",
+   "content": "I let Brennic haggle while I keep an eye on a boy loitering suspiciously close to Tobbe's coat."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *notices the boy, crouches down to his height, and offers him a cone* \"You look hungry too. Take. Hands out of Tobbe's pocket, though.\"\nThe boy grabs the dough and vanishes, red-faced.\nBrennic: \"Got it for a third. You owe me a drink, eh, friend?\"\nMira: *cradling the compass* \"I will copy the initials tonight, and I will not sleep until I have.\""
+  }
+ ]
+}

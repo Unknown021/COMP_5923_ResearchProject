@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e092",
+ "title": "The Thorn Hedge",
+ "turns": [
+  {
+   "role": "user",
+   "content": "The road ahead is blocked by an enormous overgrown hedge of thorns that has swallowed the old track. I draw my sword. \"I'll start cutting.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"That'll take a week. Find the cattle gap. Always one.\"\nMira: *flipping pages* \"Halvard's Atlas shows the road passing straight through here, which tells me the hedge is younger than the book, and the book is forty years old.\"\nTobbe: *pulls on thick leather gloves* \"Tobbe has done this before. Grandmother had a hedge. It always won.\""
+  },
+  {
+   "role": "user",
+   "content": "I walk the hedge line and find a narrow gap where cattle have pushed through. \"Here. Brennic was right. Mules will fit, wagons won't.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *smug* \"Smugglers know gaps. Customs men know walls.\"\nTobbe: *rolls up his sleeves, showing his burn scars* \"Then Tobbe will make the gap wider.\" *grabs a thick stem and pulls, humming steadily*\nMira: \"Please be careful, because those thorns are nearly two inches long, and I have read that some hedges of this kind are mildly poisonous.\""
+  },
+  {
+   "role": "user",
+   "content": "Tobbe and I work for an hour, hacking and pulling until the wagons squeeze through. I'm covered in scratches. \"Done. Anyone hurt?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *checks the mules' flanks one by one* \"Mules are not hurt. Tobbe is a little hurt. Tobbe does not mind.\"\nBrennic: *hands over a flask* \"Wash the cuts. River trick. Stings like a tax man.\"\nMira: *sketching the new gap* \"I am marking this on my map as a passable route, and I am naming it the Rusk Gap, if nobody objects.\"\nTobbe: *beams so wide the carp on his scalp wrinkles*"
+  }
+ ]
+}

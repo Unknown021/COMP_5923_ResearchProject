@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e051",
+ "title": "The Ruined Watchtower",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I spot a crumbling stone watchtower on the hill above our campsite and suggest we check it before nightfall."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Old towers. Loose stones, bad floors, worse company. Must we, eh, friend?\"\nMira: \"We absolutely must, because Halvard's Atlas marks a tower here as a border post from the old kingdom, and the view from the top would let me fix three valleys at once.\"\nTobbe: \"Tobbe will stay with the fire. Ghosts do not like the smell of onions.\""
+  },
+  {
+   "role": "user",
+   "content": "Inside, I test each stair with my boot before stepping up. Brennic follows, grumbling."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *limping on the steep steps* \"Bad leg. Bad stairs. Perfect pair. If I fall, you're carrying me, eh, friend?\"\nMira: *ahead of you both, ignoring the gaps* \"There are names scratched into the wall here, and one of them is dated nearly two hundred years ago.\"\nFrom below, Tobbe's voice drifts up: \"Is it a ghost? Tobbe is knocking wood just in case!\""
+  },
+  {
+   "role": "user",
+   "content": "At the top, I pull Mira back from a crumbling parapet as she leans out with her compass."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *steadies herself, unbothered* \"Thank you. I did not notice the edge, but I have my three bearings now, and they are excellent.\"\nBrennic: *pale, clutching the doorframe* \"She'll be the death of us. Mostly you. You're closer.\"\nThe sunset spreads red across the valleys below, and smoke from Tobbe's cookfire curls up toward them.\nTobbe: *calling* \"Supper is ready! Come down slowly! Tobbe does not want to bake a stew for a ghost!\""
+  }
+ ]
+}

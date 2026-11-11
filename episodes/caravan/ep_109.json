@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e109",
+ "title": "Roasting Chestnuts",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We stop under a stand of sweet chestnut trees, and the ground is covered in spiky husks. I gather a hatful and bring them to the fire. \"Anyone know how to cook these?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *lights up and hums as he takes the hat* \"Tobbe knows. Cut a cross in them, or they go bang. Grandmother roasted them every autumn.\"\nBrennic: *prods a husk with his boot* \"Smugglers sold these by the barrel. Cheap. Good for hiding things under. Ever tried that, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "I laugh and say no. I start cutting crosses into the shells with my knife."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *settles beside you with her notebook* \"I would like to know whether the shape of the cut matters at all, so I shall cut one lengthwise and leave a third with no cut whatsoever, for comparison.\"\nTobbe: \"Little map lady will learn.\" *sets them in the iron pan*\nBrennic: *mutters* \"She'll learn loud.\""
+  },
+  {
+   "role": "user",
+   "content": "Mira's uncut chestnut explodes with a pop and sprays ash all over Brennic. I try not to laugh."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *wipes the ash off his face, deadpan* \"Lovely. Cooked my eyebrow. Science.\"\nMira: *scribbling furiously* \"The lengthwise cut held, but the uncut one burst after about two minutes, which proves Tobbe's grandmother entirely right, and I apologise to your eyebrow, Brennic.\"\nTobbe: *taps the pan's wooden handle, then peels a hot chestnut and hands it to Brennic* \"For the brave eyebrow. Tobbe saved the best one.\""
+  }
+ ]
+}

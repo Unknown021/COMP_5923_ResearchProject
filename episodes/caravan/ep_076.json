@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e076",
+ "title": "The Scorpion in the Boot",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Dawn in the dry hills. I'm about to pull on my boot when I remember the old desert habit and tip it upside down first."
+  },
+  {
+   "role": "assistant",
+   "content": "A pale yellow scorpion drops out and lands with its tail raised.\nBrennic: *from his bedroll, not moving* \"Ha. There's your bedfellow. Lucky habit, eh, friend?\"\nTobbe: *jumps back so fast he knocks over the kettle, then raps the cart wheel twice* \"Bad luck bug! Tobbe does not like it!\"\nMira: *crawling toward it on her elbows* \"Please do not kill it, I do not have this species in my notes.\""
+  },
+  {
+   "role": "user",
+   "content": "I put my arm out to stop Mira. \"Not with your hands. Tobbe, have you got a cup?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *passes over a tin cup at full arm's length* \"Here. Tobbe will stay over here. Tobbe is very brave with wolves, not with small things.\"\nMira: \"If you put the cup over it, I can slide a page of my notebook underneath and look at it properly.\"\nBrennic: \"Use a blank page. If it stings the map, she'll cry for a week.\""
+  },
+  {
+   "role": "user",
+   "content": "I trap it, Mira sketches it through the rim, and then I carry it well away from camp and let it go under a rock."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"Thank you, that was extremely kind. Halvard's Atlas says the hill scorpions are not deadly, but I would rather not test his accuracy on anyone's ankle.\"\nTobbe: *relights the fire, humming shakily* \"Everyone shake boots now. Tobbe's rule.\"\nBrennic: *finally tips out his own boot* \"Empty. Shame. Wanted company.\""
+  }
+ ]
+}

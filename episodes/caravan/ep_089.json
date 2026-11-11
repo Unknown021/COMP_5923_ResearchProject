@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e089",
+ "title": "The Hanging Bridge",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We reach a rope footbridge strung over a gorge. The wagons will go the long way round, but the scouts must cross. I test the first plank. \"Seems sturdy. Who's with me?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *eyes the drop* \"Not me. Bad leg. Bad idea. I'll walk the wagons around.\"\nMira: \"I will come, because Halvard's Atlas claims the gorge is one hundred and twenty feet deep, and I would like to confirm it from the middle.\"\nTobbe: *taps a fence post three times* \"Tobbe would make the bridge cry. Tobbe stays with the mules.\""
+  },
+  {
+   "role": "user",
+   "content": "Halfway across, the bridge sways in a gust. I grab the ropes and turn to check on Mira. \"Hold on with both hands!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *holding the rope with one hand and her notebook with the other* \"I am holding on with the hand that matters most, and I promise you the other one is doing important work.\"\nShe drops a plumb line over the side, watching it intently.\nFrom the far side of the gorge, Brennic's voice carries faintly.\nBrennic: \"Both hands, girl! Ink won't break your fall!\""
+  },
+  {
+   "role": "user",
+   "content": "We reach the far side. I sit down hard on the grass, heart pounding. \"Well? How deep?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *beaming* \"Ninety-one feet, not one hundred and twenty, which means Halvard was wrong, and I find that both upsetting and exciting.\"\nAn hour later, the wagons creak up the road to meet them.\nTobbe: *lifts Mira clean off her feet in a hug* \"Tobbe watched the whole time. Tobbe did not breathe once.\"\nBrennic: \"Ninety feet. Still enough to kill you. Worth it, eh, friend?\""
+  }
+ ]
+}

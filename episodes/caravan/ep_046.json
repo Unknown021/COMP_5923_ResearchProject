@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e046",
+ "title": "The Landslide",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Rounding a bend in the gorge, I raise my hand to stop the wagons. Fresh rock and mud block the road completely."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *spits* \"Wonderful. Mountain's got opinions.\"\nTobbe: *taps the wagon's wooden rail* \"Rocks falling is bad luck. Tobbe knocks wood so no more fall.\"\nMira: *climbs down, staring up at the scarred slope* \"The rock face shows fresh layers that I have never seen described, and I should very much like a sample before anyone moves anything.\""
+  },
+  {
+   "role": "user",
+   "content": "I grab Mira's sleeve before she wanders under the loose slope. \"Samples later. Is there another road?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *blinks, then pushes up her spectacles* \"Halvard's Atlas shows a goat track along the eastern ridge, although it notes that the track is unsuitable for laden wagons and therefore of little use to us.\"\nBrennic: \"So we dig. Who's paying for the digging, eh, friend? Not in my contract.\"\nTobbe: \"Tobbe will dig. Tobbe's arms are good for something besides stirring soup.\""
+  },
+  {
+   "role": "user",
+   "content": "I strip off my coat and work beside Tobbe, rolling stones aside while Brennic keeps watch on the slope above."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *heaves a boulder the size of a barrel, humming tunelessly* \"You are strong for a small person. Tobbe is proud of you.\"\nBrennic: *eyes on the cliff, voice too casual* \"Pebble moved. Just a pebble. Probably. Dig faster.\"\nMira: *sits safely on the wagon seat, wrapping a rock chip in her handkerchief* \"I have taken my sample from the cleared stones, so you see I am perfectly safe, and the road should be passable in about another hour.\""
+  }
+ ]
+}

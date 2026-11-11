@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e095",
+ "title": "The Marble Quarry",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We pass a working marble quarry. A foreman runs out shouting that they're about to blast. I halt the wagons. \"How long do we wait?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *already backing the mules* \"Long as it takes. Seen powder go wrong. Took a dock with it.\"\nTobbe: *covers a mule's ears with his huge hands* \"Tobbe will hold them. Loud noises make mules sad.\"\nMira: \"I would actually like to watch, because the way the stone splits tells you a great deal about the layers beneath, and Halvard says very little about the geology here.\""
+  },
+  {
+   "role": "user",
+   "content": "I pull Mira back behind a boulder as she edges forward. \"Watch from here. Please.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *peering over the boulder* \"This is a perfectly good vantage point, and I was not going any further, I promise you.\"\nA horn sounds. Then a deep, rolling boom shakes the ground, and white dust billows up the hill.\nTobbe: *knocks hard on the wagon side three times, eyes squeezed shut* \"Tobbe hates that. Tobbe hates that very much.\"\nBrennic: \"Nobody dead. Good blast.\""
+  },
+  {
+   "role": "user",
+   "content": "When the dust clears, the foreman waves us through and offers a chunk of white marble as an apology. \"Anyone want a souvenir?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Heavy. Worthless. Unless you sell it to a rich fool. Know any, eh, friend?\"\nMira: *takes it reverently* \"There are fossil shells in this piece, tiny ones, which means this whole mountain was once under the sea, and I find that astonishing.\"\nTobbe: *peers at the stone* \"Tobbe will use it to crush garlic. Grandmother had a stone like this.\"\nMira hesitates, then hands it over."
+  }
+ ]
+}

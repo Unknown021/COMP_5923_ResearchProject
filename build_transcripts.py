@@ -12,7 +12,10 @@ Output per (scenario, depth):
   transcripts/<name>_<depth>.manifest.json total tokens + each fact's actual offset
   transcripts/<name>_<depth>_control.json  filler only, no facts (when control.enabled)
 
-Starts llama-server with the first quant in the config to use the model's own tokenizer.
+Starts llama-server with the first quant in the config to use the model's own tokenizer. Every
+quant of one model shares the same tokenizer, so --model-path can point at any of them (e.g. a
+local Q4_K_M when the config describes the rental machine). The tokenizer-only server runs on the
+CPU with a small context, since /tokenize and /apply-template need neither.
 """
 
 import argparse
@@ -131,13 +134,22 @@ def write_json(path, data):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--config", default="config/experiment.yaml")
+    ap.add_argument("--model-path", help="GGUF to tokenize with (default: first quant in the config)")
+    ap.add_argument("--server-binary", help="llama-server to use (default: server.binary in the config)")
     args = ap.parse_args()
     cfg = load_config(args.config)
 
+    # Tokenizer-only server: CPU, small context; the token counts do not depend on either
+    cfg["server"] = {**cfg["server"], "ctx_size": 2048, "n_gpu_layers": 0}
+    if args.server_binary:
+        cfg["server"]["binary"] = args.server_binary
     s = cfg["server"]
     server = LlamaServer(s["host"], s["port"])
-    first_quant = next(iter(cfg["model"]["quants"].values()))
-    model_path = Path(cfg["model"]["dir"]) / first_quant["file"]
+    if args.model_path:
+        model_path = Path(args.model_path)
+    else:
+        first_quant = next(iter(cfg["model"]["quants"].values()))
+        model_path = Path(cfg["model"]["dir"]) / first_quant["file"]
     log_path = ROOT / "logs" / f"build_transcripts_{datetime.now():%Y%m%d-%H%M%S}.log"
     print(f"starting llama-server for tokenization ({model_path.name})")
     proc = start_server(cfg, model_path, log_path)
@@ -166,7 +178,8 @@ def main():
                     write_json(out_dir / f"{stem}.json",
                                {"scenario": name, "depth": depth, "condition": condition, "messages": messages})
                     write_json(out_dir / f"{stem}.manifest.json",
-                               {**manifest, "validation_errors": errors})
+                               {**manifest, "tokenizer_model": model_path.name,
+                                "validation_errors": errors})
 
                     positions = ", ".join(f"{k}@{v['relative_position']:.3f}" for k, v in manifest["facts"].items())
                     status = "OK" if not errors else "FAILED"

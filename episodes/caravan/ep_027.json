@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e027",
+ "title": "The Leaking Barrel",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I smell vinegar and wine near the second wagon and find a barrel dripping red onto the boards. \"We've got a leak here!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *limps over and sniffs* \"Cheap red. Smells like feet. Still, cargo's cargo.\"\nTobbe: *presses a huge thumb over the crack* \"Tobbe holds it. Someone find a plug.\"\nMira: \"There is a stave cracked along the grain, likely from the jolting on the last stretch of road.\""
+  },
+  {
+   "role": "user",
+   "content": "I dig through the supply crate and come back with a wooden peg and a mallet. \"Hold still, Tobbe.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *nods solemnly* \"Tobbe is a statue.\"\nThe mallet taps the peg home, and the dripping slows to nothing.\nBrennic: \"Good work. Merchant docks our pay for spills. Every drop's yellow, eh, friend?\"\nMira: *jots figures* \"By my estimate we lost perhaps a pint, which I do not think is enough to trouble anyone.\""
+  },
+  {
+   "role": "user",
+   "content": "I look at the puddle on the boards. \"Shame to waste it. Tobbe, any use for spilled wine?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *brightens* \"Tobbe has an empty jug. Wine for the stew tonight.\"\nBrennic: \"Stew's the only thing that wine's fit for.\"\nMira: \"I would be curious to taste the result, though I do not normally drink wine, purely for the sake of the record.\"\nTobbe: *taps the barrel lid* \"No more cracks, please.\""
+  }
+ ]
+}

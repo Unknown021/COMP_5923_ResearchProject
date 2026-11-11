@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e067",
+ "title": "The Sunburn",
+ "turns": [
+  {
+   "role": "user",
+   "content": "After a long day on open grassland, I notice Tobbe's scalp has turned bright red. \"Tobbe, your head's burnt.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *touches his scalp and winces* \"Ow. Tobbe forgot the cap. The carp is cooking.\"\nBrennic: *grinning* \"Carp's done. Smells about right.\"\nMira: \"There is a plant in Halvard's Atlas called sweet-leaf that grows along streams in this region, and the herbalists of Tessaly use its sap for burns, so if we stop by the next water I will look for it.\""
+  },
+  {
+   "role": "user",
+   "content": "I hand Tobbe a damp cloth to cover his head until we reach the stream."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *drapes the cloth over the tattoo, sighing* \"Better. You are kind. Tobbe will make you the good biscuits.\"\nBrennic: \"I want biscuits too. I made the joke. Jokes are work.\"\nMira: \"I am not entirely sure the jokes count as work, Brennic, though I admit they are regular.\""
+  },
+  {
+   "role": "user",
+   "content": "At the stream Mira finds the plant, and I help her crush the leaves into a paste."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *ink-stained fingers now green as well* \"Hold still, Tobbe, I need to cover the whole fish, including the fins, or it will peel unevenly.\"\nTobbe: *kneeling so she can reach, eyes closed* \"Cool. Very cool. Tobbe is a green carp now.\"\nBrennic: \"Look at him. Pond monster. Should charge folk to see it, eh, friend?\""
+  }
+ ]
+}

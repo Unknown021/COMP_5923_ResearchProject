@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e104",
+ "title": "The Midnight Bread",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I can't sleep, so around midnight I wander over to the cook fire and find Tobbe kneading dough. \"Bit late for baking, isn't it?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *humming tunelessly as his enormous hands slowly fold the dough* \"Bread needs the night to rise. Grandmother said bread is like a sleeping baby. You must be gentle.\"\nBrennic: *from under a blanket nearby, eyes still shut* \"Smells like home. Not mine. Somebody's. Keep it down, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "I offer to help with the kneading. Tobbe shows me how."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: \"Push with the heel. Fold. Turn. Tobbe learned this before Tobbe learned to fight.\" *gently guides your wrist* \"Softer. You are not punching.\"\nMira: *emerges from her tent, spectacles crooked, notebook already in hand* \"I heard voices and assumed it was something interesting, and I see that it is, because I have never once written down a bread recipe and Halvard's Atlas says nothing whatsoever about regional baking.\""
+  },
+  {
+   "role": "user",
+   "content": "I laugh and ask Tobbe what his grandmother put in her bread."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *smiles shyly* \"Caraway. Honey. A little ash from the fire, for luck.\" *taps the wooden kneading board* \"Always for luck.\"\nMira: \"Ash is not an ingredient I would have expected, although I suppose it would change the crumb; may I write that down?\"\nBrennic: *rolls over* \"Write it. Bake it. Then sleep. All of you.\"\nTobbe: \"Tobbe will save Brennic the first loaf. Brennic is grumpy when he is hungry.\""
+  }
+ ]
+}

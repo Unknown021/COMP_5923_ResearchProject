@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e036",
+ "title": "Oak-Gall Ink",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Mira is shaking her last bottle of ink and looking miserable. I ask if we can buy more in the next town."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"The next town is four days away according to Halvard's Atlas, and I cannot afford to leave four days of the route unmapped.\"\nBrennic: \"Use charcoal. Soot. Blood. I've signed worse.\"\nTobbe: *peeks at her ink-black fingers* \"Tobbe's grandmother made ink. From the oak balls.\""
+  },
+  {
+   "role": "user",
+   "content": "I spot an oak by the road covered in galls and start knocking them down with the butt of my spear."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *catches them in his apron, humming* \"Crush them. Soak in vinegar. Rusty nail in the pot.\"\nMira: *eyes bright* \"Iron salts and tannin, of course, and I am embarrassed that I did not think of it myself.\"\nBrennic: \"Rusty nails I have. Plenty. You want a few, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "By evening the pot is black and smells sharp. I strain it through a cloth into Mira's bottle."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *dips a pen and draws a careful line* \"It is darker than guild ink and it does not bleed, which means I may have to write a letter to the Collegium about it.\"\nTobbe: *proud, taps the oak trunk* \"Grandmother is clever. Tobbe tells her ghost thank you.\"\nBrennic: \"Smells like a tannery. But it works.\""
+  }
+ ]
+}

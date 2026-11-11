@@ -122,7 +122,7 @@ def main():
         done = {r["trial_id"] for r in read_jsonl(out)}
 
     s = cfg["server"]
-    server = LlamaServer(s["host"], s["port"])
+    server = LlamaServer(s["host"], s["port"], s.get("request_timeout_s", 600))
     for quant, qcfg in cfg["model"]["quants"].items():
         if args.quants and quant not in args.quants:
             continue

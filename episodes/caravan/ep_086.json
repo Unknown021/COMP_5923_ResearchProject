@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e086",
+ "title": "The Bell Tower View",
+ "turns": [
+  {
+   "role": "user",
+   "content": "In the market town, I pay the sexton two coppers so Mira can climb the bell tower. I follow her up the stairs. \"Go on. You've been staring at it all morning.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *breathless, ink already on her fingers* \"Thank you, truly. From the top I can take bearings on every road leading out of this valley, and Halvard's Atlas places only three of them correctly.\"\nBelow, in the square, Brennic leans against a well.\nBrennic: *calling up* \"Don't touch the rope. Whole town'll think it's a fire.\""
+  },
+  {
+   "role": "user",
+   "content": "At the top I hold her compass steady against the wind while she sketches. \"What's wrong with the fourth road?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"It does not exist in the Atlas at all, which means it is either very new or very secret, and I find both of those possibilities thrilling.\"\nShe leans out between the bells, pencil moving.\nFar below, Tobbe waves a loaf of bread.\nTobbe: \"Tobbe bought warm bread! Come down before it is cold bread!\""
+  },
+  {
+   "role": "user",
+   "content": "I spot riders on the secret road, moving fast toward town. I call down. \"Brennic! Riders, east road, six of them.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *straightens, hand to his belt* \"Uniforms or rags, eh, friend?\"\nMira: \"They wear grey cloaks with red bands, which I believe are the colours of the valley reeve.\"\nBrennic: \"Worse. Uniforms.\" *limps toward the wagons* \"We leave after the bread.\"\nTobbe: *tucks the loaf under one huge arm, humming nervously* \"Tobbe will carry the bread. Bread is not afraid of reeves.\""
+  }
+ ]
+}

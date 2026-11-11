@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e090",
+ "title": "The Scarecrow Lookout",
+ "turns": [
+  {
+   "role": "user",
+   "content": "At dusk I spot a figure standing motionless on a hill above the road. I signal the wagons to halt and draw my bow. \"Someone's watching us.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *drops low behind the wagon* \"Bandit lookout. Classic. Count to twenty, more come.\"\nTobbe: *pulls the mules close, humming tight and fast* \"Tobbe will keep the animals safe. Nobody touches the animals.\"\nMira: *squints through her spectacles* \"I do not wish to contradict anyone, but I believe its head is a turnip.\""
+  },
+  {
+   "role": "user",
+   "content": "I lower the bow a little and creep up the hill to look. It's a scarecrow in an old soldier's coat. I call back. \"It's straw!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *stands, brushing off his knees* \"Knew that. Testing you.\"\nTobbe: *laughs, a huge rumble* \"Tobbe was very brave against the turnip man.\"\nMira: \"The coat is a reeve's coat from at least two decades ago, and I would like to sketch the insignia before the light goes.\""
+  },
+  {
+   "role": "user",
+   "content": "I find a scrap of paper pinned inside the coat. I bring it down. \"There's a note. Says 'For the crows, not for you.'\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *snorts* \"Farmer with a sense of humour. Rare. Leave it be, eh, friend?\"\nMira: *copies the words carefully into her notes* \"I am keeping a record of every roadside message we find, and this is the most polite one so far.\"\nTobbe: *pats the scarecrow's straw arm gently as they pass* \"Good night, turnip man. Tobbe is sorry he was scared of you.\"\nHe raps the fence post twice for luck."
+  }
+ ]
+}

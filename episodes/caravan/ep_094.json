@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e094",
+ "title": "The Barber's Chair",
+ "turns": [
+  {
+   "role": "user",
+   "content": "In a riverside town I spot a barber's shop and push Brennic toward it. \"You look like a bandit. Get a shave. I'll pay.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *rubs his stubble* \"Free shave? Fine. Not touching the ear, though.\"\nThe barber eyes the brass ring in his scar tissue and swallows.\nMira: \"I will wait outside, because I would like to copy the town notices on the barber's door, and some of them are older than Halvard's Atlas.\"\nTobbe: *ducking under the doorframe* \"Tobbe wants a shave too. Only the head. The carp needs to breathe.\""
+  },
+  {
+   "role": "user",
+   "content": "Halfway through the shave the barber asks Brennic how he lost his ear. I watch Brennic's face."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *very still under the razor* \"Shaving accident. Cheap barber. Careful, eh, friend?\"\nThe barber's hand trembles. He finishes very, very slowly.\nTobbe: *laughs so hard the chair under him creaks* \"Brennic is joking. Tobbe thinks Brennic is joking.\"\nBrennic: *deadpan* \"Mostly.\""
+  },
+  {
+   "role": "user",
+   "content": "We step back outside. Brennic looks almost respectable. Mira looks up from her notes. I grin. \"Well? What do you think?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *pushes up her spectacles, studying him* \"You look approximately six years younger, and I mean that as a compliment, although I am not certain you will take it as one.\"\nBrennic: \"Younger means easier to recognise. Wanted posters.\" *dry smile* \"Joking. Probably.\"\nTobbe: *running a hand over his gleaming scalp* \"Tobbe's carp is very shiny now. Good day.\""
+  }
+ ]
+}

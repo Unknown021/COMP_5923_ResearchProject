@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e087",
+ "title": "The Runaway Hens",
+ "turns": [
+  {
+   "role": "user",
+   "content": "A wheel hits a rut and the crate of laying hens on the back wagon bursts open. I jump down. \"Chickens loose! Everyone grab one!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *drops his spoon and spreads his arms wide* \"Little ones, no! Come to Tobbe! Tobbe has corn!\"\nBrennic: *doesn't move from the driver's bench* \"Twelve hens. Worth less than my time.\"\nMira: \"I would like to point out that one of them has gone directly into the bramble hedge, and I do not think it intends to come back out.\""
+  },
+  {
+   "role": "user",
+   "content": "I crawl into the bramble after the hen, getting scratched to pieces. \"Brennic, they're eggs for the next two weeks. Help.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *sighs, climbs down with his limp* \"Fine. River trick.\" *flaps his coat low and slow, herding three hens into a corner* \"Smuggled geese once. Worse temper.\"\nTobbe: *kneels, letting a hen climb into his cupped hands, humming to it* \"There. Tobbe has you. Nobody will make you into soup today.\"\nMira: *writing* \"I am recording that the hens respond better to humming than to shouting, which is a useful observation.\""
+  },
+  {
+   "role": "user",
+   "content": "I emerge from the bramble with the last hen, bleeding from a dozen scratches. \"That's all twelve. Right?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *counts twice* \"I count eleven, and I am quite certain of my arithmetic.\"\nBrennic: \"Eleven. One's a fox's dinner now. Bad luck, eh, friend?\"\nTobbe: *gasps and knocks on the crate lid* \"Do not say bad luck near the hens!\"\nA muffled cluck comes from inside Tobbe's apron pocket. He looks down, astonished. \"Oh. Twelve.\""
+  }
+ ]
+}

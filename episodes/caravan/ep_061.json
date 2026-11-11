@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e061",
+ "title": "The Farrier at Coldbrook",
+ "turns": [
+  {
+   "role": "user",
+   "content": "In the village of Coldbrook I lead the guide's horse to the farrier, a big bearded man. \"She's thrown a shoe on the left fore.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *leaning on the fence, taking weight off his bad leg* \"Old shoe was cheap. New one better not be. What's your rate, eh, friend?\"\nTobbe: *stroking the mare's nose, humming* \"Good girl. Brave girl. Tobbe is here. Nothing will hurt.\"\nMira: \"While he works, I would like to ask him how far it is to the next village, because Halvard's Atlas gives two figures on two separate pages and they differ by four miles.\""
+  },
+  {
+   "role": "user",
+   "content": "The farrier says the mare needs all four shoes, not just one. I raise an eyebrow at Brennic."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"All four. Of course. Next he'll say she needs a new tail.\"\nMira: *kneels by the hoof, oblivious to the mare shifting her weight* \"He is right, actually, because the back shoes are worn so thin I can nearly see through the nail holes.\"\nTobbe: *gently lifts Mira back by the collar* \"Not so close to the kicking end, little map lady.\""
+  },
+  {
+   "role": "user",
+   "content": "I pay for all four shoes from the caravan purse and watch the work."
+  },
+  {
+   "role": "assistant",
+   "content": "The farrier works fast, sparks spitting from the anvil.\nTobbe: *flinches at the hiss of hot iron and rubs his scarred forearms without seeming to notice* \"Tobbe does not like the hot smell. Old memories.\"\nBrennic: *quietly* \"Then come stand upwind. With me.\"\nMira: \"He says it is eleven miles to the next village, which matches neither of Halvard's figures, and so I will trust the man who actually lives here.\""
+  }
+ ]
+}

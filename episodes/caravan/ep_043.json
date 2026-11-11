@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e043",
+ "title": "The Salt Flats Mirage",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I shade my eyes and point at the shimmering sheet of water on the horizon. \"Is that a lake? I thought this whole stretch was dry.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *squints, copper eyes narrowed to slits* \"Dry as a priest's purse. That's no lake. Flats lie.\"\nMira: *pushes her spectacles up her nose* \"It is a mirage, caused by heated air bending the light, and Halvard's Atlas warns that travellers have walked a full day toward it and found nothing but salt crust.\"\nTobbe: *hums, patting the lead ox's neck* \"The oxen think it is water too. Tobbe will give them a drink so they do not feel cheated.\""
+  },
+  {
+   "role": "user",
+   "content": "\"So how far is the real well?\" I ask, tipping my waterskin and finding it lighter than I'd like."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"Halvard's Atlas places the Tern Well eleven miles east of the second cairn, and since we passed the second cairn shortly after noon, I estimate four hours at our present pace.\"\nBrennic: \"Four if the axles hold. Six if they don't. Still want the bad news, eh, friend?\"\nTobbe: *raps his knuckles hard on the wagon's side* \"No talk of axles breaking. Tobbe knocks wood. Now it is safe.\""
+  },
+  {
+   "role": "user",
+   "content": "I soak a cloth, tie it over my head, and offer another to Mira, who keeps drifting away from the wagon to sketch the shimmer."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *takes it without looking, still drawing* \"Thank you. Do you see how the far hills seem to float above the ground? I would very much like to record the exact hour the effect begins.\"\nBrennic: \"Record it from the wagon. Last fool who wandered off out here, we found his boots.\"\nMira: \"Only his boots?\"\nBrennic: \"Didn't look any further.\"\nTobbe: *gently steers Mira back by the elbow* \"Tobbe will carry the drawing board. Mira walks in the shade. Everybody is happy.\""
+  }
+ ]
+}

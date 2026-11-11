@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e071",
+ "title": "The Lame Heron",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I spot a grey heron dragging one wing in the shallows beside the road and call a halt. \"Something's hurt down there.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *sets down the water bucket and wades in up to his knees, humming low* \"Shh, little bird. Tobbe is slow. Tobbe is friend.\"\nBrennic: *leans on the wagon rail* \"Herons bite. Go for the eyes. Still want it, eh, friend?\"\nMira: *pushes her spectacles up* \"I believe the wing is not broken but tangled, because I can see a loop of fishing line around the joint.\""
+  },
+  {
+   "role": "user",
+   "content": "I pass Tobbe my belt knife, handle first. \"Cut it loose. I'll hold its head if you can't.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *cups the heron's head in one huge scarred hand, gentle as lifting an egg* \"No need. Tobbe has it.\"\nThe line parts. The bird stands very still, then shakes itself out.\nMira: *already sketching* \"The grey heron is not recorded this far upriver in Halvard's Atlas, so I shall make a note of it in the margin.\"\nBrennic: \"Line's from a poacher's trap. Fresh, too. Someone's close.\""
+  },
+  {
+   "role": "user",
+   "content": "The heron lifts off over the reeds. I hand Tobbe a rag for his hands. \"Good work. Let's move before the poacher comes looking.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *wipes his hands, beaming* \"Good bird. Tobbe will make fish soup tonight, but not heron soup.\" *taps the wagon's wooden side* \"Luck stays with us.\"\nBrennic: *clicks the mules on* \"Saved a bird. Lost an hour. Fine trade, eh, friend?\"\nMira: \"I would argue it was a very fine trade, Brennic, because I now have the first sketch of that species anyone has made in this valley.\""
+  }
+ ]
+}

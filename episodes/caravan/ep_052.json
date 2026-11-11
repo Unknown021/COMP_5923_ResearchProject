@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e052",
+ "title": "The Spice Auction",
+ "turns": [
+  {
+   "role": "user",
+   "content": "In the river market of Sallow Quay, a spice auction is drawing a crowd. I nudge Tobbe. \"Need anything for the pot?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *eyes wide, sniffing the air* \"Red pepper. Smoke salt. Tobbe smells grandmother's kitchen here.\"\nBrennic: \"Spice traders. Worst thieves on the water. Know how I know, eh, friend?\"\nMira: \"I would guess that you once smuggled spice yourself, Brennic, which would explain the way you are counting the guards.\""
+  },
+  {
+   "role": "user",
+   "content": "I watch the auctioneer and notice the same man keeps bidding prices up and never buying. I point him out quietly."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *grins crookedly* \"Shill. Good eye. He works for the house. Drives the price high.\"\nMira: \"That is dishonest, and I find myself wishing to write down his face so the next caravan is warned.\"\nTobbe: *frowns* \"Tobbe does not like cheaters. Cheaters spoil the soup.\""
+  },
+  {
+   "role": "user",
+   "content": "When the next lot of red pepper comes up, I bid once and then stare hard at the shill until he backs off."
+  },
+  {
+   "role": "assistant",
+   "content": "The shill coughs, looks at your sword, and melts into the crowd. The auctioneer sighs and drops his hammer at your bid.\nBrennic: \"Cheap pepper. Good work. Didn't even need yellow for bribes.\"\nTobbe: *lifts the sack like a newborn, humming happily* \"Tonight Tobbe makes the red stew. It makes your nose run, but your heart warm.\"\nMira: \"I shall record both the price and the method by which it was achieved, in case the Collegium ever needs to buy pepper.\""
+  }
+ ]
+}

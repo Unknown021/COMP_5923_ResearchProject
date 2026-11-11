@@ -1,0 +1,70 @@
+# Full run (check-in #4): every quant, depth and seed on one rented RTX 4090 (24 GB).
+# Same schema as experiment.yaml (the pilot); only the values differ.
+# Paths are for the rental box as set up by rental/setup.sh.
+
+run_name: full_v1
+
+server:
+  binary: /workspace/llama.cpp/build/bin/llama-server
+  build: b11936                   # built from the b11936 tag with CUDA by rental/setup.sh
+  host: 127.0.0.1
+  port: 8080
+  ctx_size: 33792                 # 32K transcript + room for the probe and reply
+  n_gpu_layers: 99                # every layer on the GPU
+  n_parallel: 1                   # one slot -> whole context belongs to one conversation
+  cache_ram_mib: 0                # slot already reuses the shared prefix; no host-RAM cache
+  flash_attn: "on"
+  # KV cache stays at default f16; do NOT quantize it (confounds the weight-quant comparison)
+
+model:
+  name: Llama-3.1-8B-Instruct
+  source: bartowski/Meta-Llama-3.1-8B-Instruct-GGUF   # imatrix quants; every level from this repo
+  dir: /workspace/models
+  quants:                         # run order; sha256 logged with every trial
+    Q8_0:   {file: Meta-Llama-3.1-8B-Instruct-Q8_0.gguf}
+    Q6_K:   {file: Meta-Llama-3.1-8B-Instruct-Q6_K.gguf}
+    Q5_K_M: {file: Meta-Llama-3.1-8B-Instruct-Q5_K_M.gguf}
+    Q4_K_M: {file: Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf}
+    Q3_K_M: {file: Meta-Llama-3.1-8B-Instruct-Q3_K_M.gguf}
+
+sampling:                         # Meta's default generation_config for Llama-3.1-8B-Instruct
+  temperature: 0.6
+  top_p: 0.9
+  max_tokens_recall: 150
+  max_tokens_persona: 400
+  cache_prompt: true
+
+seeds: [1, 2, 3, 4, 5]
+
+depths: [8192, 16384, 32768]
+
+position_tolerance: 0.02
+
+scenarios: [caravan]
+
+control:
+  enabled: true                   # filler-only transcript, no facts, no card; recall probes only
+  quant: Q8_0
+
+judge:
+  backend: cli
+  model: claude-opus-5-5
+  effort: medium
+  shuffle_seed: 0
+  repeat_fraction: 0.10           # share of persona items re-judged for self-consistency
+  prompt_file: prompts/judge_persona.md
+
+generator:
+  backend: cli
+  model: claude-opus-5-5
+  effort: medium
+
+paths:
+  scenarios: scenarios
+  characters: characters
+  facts: facts
+  episodes: episodes
+  transcripts: transcripts
+  raw: results/raw
+  scored: results/scored
+  judged: results/judged

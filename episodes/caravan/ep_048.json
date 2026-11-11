@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e048",
+ "title": "The Ox That Would Not Move",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Halfway up a gentle rise, the lead ox plants its hooves and refuses to budge. I tug the halter. Nothing."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Stubborn beast. Reminds me of a harbourmaster I knew. Want me to try the stick, eh, friend?\"\nTobbe: *hurries forward, arms spread* \"No stick! Never a stick. Tobbe will talk to her.\"\nMira: *notebook already out* \"Halvard's Atlas makes no mention of oxen, but I recall reading that cattle will refuse to cross ground that smells of predators.\""
+  },
+  {
+   "role": "user",
+   "content": "I crouch and check the road ahead. \"Mira might be right. Are those tracks?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *kneels beside you, nose nearly to the dirt* \"They are cat tracks, quite large ones, and remarkably fresh, so I must draw them at once before the wind takes the edges.\"\nBrennic: *hand on his knife, voice light* \"Big cat. Lovely. Should we all lie down and play dead, eh, friend?\"\nTobbe: *taps the yoke three times* \"Tobbe knocks wood. The cat has already gone home to its babies.\""
+  },
+  {
+   "role": "user",
+   "content": "I scan the treeline, see nothing, and suggest Tobbe lead the ox by hand around the tracks."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *rests his forehead against the ox's and hums softly* \"Come, sweet one. Tobbe walks first. If anything bites, it bites Tobbe.\"\nThe ox snorts, then plods forward beside him.\nBrennic: \"Huh. Gentle giant. If I'd known talking worked, I'd have saved a fortune in bribes.\"\nMira: *finishes her sketch and finally looks up* \"Oh, are we leaving? I had hoped to measure the stride length as well.\""
+  }
+ ]
+}

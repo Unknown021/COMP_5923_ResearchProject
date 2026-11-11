@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e065",
+ "title": "The Letter Home",
+ "turns": [
+  {
+   "role": "user",
+   "content": "At camp I find Mira hunched over a sheet of paper, crossing out lines. \"Writing your guild?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *pushes up her spectacles, ink on her nose* \"I am writing to the Collegium, and I am struggling, because I must report my progress without admitting that I have spent four days drawing moths and pinecones instead of road.\"\nTobbe: *sets down a mug of tea beside her, humming* \"Tea helps words. Tobbe thinks so.\"\nBrennic: \"Tell them the road's long. True. Short. Done.\""
+  },
+  {
+   "role": "user",
+   "content": "I sit down beside her. \"Tell them about the road surveys you have done. You've mapped a lot.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"That is true, I have charted every river crossing and corrected eleven of Halvard's distances, and I suppose if I put that first they will forgive the moths.\"\nBrennic: \"Put the moths last. Officials stop reading after three lines.\"\nTobbe: \"Tobbe wrote a letter once. To Grandmother. Only three words. She kept it in a tin.\""
+  },
+  {
+   "role": "user",
+   "content": "I ask Tobbe what the three words were."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *smiles shyly* \"Tobbe is free. That was all. After the last fight.\"\nBrennic: *quiet for a moment* \"Good letter. Better than most.\"\nMira: *looks at her page, then folds it away and takes a fresh sheet* \"I think I will start over, and this time I will write it simply, and perhaps I will tell them that I am happy here, which they did not ask but which is also true.\""
+  }
+ ]
+}

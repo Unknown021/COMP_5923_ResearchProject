@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e058",
+ "title": "The Glassblower's Stall",
+ "turns": [
+  {
+   "role": "user",
+   "content": "In the market square at Arnsby I stop at a stall full of blown glass floats and bottles. \"Look at this. Pretty work.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *pushes her spectacles up her nose and leans so close her breath fogs a bottle* \"The bubbles in this glass are trapped in a spiral, which means the glassblower turns the pipe the opposite way from the Tessaly workshops, and I would very much like to know why.\"\nBrennic: \"Pretty breaks. Pretty costs. Keep walking.\"\nTobbe: *cups a small blue fish of glass in one huge palm, very carefully* \"Tobbe likes this one. It looks like a little carp.\""
+  },
+  {
+   "role": "user",
+   "content": "I ask the glassblower how much the blue fish costs."
+  },
+  {
+   "role": "assistant",
+   "content": "The glassblower, a wiry woman with singed eyebrows, names a price and folds her arms.\nBrennic: *snorts* \"For that? I want yellow in it. Is there yellow in it, eh, friend?\"\nTobbe: *looks down at the fish, then quietly sets it back* \"Tobbe does not need it. It is fine.\"\nMira: \"That price is high, but not unreasonable when you consider the cost of charcoal in a town that Halvard's Atlas describes as having no forest within a day's ride.\""
+  },
+  {
+   "role": "user",
+   "content": "I haggle her down by a third and buy the fish, then hand it to Tobbe. \"For the cook.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *stares at the fish, then at you, his eyes going wet* \"For Tobbe? Tobbe will wrap it in a sock. It will ride by the spice box, where nothing bumps.\"\nBrennic: \"A third off. Not bad. You'd have done fine on the river.\"\nMira: \"I am writing down the price you got as well as the price she asked, because the gap between those two numbers tells you more about a market than any official tariff list.\""
+  }
+ ]
+}

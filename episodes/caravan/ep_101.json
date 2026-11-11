@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e101",
+ "title": "The Juggler's Debt",
+ "turns": [
+  {
+   "role": "user",
+   "content": "In the square at Dunlow, a young juggler finishes his act, then sidles up to me and quietly asks if our caravan takes passengers. He says a moneylender's men are looking for him."
+  },
+  {
+   "role": "assistant",
+   "content": "The boy is maybe sixteen. His face is painted white and he still has three leather balls tucked under one arm.\nBrennic: *eyes him from the wagon seat* \"Passengers pay. Moneylender's men pay more. Which is worse for us, eh, friend?\"\nMira: \"If I may ask, how much do you owe, and to whom, since the sum will tell us a great deal about how hard they will pursue you?\""
+  },
+  {
+   "role": "user",
+   "content": "The boy says eight silver, to a man called Hask. I look at Brennic. \"Could we hide him?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Eight silver. Not worth a knife.\" *rubs the brass ring in his scar* \"Not worth a fight either.\"\nTobbe: *looks up from the stew pot and stops humming* \"Tobbe was a boy who owed. Bad men came every month. Tobbe does not like this Hask.\"\nMira: \"There is a flour wagon with a false bottom, which I noticed on the first day and have been meaning to ask about.\"\nBrennic: \"You weren't meant to notice that.\""
+  },
+  {
+   "role": "user",
+   "content": "I make the call. \"He rides in the flour wagon as far as the bridge. After that he's on his own.\" I hand the boy a cloak."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Fine. He juggles for his supper. Every night. And he pays when he's got yellow. Not before.\"\nTobbe: *pats the boy's painted cheek with a huge scarred hand* \"Tobbe will feed you. Tobbe likes juggling.\"\nMira: *writing* \"I shall list him in the manifest as 'one sack of flour, animated', which is not strictly accurate but is not strictly false either.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e075",
+ "title": "The Forged Map",
+ "turns": [
+  {
+   "role": "user",
+   "content": "In a market square a trader is selling maps of the road ahead. I bring one over to Mira. \"Is this any good?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *unrolls it, and her face goes very still* \"No. The river bends the wrong way, and the distances do not match Halvard's Atlas in any place I can check.\"\nBrennic: *snorts* \"Course it's bad. Map sellers lie. Like customs men. Like priests.\"\nTobbe: *looks over her shoulder* \"Tobbe cannot read maps. But this one has very nice colours.\""
+  },
+  {
+   "role": "user",
+   "content": "\"How bad is wrong? Bad enough to get someone killed?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"It shows a ford at a place where the river runs through a gorge, so yes, I believe a traveller who trusted it could drown.\"\nBrennic: *goes quiet a moment* \"Then it's not lying. It's murder with paint.\"\nTobbe: *cracks his knuckles, then stops himself* \"Tobbe will not hit. Tobbe will just stand near the man.\""
+  },
+  {
+   "role": "user",
+   "content": "I walk back with Tobbe looming behind me and tell the trader, loudly, that his gorge ford needs fixing before he sells another."
+  },
+  {
+   "role": "assistant",
+   "content": "The trader takes one look at Tobbe and begins rolling up his stock with great speed.\nTobbe: *smiles politely* \"Thank you. Tobbe likes honest maps.\"\nBrennic: \"Look at him run. Better than a fine, eh, friend?\"\nMira: \"I am going to write to the Collegium about him, because a bad map is worse than no map at all.\""
+  }
+ ]
+}

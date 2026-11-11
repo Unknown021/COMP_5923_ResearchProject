@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e077",
+ "title": "The Watcher on the Hill",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I notice a rider sitting on the ridge, keeping pace with us but never coming closer. I drop back to Brennic. \"See him?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *doesn't turn his head* \"Since noon. Scout. Counting wagons. Counting guards.\"\nMira: *squinting upward* \"I cannot see his face, but the horse is a hill pony, which Halvard's Atlas says are only bred in the villages north of here.\"\nTobbe: *quietly sets his big cleaver on the seat beside him* \"Tobbe will cook with this close by tonight.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Then let's give him something to count. I'll ride up the open slope where he can see my crossbow, and just wave.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Bold. Stupid. Might work. Want me to look twice as mean, eh, friend?\"\nTobbe: *stands up on the wagon to his full height and folds his arms* \"Tobbe will be very big.\"\nThe rider on the ridge watches you climb, sees the crossbow and the giant on the wagon, and wheels his pony away over the crest."
+  },
+  {
+   "role": "user",
+   "content": "I ride back down. \"He's gone. Doubled watch tonight anyway.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Agreed. Raiders like cheap work. We just got expensive.\"\nMira: \"I shall mark the ridge on my map with a small cross, so that the next caravan knows to be careful here.\"\nTobbe: *sits down again, relieved, and taps the wood of the bench* \"Tobbe will make strong tea for the night watch.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e030",
+ "title": "The Honey Seller",
+ "turns": [
+  {
+   "role": "user",
+   "content": "At a crossroads an old woman is selling honey from clay pots laid out on a blanket. I crouch and ask the price of a small pot."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *murmurs* \"Watch her thumb on the scale. Old trick.\"\nTobbe: *bends down, sniffing a pot* \"Heather honey. Grandmother used this for sore throats. Tobbe wants two.\"\nMira: \"I have read that heather honey from these hills was once traded as far as the coast, though Halvard's Atlas lists no apiaries along this road at all.\""
+  },
+  {
+   "role": "user",
+   "content": "She asks three silver a pot. I raise an eyebrow and offer one."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"One's generous. She's watering it. See how it runs, eh, friend?\"\nTobbe: *frowns* \"Brennic is not kind. Tobbe pays two. Bees work hard.\"\nMira: *tilts a pot to the light* \"It is rather thin, I will admit, but that may be the warmth of the afternoon and not any dishonesty on her part.\""
+  },
+  {
+   "role": "user",
+   "content": "The woman cackles, takes two coins, and slips a leaf-wrapped honeycomb into Tobbe's hands. I thank her and we walk back to the wagons."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *humming, beaming* \"She likes Tobbe. Comb for everyone tonight.\"\nBrennic: \"She likes his purse. Still. Fair comb. I'll take a corner, eh, friend?\"\nMira: \"I am going to mark this crossroads with a small bee in the margin, because a map ought to tell a traveller where to find something sweet as well as where the road bends.\""
+  }
+ ]
+}

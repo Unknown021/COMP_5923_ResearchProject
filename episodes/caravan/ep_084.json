@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e084",
+ "title": "The Leech Pond",
+ "turns": [
+  {
+   "role": "user",
+   "content": "The causeway is flooded knee-deep for a hundred yards. I wade in first to test the footing and lead the mules through."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *sitting high on the wagon seat, legs well out of the water* \"Mind the black water. Leeches. Big ones.\"\nMira: \"Halvard's Atlas describes this stretch as the Weeping Causeway, and says it floods every spring, but he does not mention leeches at all.\"\nTobbe: *wading behind the mules, holding their bridles* \"Tobbe does not mind leeches. Leeches mind Tobbe. Tobbe is too much to eat.\""
+  },
+  {
+   "role": "user",
+   "content": "On the far side I roll up my trousers. Three fat leeches are stuck to my shins. \"Wonderful.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *grins* \"Don't pull them. Head stays in. Goes bad. Want salt, eh, friend?\"\nTobbe: *already digging in the provisions* \"Tobbe has salt. Tobbe always has salt.\"\nMira: *crouching to stare at your shins* \"They are a striped kind, and if you can bear it for one moment longer I would like to count the stripes before Tobbe salts them.\""
+  },
+  {
+   "role": "user",
+   "content": "I sigh and hold still. \"One moment, Mira. Then salt.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *scribbling at speed* \"Seven stripes. Thank you. That is a very generous thing to do for science.\"\nTobbe: *sprinkles salt, and the leeches curl and drop off* \"There. Gone. Tobbe will wrap your legs in clean cloth.\"\nBrennic: \"Brave guard. Bled for a notebook. Put that on your grave.\""
+  }
+ ]
+}

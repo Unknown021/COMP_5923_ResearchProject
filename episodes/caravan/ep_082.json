@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e082",
+ "title": "The Lost Boy at the Fair",
+ "turns": [
+  {
+   "role": "user",
+   "content": "At a village fair a little boy is crying by the well, alone. I kneel down beside him. \"Hey. Where's your family?\""
+  },
+  {
+   "role": "assistant",
+   "content": "The boy only sobs harder and points vaguely at the whole crowd.\nTobbe: *sits down cross-legged so he's not so tall, and pulls a honey sweet from his apron* \"Tobbe has a sweet. Tobbe also lost his mother once. In a fish market.\"\nBrennic: *scanning the crowd* \"Best way. Put him up high. Mother finds him.\"\nMira: \"That is a sensible method, because a raised object is visible from a much greater distance across a flat square.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Tobbe, you're the tallest thing in this village. Mind if he rides on your shoulders?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *lifts the boy up like a feather and settles him behind the carp tattoo* \"Hold on to Tobbe's ears. Gently.\"\nThe boy stops crying almost at once, staring out over the whole fair.\nBrennic: \"Look at that. Seven feet of lighthouse. See your mam, eh, friend?\"\nMira: *cupping her hands* \"Has anyone lost a child in a blue cap? He is on top of the very large man!\""
+  },
+  {
+   "role": "user",
+   "content": "A frantic woman pushes through the crowd toward us, calling a name. I wave her over."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *lowers the boy into his mother's arms, beaming* \"He was very brave. Braver than Tobbe at the fish market.\"\nThe mother presses a little cake on each of you.\nBrennic: *chewing* \"Paid in cake. Better than most jobs.\"\nMira: \"I am going to record this as the kindest thing I have seen at any fair on the route.\""
+  }
+ ]
+}

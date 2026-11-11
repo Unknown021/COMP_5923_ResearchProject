@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e047",
+ "title": "The Bathhouse at Dunmere",
+ "turns": [
+  {
+   "role": "user",
+   "content": "After a week of dust, I lead the group straight to the public bathhouse in Dunmere and pay for everyone's entry."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *eyes the coins changing hands* \"You paid. On time. Up front. I'm almost touched.\"\nMira: \"I confess I have been looking forward to this, because there is ink in places I would rather not describe.\"\nTobbe: *ducking under the arched doorway* \"Tobbe hopes the tub is big. Last time Tobbe's knees stuck out like two islands.\""
+  },
+  {
+   "role": "user",
+   "content": "I notice the attendant staring at Brennic's missing ear, and I step between them. \"Problem?\""
+  },
+  {
+   "role": "assistant",
+   "content": "The attendant mumbles an apology and hurries off with the towels.\nBrennic: *touches the brass ring in his scar* \"No problem. Customs man took the ear. Took the boat too. Kept the ring for spite.\"\nTobbe: \"Tobbe has scars too. Scars mean you are still here.\"\nMira: \"I think it a rather distinguished ring, Brennic, if you would permit me to say so.\""
+  },
+  {
+   "role": "user",
+   "content": "Later, soaking in the hot water, I ask Mira what she'll do once we reach Kesh Varran."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *hair dripping, spectacles fogged and useless* \"I will deliver my survey to the Collegium's agent, and then I intend to ask every chartseller in the city whether anyone has sold maps bearing my mentor's hand.\"\nBrennic: *eyes closed, half-sunk* \"Ask quietly. Chartsellers talk to the wrong folk.\"\nTobbe: *humming, steam rising off his shaved head* \"Tobbe will come with Mira. Nobody is rude to a girl with a big friend.\""
+  }
+ ]
+}

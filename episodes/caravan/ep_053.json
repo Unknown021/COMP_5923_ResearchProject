@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e053",
+ "title": "The Foul Well",
+ "turns": [
+  {
+   "role": "user",
+   "content": "At a dusty crossroads, I lower the bucket into the well and haul it up. The water smells rotten. I pour it out and call the others over."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *steps back sharply, rapping a fence post* \"Bad water is bad luck. Tobbe knocks wood. Do not let the animals drink!\"\nBrennic: *sniffs, wrinkles his nose* \"Dead something down there. Badger. Or a tax collector. Either way, no drinking.\"\nMira: \"Halvard's Atlas lists this well as sweet and reliable, which means either the Atlas is out of date or something has happened very recently.\""
+  },
+  {
+   "role": "user",
+   "content": "I lower a lantern down on a rope to see what's at the bottom."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *leaning so far over the rim that her spectacles slip* \"I can see a shape, and I believe it is a sheep, which must have fallen in some days ago.\"\nBrennic: *hauls her back by her collar* \"Fall in after it and you'll float too. Next water's how far, eh, friend?\"\nMira: \"Seven miles, if the Atlas is right about that one.\""
+  },
+  {
+   "role": "user",
+   "content": "I mark the well with a warning sign scratched onto a board, then ration our water barrels for the walk."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *pats the oxen* \"The oxen drink first. Then Tobbe drinks last. Tobbe is big but Tobbe is patient.\"\nBrennic: \"Thoughtful, that sign. Next fool won't drink sheep soup. Good deed for the day.\"\nMira: *writing in tiny careful letters* \"I am correcting the Atlas in my margin, because the next cartographer deserves to know that this well cannot be trusted.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e078",
+ "title": "The Washed-Out Road",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We round a bend and the road just stops. Spring floods have torn a gully clean across it. I dismount to look."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *limps to the edge and spits* \"Six feet deep. Soft sides. Wagons won't cross. Not today.\"\nMira: \"According to Halvard's Atlas, the old drovers' track runs parallel about a mile east, although it is drawn with a dotted line, which usually means he never walked it himself.\"\nTobbe: *looks at the gully, then at the pile of loose stones beside it* \"Or Tobbe could fill it.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Fill it how deep, Tobbe? That's a lot of stone.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *already lifting a rock the size of a sheep* \"Tobbe carried bigger in the pits. Every day.\"\nBrennic: \"Two hours of rock. Or a mile of mystery track. Your call, eh, friend?\"\nMira: *watching Tobbe, wide-eyed* \"I think the stones would settle unevenly, but if we lay the flat ones on top it might hold the weight of one wagon at a time.\""
+  },
+  {
+   "role": "user",
+   "content": "I roll up my sleeves. \"Everyone carries. Mira, you pick the flat ones. Brennic, you tell us where.\""
+  },
+  {
+   "role": "assistant",
+   "content": "For two hours the caravan becomes a quarry. By the end the gully is a lumpy, solid ramp.\nBrennic: *pointing with his stick* \"Left. Left. No, your other left. Good.\"\nMira: *ink and mud on every finger* \"I have named this crossing in my notes, though I do not think the Collegium will accept the name Tobbe suggested.\"\nTobbe: *humming, dusting his hands* \"Tobbe's Bridge is a good name.\""
+  }
+ ]
+}

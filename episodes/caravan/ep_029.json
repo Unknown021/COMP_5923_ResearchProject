@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e029",
+ "title": "The Sheep Crossing",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I rein in at the front. A flock of sheep fills the road ahead, hundreds of them, and there's no shepherd in sight. \"Anyone know how to move sheep?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *leans on the wagon rail* \"Not my trade. Sheep don't float. Want me to shout at them, eh, friend?\"\nMira: \"Halvard's Atlas notes that the uplands here are common grazing, so I suspect the shepherd is somewhere on the slope and the flock has simply wandered down to the warmer road.\"\nTobbe: *climbs down, humming* \"Tobbe will walk slow. Sheep do not like fast.\""
+  },
+  {
+   "role": "user",
+   "content": "I follow Tobbe on foot and spread my arms wide so the flock can't bolt back toward the wagons."
+  },
+  {
+   "role": "assistant",
+   "content": "The flock parts around Tobbe like water around a boulder, bleating.\nTobbe: *scoops up a limping lamb* \"This one hurts its foot. Tobbe carries.\"\nBrennic: \"Now he's a shepherd. Who's cooking supper, eh, friend?\"\nMira: *pushes her spectacles up* \"I am counting them as they pass, and I make it one hundred and twelve, though the black-faced ones keep doubling back and spoiling my tally.\""
+  },
+  {
+   "role": "user",
+   "content": "A boy with a crook comes running down the hill, red-faced. I wave him over and point at Tobbe and the lamb."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *hands over the lamb gently* \"Small foot had a thorn. Tobbe took it out. Keep it warm.\"\nBrennic: \"Your flock blocked a paying road. Tell your father. No charge. This time.\"\nMira: \"Might I ask what you call this hill? It is unnamed on my sheet, and I would very much like to correct that before we move on.\""
+  }
+ ]
+}

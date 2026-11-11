@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e059",
+ "title": "The Moth Swarm",
+ "turns": [
+  {
+   "role": "user",
+   "content": "At dusk I light the lantern on the lead wagon, and within minutes it's covered in pale moths. \"Where did all these come from?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *already holding a jar* \"These are ash-wing moths, I am almost certain, and they are not supposed to be found this far west, so either Halvard's Atlas is mistaken or the moths have not read it.\"\nTobbe: *humming, gently waving a cloth* \"Shoo, little ones. Hot glass. You will burn your wings.\"\nBrennic: *swatting at his scarred ear* \"In the ring. They like the brass. Lovely.\""
+  },
+  {
+   "role": "user",
+   "content": "I laugh and try to pick a moth off Brennic's ear ring."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *jerks back* \"Hands off the ear. What's left of it. Want to lose a finger, eh, friend?\"\nTobbe: \"Moths on a man at night. Grandmother said that means a visitor is coming.\" *taps the wagon bed twice*\nMira: \"Interesting, because in Tessaly they say it means rain, and I wonder whether both sayings started from the same observation and simply wandered apart over the years.\""
+  },
+  {
+   "role": "user",
+   "content": "I shutter the lantern and the moths drift off into the dark. \"Better?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Better. Dark's honest. Moths aren't.\"\nMira: *holds her jar up to the starlight* \"I have kept three of them, and I will let them go at dawn once I have drawn the markings on their wings, which I do not think anyone has recorded properly.\"\nTobbe: \"Tobbe will put a bit of sugar water in the jar. Guests should eat.\""
+  }
+ ]
+}

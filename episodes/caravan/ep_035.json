@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e035",
+ "title": "The Wrong Fork",
+ "turns": [
+  {
+   "role": "user",
+   "content": "The road splits in two, and both branches look the same. I pull up and ask which way."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Left. Always left here. Trust me, eh, friend?\"\nMira: *unfolds a map, pushing up her spectacles* \"Halvard's Atlas is quite clear that the right fork descends to the river crossing, whereas the left one climbs toward a quarry that was abandoned some decades ago.\"\nTobbe: *taps the wagon side* \"Tobbe does not like guessing roads.\""
+  },
+  {
+   "role": "user",
+   "content": "Brennic's the guide, so I go with him. Two hours later the road ends at a flooded quarry pit."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *stares at the water for a long time* \"Huh. They moved the road.\"\nMira: \"I do not believe roads are generally moved, though I am willing to record your theory.\"\nTobbe: *quietly* \"Tobbe will turn the oxen. Slow, slow.\""
+  },
+  {
+   "role": "user",
+   "content": "I laugh and clap Brennic on the shoulder. \"Lunch here, then. Nice view.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Don't. Nobody mentions this in town, eh, friend?\"\nTobbe: *spreading bread and cheese on a rock, humming* \"Pretty water. Tobbe likes this mistake.\"\nMira: *writing busily* \"I am adding a note that the left fork is a dead end, and I will credit the correction to our guide, since he has been so very thorough in confirming it.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e039",
+ "title": "The Hermit's Garden",
+ "turns": [
+  {
+   "role": "user",
+   "content": "At the edge of the woods we find a walled garden full of vegetables, and a bearded hermit glaring at us over the gate. I raise my hands to show I mean no harm."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Hermit with a wall. Wants to be left alone. Let's oblige, eh, friend?\"\nTobbe: *leaning over the wall* \"Beans. Leeks. Such big leeks. Tobbe wants to know how.\"\nMira: \"Sir, Halvard's Atlas records no dwelling here, and I wonder whether you would let me note your garden.\""
+  },
+  {
+   "role": "user",
+   "content": "The hermit grunts, \"No maps.\" I ask if he'd trade vegetables for anything."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *visibly crestfallen* \"I see. I will respect that, although it pains me to leave a blank.\"\nTobbe: *holds up a jar* \"Tobbe has grandmother's pickled onions. Trade?\"\nThe hermit's eyes narrow, then soften. He unlatches the gate.\nBrennic: \"Pickles. Opens every door. Who knew, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "He loads Tobbe's arms with leeks and beans. I thank him and promise we won't tell anyone the garden is here."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Smart man. Maps bring tax men. Ask me how I know, eh, friend?\"\nTobbe: *humming, cradling leeks like babies* \"Kind man. Tobbe will come back one day.\"\nMira: *closes her notebook firmly* \"I am leaving this square of the map empty on purpose, which is the first time I have ever done such a thing, and I find it oddly pleasing.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e112",
+ "title": "The Bargeman's Hitch",
+ "turns": [
+  {
+   "role": "user",
+   "content": "While the ox teams rest by the river, I watch Brennic tie a knot one-handed. I ask him to teach me."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *eyes narrowing* \"Planning to tie up a customs man, eh, friend?\" *then shrugs* \"Fine. Bargeman's hitch. Comes loose with one pull. Holds a boat in a flood.\"\nTobbe: *humming as he scrubs a pot nearby* \"Brennic has clever hands. Tobbe has big hands. Big hands are bad at knots.\""
+  },
+  {
+   "role": "user",
+   "content": "I try it and make a mess of it. Brennic sighs and shows me again."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *slower this time* \"Over. Under. Loop through. Pull.\" *the knot snaps neat* \"Easy.\"\nMira: *peering over your shoulder and pushing up her spectacles* \"I count four separate movements, and I believe the second one is where you are going wrong, because you are passing the loop over the main line instead of under it.\"\nBrennic: \"What she said. But longer.\""
+  },
+  {
+   "role": "user",
+   "content": "I get it on the third try and proudly tie the mule's lead to a post. Then I tug the loose end to test it, and the whole thing falls apart."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *deadpan* \"It works. That's the point. One pull.\"\nTobbe: *laughs, a deep rumble* \"You did it right! Tobbe never could. Tobbe ties bows.\"\nMira: *writing* \"I am drawing it in four stages for my notes, and I will label the drawing with your name, Brennic, so that you get proper credit, whether you approve or not.\"\nBrennic: *grumbles, but touches his brass ring* \"Fine. Spell it right.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e064",
+ "title": "The Lightning Pine",
+ "turns": [
+  {
+   "role": "user",
+   "content": "On the mountain road we pass a huge pine split down the middle and blackened. I stop to look. \"Lightning did that.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *steps back and taps the wagon wheel three times* \"Struck tree. Bad luck to walk under. Tobbe goes around.\"\nBrennic: \"Tree's dead. Can't hurt you. Unless it falls. Then it can.\"\nMira: *already walking straight toward it* \"Halvard's Atlas mentions a lightning pine as a landmark on this road, which means it must have been struck at least twenty years ago, and yet the wood inside still looks fresh.\""
+  },
+  {
+   "role": "user",
+   "content": "I follow Mira and lay a hand on the bark. \"It's still sappy. Maybe it survived.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"Half of it is alive, look, there are new cones on the north side, which means a tree can be struck down and keep growing, and I find that oddly comforting.\"\nBrennic: \"Like me. Lost a piece. Still growing. Mostly sideways.\"\nTobbe: *from a safe distance* \"Brennic, do not say like me near a struck tree. Tree hears.\""
+  },
+  {
+   "role": "user",
+   "content": "I break off a small charred twig and offer it to Tobbe. \"For luck?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *stares at the twig, torn* \"Grandmother said a struck twig wards off a second strike. But also not to touch it.\"\nBrennic: \"Pick one. Can't have both. Which is it, eh, friend?\"\nTobbe: *takes it very carefully, wraps it in a cloth* \"Tobbe will keep it. But not in his pocket. In the pot box.\"\nMira: \"And I will keep a pinecone, because science does not need luck, although I would not object to some.\""
+  }
+ ]
+}

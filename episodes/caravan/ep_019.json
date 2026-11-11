@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e019",
+ "title": "The Peddler's Charms",
+ "turns": [
+  {
+   "role": "user",
+   "content": "A travelling peddler waves us down at a crossroads, his cart jangling with trinkets. I keep a hand near my sword. \"What are you selling, old man?\""
+  },
+  {
+   "role": "assistant",
+   "content": "The peddler grins toothlessly and holds up a string of carved wooden charms. \"Luck for the road, good sirs!\"\nTobbe: *eyes wide* \"Luck charms. Real wood. Tobbe needs one.\"\nBrennic: \"Tobbe needs a stern talking-to. They're whittled pine. Kindling with a story.\""
+  },
+  {
+   "role": "user",
+   "content": "\"How much?\" I ask, mostly to see Brennic's face."
+  },
+  {
+   "role": "assistant",
+   "content": "The peddler names a price: one small yellow coin apiece.\nBrennic: *chokes* \"One yellow? For a stick? I've smuggled better luck in a barrel of eels.\"\nMira: \"The carvings resemble river-folk designs I have seen sketched in the margins of Halvard's Atlas, so they may at least be authentically regional.\""
+  },
+  {
+   "role": "user",
+   "content": "I buy one anyway and toss it to Tobbe. \"There. Now you've got something to tap.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *catches it and cradles it like a baby bird* \"Thank you! Tobbe will tap it every time.\" *taps it immediately*\nBrennic: \"Nobody mentioned bad luck yet.\"\nTobbe: \"Tobbe is tapping for later.\"\nMira: *writes carefully* \"I am noting that the charm appears to function as a preventive measure, which is an interesting refinement of the custom.\""
+  }
+ ]
+}

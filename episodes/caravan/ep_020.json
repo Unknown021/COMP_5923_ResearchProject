@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e020",
+ "title": "Fishing at the Weir",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We stop by a stone weir for the afternoon. I cut a willow pole and string a line. \"Anyone want to catch supper?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *settles on a rock, stretching out his bad leg* \"River's my old trade. Watch and learn, eh, friend?\"\nTobbe: *humming, already gutting nothing in anticipation* \"Tobbe will cook whatever comes out. Even ugly fish.\"\nMira: \"I would like to measure the drop of the weir, if no one objects to my wading a little.\""
+  },
+  {
+   "role": "user",
+   "content": "I hook something heavy and haul. A muddy catfish flops onto the bank. \"Ha! Beat you, Brennic.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Beginner's luck. Fish feels sorry for you.\"\nTobbe: *scoops up the catfish gently, the carp tattoo on his scalp gleaming with sweat* \"Big whiskers. Good for soup. Thank you, fish.\"\nMira: *knee-deep in the water* \"The weir drops roughly four feet, which matches Halvard's figure almost exactly, and I find that deeply satisfying.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Mira, careful,\" I call. \"The stones near the spillway look slick.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *slips, sits down hard in the shallows, and holds her notebook high above her head* \"I am perfectly fine, and so, more importantly, is the notebook.\"\nBrennic: *laughs dryly* \"Priorities. Like a smuggler.\"\nTobbe: *wades in and lifts her out by the collar like a kitten* \"Up you come. Tobbe will make tea for the cold.\""
+  }
+ ]
+}

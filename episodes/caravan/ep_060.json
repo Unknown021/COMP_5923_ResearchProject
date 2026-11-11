@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e060",
+ "title": "The Pilgrim Choir",
+ "turns": [
+  {
+   "role": "user",
+   "content": "A line of grey-robed pilgrims comes up the road behind us, singing. I wave the wagons to the verge so they can pass."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *takes off his cap, showing the carp tattoo on his scalp, and bows his head* \"Pretty singing. Tobbe hums too, but Tobbe hums wrong.\"\nBrennic: *keeps one hand near his belt pouch* \"Pilgrims. Holy men with empty purses. Watch your pockets.\"\nMira: \"They are singing in the old valley dialect, which I can partly follow, and if I am not mistaken they are counting the miles to a shrine that is not marked on any map I own.\""
+  },
+  {
+   "role": "user",
+   "content": "I offer the pilgrims water from our barrels as they pass."
+  },
+  {
+   "role": "assistant",
+   "content": "The leading pilgrim, an old man with a staff, thanks you and blesses the lead wagon's wheels.\nTobbe: *beaming* \"Blessed wheels. Good luck for us.\" *taps wood anyway, just in case*\nBrennic: \"Blessing's free. Water isn't. Still, a kind deed. Doesn't happen often, eh, friend?\"\nMira: *scribbling quickly* \"I asked him where the shrine is, and he said it is two valleys north beside a white rock, and so I now have a place to draw that no surveyor has ever drawn.\""
+  },
+  {
+   "role": "user",
+   "content": "Once they're gone, I start the wagons rolling again. \"Brennic, you were nervous.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Not nervous. Careful. Saw a robe hide a knife once. Customs man.\"\nTobbe: \"Tobbe will sing for Brennic tonight. Then he is not careful.\"\nBrennic: \"Please don't.\"\nMira: \"I would enjoy hearing it, and I will write down the tune, assuming that a tune can be found in it.\""
+  }
+ ]
+}

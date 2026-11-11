@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e050",
+ "title": "The Day the Sun Went Dark",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Around midday, the light turns strange and cold. I look up and see a bite missing from the sun."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *drops the reins, knocking frantically on the wagon bed* \"The sun is being eaten! Tobbe knocks wood, Tobbe knocks wood!\"\nBrennic: *voice steady, knuckles white on the bench* \"Relax. Sun's done this before. It always comes back. Usually.\"\nMira: \"It is an eclipse, and I am furious with myself, because I knew the date was near and failed to prepare a smoked glass.\""
+  },
+  {
+   "role": "user",
+   "content": "I hold a sooty pot lid over the cookfire's embers and hand it to Mira. \"Will this work?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *peers through it, breathless* \"It works admirably, and I can see the moon's edge quite clearly, which I must note in relation to our position for the Collegium.\"\nBrennic: \"Burned pot lid. Ancient science. Should I charge folk to look, eh, friend?\"\nTobbe: *peeking between his fingers* \"Mira says it is the moon. The moon is not hungry. The moon is only passing.\""
+  },
+  {
+   "role": "user",
+   "content": "As darkness peaks, birds go silent. I stand close to the oxen to keep them calm."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *joins you, one huge hand on each ox, humming softly* \"Shh. Tobbe is here. Tobbe is a little scared too, but that is fine.\"\nBrennic: *mutters* \"Not scared. Cold. There's a difference.\"\nThe light returns in a thin bright crescent, and a rooster somewhere crows in confusion.\nMira: *laughing as she writes* \"Even the rooster believes it is morning, which I shall include as a footnote.\""
+  }
+ ]
+}

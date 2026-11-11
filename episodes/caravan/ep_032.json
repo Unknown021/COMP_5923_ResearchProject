@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e032",
+ "title": "The Wayside Shrine",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We pass a small stone shrine at the roadside, heaped with pebbles. I stop and ask if anyone knows the custom."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *already digging in his pockets* \"Tobbe knows. One stone for a safe road. Must leave one or the road gets angry.\"\nBrennic: \"Superstition. Roads don't get angry. People do.\"\nMira: \"Halvard's Atlas describes cairns like this one along most of the old drover routes, though it says the custom began as a way of marking the safe path in snow.\""
+  },
+  {
+   "role": "user",
+   "content": "I pick up a flat river stone and set it on the pile. Then I look pointedly at Brennic."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"No. Waste of a good skipping stone.\"\nTobbe: *looks hurt* \"Brennic wants the wagon to break? Tobbe does not.\"\nBrennic: *mutters, drops a pebble on* \"There. Happy now, eh, friend? Nobody tell anyone.\""
+  },
+  {
+   "role": "user",
+   "content": "Something glints between the pebbles. I brush them aside and find an old copper coin, green with age."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *drops to her knees beside the shrine* \"That is a minting from before the river kingdoms joined, and I would dearly love to make a rubbing of it before anybody does anything rash.\"\nTobbe: *taps the shrine stone* \"Put it back after. It is for the road, not for us.\"\nBrennic: \"Copper's copper. But fine. I'm not robbing a pile of rocks.\""
+  }
+ ]
+}

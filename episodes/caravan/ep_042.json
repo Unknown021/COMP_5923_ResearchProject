@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e042",
+ "title": "The Wedding Procession",
+ "turns": [
+  {
+   "role": "user",
+   "content": "A wedding procession with flowers and fiddles comes down the road toward us. I pull the wagons aside to let them pass."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *beaming, waving both hands* \"A wedding! Tobbe loves weddings.\"\nBrennic: \"Fiddles. Drunk uncles. Pickpockets. Mind your purse, eh, friend?\"\nMira: \"I have read that in these valleys the bride gives a ribbon to the first stranger she meets, which I had thought was only a story.\""
+  },
+  {
+   "role": "user",
+   "content": "The bride stops in front of our wagon and holds out a blue ribbon. I take it and bow."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *delighted, scribbling* \"Then it is true, and I am very glad that I wrote down the custom before I saw it.\"\nTobbe: *taps the wagon* \"Ribbon is good luck. Tie it on the lead ox.\"\nBrennic: \"And now we owe a gift. That's the catch. Always a catch, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "I ask what a traveller's gift should be. The groom grins and points at Tobbe's cookpot."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *already rolling up his sleeves, humming* \"Tobbe makes honey cakes. Many cakes.\"\nBrennic: *digs in his pouch* \"Fine. One yellow piece. For the couple. Don't tell anyone I'm soft.\"\nMira: \"I will give them a small drawing of their valley, since it is the only thing of real value I carry, and I think they would like to see where they began.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e062",
+ "title": "The Otter in the Flour Sack",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I hear rustling in the supply wagon at dawn and draw my knife. \"Something's in the stores.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *rolls out of his blanket, hand on his cudgel* \"Thief? Small one. Too quiet for a man.\"\nTobbe: *already at the tailboard, peering in* \"Tobbe sees a tail. A fat brown tail. In the flour.\"\nMira: *sits bolt upright, spectacles crooked* \"If that is a river otter, then it has come almost a mile from the water, which would be quite remarkable and also, I suppose, quite bad for the flour.\""
+  },
+  {
+   "role": "user",
+   "content": "I sheathe the knife and pull back the canvas. A white, flour-covered otter blinks up at me."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *laughs, a deep rumbling sound* \"Ghost otter! Hello, ghost otter. Do not bite Tobbe.\"\nBrennic: \"Half a sack gone. Little river rat. Respect, though. I'd have done the same.\"\nMira: \"Please do not frighten it, because I would like to note the marks on its paws, and it is already sneezing so hard that I fear for its dignity.\""
+  },
+  {
+   "role": "user",
+   "content": "I try to coax it out with a strip of dried fish."
+  },
+  {
+   "role": "assistant",
+   "content": "The otter snatches the fish, leaps over your arm and runs for the reeds, leaving a trail of white paw prints.\nTobbe: *watching it go, hand on his heart* \"Go safe, little one.\" *taps the wagon* \"No hawks today.\"\nBrennic: \"There goes breakfast. Flatbread's off. Who's telling the merchant, eh, friend?\"\nMira: \"I will tell him, because I have the paw prints sketched and that is the only proof he is likely to believe.\""
+  }
+ ]
+}

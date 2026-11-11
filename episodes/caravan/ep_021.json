@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e021",
+ "title": "The Abandoned Mill",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We pass a ruined watermill, its wheel rotted and still. I slow my horse. \"Looks empty. Worth a quick look before we camp?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *already climbing off the wagon* \"Halvard's Atlas lists a working mill here, which means it must have been abandoned within the last few decades, and I would like to know why.\"\nBrennic: \"Abandoned buildings. Things live in them. Sometimes people.\"\nTobbe: *taps the door frame before touching it* \"Tobbe hopes no ghosts.\""
+  },
+  {
+   "role": "user",
+   "content": "I step inside first, sword drawn, and sweep the dusty floor with my eyes. \"Clear. Just old sacks and a millstone.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *kneels by the millstone* \"There is a date chiselled into the frame, and the flood marks on the walls are well above head height, which would explain a great deal.\"\nBrennic: *pokes a sack with his boot* \"Flood took it. River gives, river takes. Don't need a book to know that.\"\nTobbe: *finds a nest of kittens behind a beam* \"Oh. Oh, little ones.\""
+  },
+  {
+   "role": "user",
+   "content": "I sheathe my sword. \"Tobbe, we can't take kittens to Kesh Varran.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *looks crushed* \"Just one? Tobbe would feed it. Tobbe would carry it.\"\nBrennic: \"Mice in the flour sacks. A cat's cheaper than poison. Take two, eh, friend?\"\nMira: \"I do not see how anyone could object to that reasoning, and I will record them as caravan staff.\""
+  }
+ ]
+}

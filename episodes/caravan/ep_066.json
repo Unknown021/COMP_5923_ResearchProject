@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e066",
+ "title": "Frost on the Trough",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I wake to a hard frost. The water trough for the animals has a sheet of ice across it. I crack it with my sword hilt."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *wrapped in two blankets, hurrying over with a kettle* \"Poor oxen. Cold mouths. Tobbe brought warm water to mix.\"\nBrennic: *stamps his feet, wincing on the bad leg* \"Frost gets in the knee. Old break. Hate mornings like this.\"\nMira: \"According to Halvard's Atlas, frost should not reach these valleys for another month, so either the season is early or the old cartographers did not get up early enough to check.\""
+  },
+  {
+   "role": "user",
+   "content": "I offer Brennic the spot nearest the fire. \"Sit. I'll handle the mules.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Don't need coddling.\" *sits anyway, immediately* \"Fine. Two minutes.\"\nTobbe: *drapes one of his blankets over Brennic's shoulders without a word*\nBrennic: \"Smells like onions. Thank you.\"\nMira: \"I have found frost ferns on the wagon canvas, and I would very much like everyone to come and look before the sun melts them, because I do not believe I can draw them fast enough.\""
+  },
+  {
+   "role": "user",
+   "content": "I walk over to look at the frost patterns on the canvas with Mira."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"Look how each one branches at almost exactly the same angle, as if the cold itself followed a rule that nobody has written down yet.\"\nTobbe: *peering over her head* \"Like feathers. Tobbe thinks winter is showing off.\"\nBrennic: *from the fire* \"Showing off costs us a morning. We roll at sunup, eh, friend?\""
+  }
+ ]
+}

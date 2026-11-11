@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e069",
+ "title": "The Weighing House",
+ "turns": [
+  {
+   "role": "user",
+   "content": "At the market town of Dellow, every caravan must weigh its cargo at the town's weighing house. I lead our first wagon onto the great iron scale."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *glaring at the clerk in his tall hat* \"Scale's crooked. Always is. Who checks the checker, eh, friend?\"\nMira: \"There is a brass plate on the scale that says it was certified by the provincial board last spring, although I agree with Brennic that a brass plate is not the same thing as an honest measure.\"\nTobbe: *patting the oxen to keep them calm* \"Stand still, big ones. They are counting your weight. Do not be shy.\""
+  },
+  {
+   "role": "user",
+   "content": "The clerk announces a weight that seems far too heavy. I frown. \"That can't be right.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Heavy load, heavy tax. More yellow in his drawer. Classic.\"\nMira: *flipping her notebook open* \"I recorded every crate at loading, and by my figures this wagon should weigh about a sixth less than he says, unless someone has hidden a small cow under the canvas.\"\nTobbe: \"Tobbe looked. No cow.\""
+  },
+  {
+   "role": "user",
+   "content": "I ask the clerk politely to check the scale with his test weights while we watch."
+  },
+  {
+   "role": "assistant",
+   "content": "The clerk grumbles, then sets a marked iron weight on the scale. It reads heavy too. He coughs and adjusts a screw underneath.\nBrennic: *with a thin smile* \"Look at that. Honest now. Funny how it goes.\"\nMira: \"Thank you, sir, and I will be writing the corrected weight beside your stamp, so that the next caravan knows to ask for the same check.\"\nTobbe: *humming as the wagon rolls off* \"Lighter wagon now. Oxen are happy.\""
+  }
+ ]
+}

@@ -95,8 +95,9 @@ def render_scene(scenario):
 class LlamaServer:
     """Thin client for a running llama-server instance."""
 
-    def __init__(self, host, port):
+    def __init__(self, host, port, request_timeout_s=600):
         self.base = f"http://{host}:{port}"
+        self.request_timeout_s = request_timeout_s
 
     def health(self):
         try:
@@ -129,7 +130,7 @@ class LlamaServer:
                 "top_p": sampling["top_p"],
                 "cache_prompt": sampling["cache_prompt"],
             },
-            timeout=600,
+            timeout=self.request_timeout_s,
         )
         r.raise_for_status()
         return r.json()

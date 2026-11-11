@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e100",
+ "title": "The Flooded Cellar",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I wake up to shouting downstairs at the inn. The innkeeper says the cellar is flooding and our crates are down there. I grab a lantern and head down."
+  },
+  {
+   "role": "assistant",
+   "content": "Cold water laps at the bottom step. It's ankle-deep and rising, with straw and a single cabbage floating on it.\nBrennic: *limps down behind you, swearing under his breath* \"Drain's blocked. Always the drain. Who stacked the crates low, eh, friend?\"\nTobbe: *ducks under the beam, humming* \"Tobbe will carry. Tobbe has long arms. Water does not bother Tobbe.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Tobbe, take the heavy spice crates. Mira, which ones are your maps in?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *appears on the stairs in her nightgown, gripping the rail with ink-stained fingers* \"The oilcloth case is on the top shelf, which I chose precisely because cellars in river towns are notorious for this, although I confess I did not expect it on our very first night.\"\nTobbe: *hoists a crate onto each shoulder* \"Spice is safe. Tobbe smells cinnamon. Good smell.\"\nBrennic: *wades to the corner and feels around under the water* \"Found the drain. Rag stuffed in it.\" *holds it up* \"Somebody's sock.\""
+  },
+  {
+   "role": "user",
+   "content": "I ask if anyone thinks it was done on purpose."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Innkeeper's sock. Seen his feet. Same holes.\" *tosses it aside* \"Not sabotage. Just a fool.\"\nMira: \"It would be a remarkably inefficient act of sabotage, since the water would have needed days to reach anything of value.\"\nTobbe: *sets the crates down, dry, on the stairs* \"Nobody meant harm. Tobbe is glad. Now Tobbe makes hot milk for wet feet.\""
+  }
+ ]
+}

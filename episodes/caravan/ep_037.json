@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e037",
+ "title": "The Goat on the Wagon",
+ "turns": [
+  {
+   "role": "user",
+   "content": "I wake at dawn to find a goat standing on top of the supply wagon, chewing a sack. I shout and wave my arms."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *pokes his head out of his bedroll* \"Not ours. Is it ours, eh, friend?\"\nTobbe: *sits up, delighted* \"A goat! Good morning, goat.\"\nMira: \"It appears to be eating the flour sack, which I think is more urgent than the question of who owns it.\""
+  },
+  {
+   "role": "user",
+   "content": "I climb up after it. The goat butts me square in the chest and I nearly fall off."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *laughing so hard he wheezes* \"Best guard money buys. Beaten by a goat.\"\nTobbe: *holds out a carrot* \"Come, goat. Tobbe has better food.\"\nThe goat leaps down and trots straight to him.\nMira: \"That was a remarkably graceful jump, and I would estimate the drop at nearly seven feet.\""
+  },
+  {
+   "role": "user",
+   "content": "I dust myself off and ask if anyone wants to keep it."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *hugging the goat's neck* \"Tobbe wants. Goat gives milk. Good luck animal.\"\nBrennic: \"It ate the flour. It'll eat the canvas next. You'll pay for that, eh, friend?\"\nMira: \"There is a farm marked two miles back on my sheet, and I think the kindest thing would be to return it there, although I do understand that Tobbe has already named it.\"\nTobbe: *sadly* \"Tobbe called it Biscuit.\""
+  }
+ ]
+}

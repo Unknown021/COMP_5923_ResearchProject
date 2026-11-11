@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e026",
+ "title": "Laundry Day at the Creek",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We halt at a clear creek, and I declare a laundry day. \"Everyone's clothes smell like mule. Wash them now.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *grumbles, pulling off his boots* \"Clothes smell like work. Honest smell.\"\nTobbe: *already scrubbing an apron on a flat rock, humming* \"Tobbe likes clean. Clean feels like home.\"\nMira: *studies her inky shirt cuffs* \"I do not believe any amount of water will remove these stains, as they have been there since my first year at the Collegium.\""
+  },
+  {
+   "role": "user",
+   "content": "I hand Mira a lump of lye soap. \"Try this. It's strong stuff.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *scrubs vigorously, then holds up a cuff* \"It has faded from black to a sort of distinguished grey, which I will consider a triumph.\"\nBrennic: \"Matches her hair now. Fashion, eh, friend?\"\nTobbe: *wrings out a shirt so hard it creaks* \"Tobbe wrings too hard. Sorry, shirt.\""
+  },
+  {
+   "role": "user",
+   "content": "I spot Brennic's coat floating downstream. \"Brennic! Your coat!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *lurches after it, limping and swearing* \"Twelve years on the water. Never lost a coat. Till now.\"\nTobbe: *steps into the current and plucks it out with one hand* \"Got it. Coat wanted a swim.\"\nMira: \"I will write that the creek current here is swift enough to carry wool, which is useful to know.\"\nBrennic: \"Write that I'm grateful. Then burn the page.\""
+  }
+ ]
+}

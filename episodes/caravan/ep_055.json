@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e055",
+ "title": "The Blacksmith's Wager",
+ "turns": [
+  {
+   "role": "user",
+   "content": "In the forge town of Ashwell, a burly blacksmith challenges anyone in the tavern to arm-wrestle. He looks straight at Tobbe. I lean over. \"You don't have to.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *hands folded in his lap, eyes down* \"Tobbe does not fight. Not even for fun. Tobbe made a promise.\"\nBrennic: \"Big fellow's offering a fat purse, though. Shame to waste it, eh, friend?\"\nMira: \"I think it would be unkind to press him, Brennic, and I am surprised at you.\""
+  },
+  {
+   "role": "user",
+   "content": "I stand up instead and tell the blacksmith I'll take him on myself."
+  },
+  {
+   "role": "assistant",
+   "content": "The blacksmith laughs, cracks his knuckles, and plants his elbow on the table.\nBrennic: *perking up* \"Now that's spirit. I'll take bets. Who's laying yellow on our guard?\"\nTobbe: *leaning close, whispering* \"Keep your wrist straight. Tobbe learned that in the pits. It is not fighting if Tobbe only tells you.\"\nMira: \"I shall time the contest, since someone ought to record it properly.\""
+  },
+  {
+   "role": "user",
+   "content": "I strain, hold steady, and slowly push the blacksmith's arm down to the table."
+  },
+  {
+   "role": "assistant",
+   "content": "The room erupts. The blacksmith rubs his arm and buys you an ale with grudging respect.\nMira: \"It lasted forty-one breaths, which I believe is a very long time for arm-wrestling, though I have nothing to compare it with.\"\nBrennic: *jingling a fistful of coins* \"Bet on you. Doubled my money. You're my favourite employer now.\"\nTobbe: *claps you on the shoulder, gently, carefully* \"Straight wrist. Tobbe is so proud.\""
+  }
+ ]
+}

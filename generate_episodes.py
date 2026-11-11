@@ -73,6 +73,13 @@ def main():
     facts = load_yaml(f"{cfg['paths']['facts']}/{args.scenario}.yaml")["facts"]
     terms = forbidden_terms(facts)
 
+    out_dir = ROOT / cfg["paths"]["episodes"] / args.scenario
+    out_dir.mkdir(parents=True, exist_ok=True)
+    existing = []
+    for path in sorted(out_dir.glob("ep_*.json")):
+        with open(path, encoding="utf-8") as f:
+            existing.append(json.load(f)["title"])
+
     with open(ROOT / "prompts" / "episode_generation.md", encoding="utf-8") as f:
         template = f.read()
     prompt = template.format(
@@ -84,10 +91,9 @@ def main():
                        f"{names[1]}: \"According to the river charts, it should fall by morning.\"",
         n_characters=len(cards),
         forbidden_terms=", ".join(terms),
+        existing_titles="\n".join(f"  - {t}" for t in existing) or "  (none yet)",
     )
 
-    out_dir = ROOT / cfg["paths"]["episodes"] / args.scenario
-    out_dir.mkdir(parents=True, exist_ok=True)
     next_index = len(list(out_dir.glob("ep_*.json"))) + 1
 
     print(f"requesting {args.count} episodes from {cfg['generator']['model']} ...")

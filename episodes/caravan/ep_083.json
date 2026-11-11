@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e083",
+ "title": "The Lamp Oil Fire",
+ "turns": [
+  {
+   "role": "user",
+   "content": "In camp, a knocked lantern spills burning oil across the grass toward the hay wagon. I shout \"Fire!\" and grab a blanket."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *already moving, limp and all* \"Don't use water! Oil floats! Dirt!\"\nTobbe: *drops his ladle, grabs the sack of sand he keeps by the cookfire* \"Tobbe has sand!\"\nMira: *frozen for half a heartbeat, then snatching her maps from the nearby wagon* \"I am saving the maps, I am sorry, but I am saving the maps!\""
+  },
+  {
+   "role": "user",
+   "content": "I smother the edge nearest the hay with the blanket while Tobbe dumps sand on the middle. \"Brennic, the mules!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *unhitching the panicking mules, talking low* \"Easy. Easy. Just fire. Seen worse. Seen boats burn.\"\nTobbe: *stamping out the last flames with his enormous boots, humming fast and loud* \"Go away fire. Go away. Go away.\"\nThe flames gutter out, leaving a black scorched patch and a stink of oil."
+  },
+  {
+   "role": "user",
+   "content": "I check everyone for burns. \"Anyone hurt? Tobbe, your hands?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *shows his forearms, the old burn scars plain* \"Tobbe's arms already know fire. No new ones.\" *taps the wagon twice* \"Lucky.\"\nMira: *hugging a bundle of rolled maps* \"Every sheet is safe, and I promise I will help with the fire properly next time instead of running for paper.\"\nBrennic: \"Who left the lantern on the grass, eh, friend? Never mind. I know. It was me.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e103",
+ "title": "The Fraying Rope",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We're winching the last wagon up the switchback when I hear the rope creak. I shout for everyone to hold."
+  },
+  {
+   "role": "assistant",
+   "content": "Halfway up the slope, the wagon hangs on a single hemp line, its wheels scraping across loose shale.\nBrennic: *throws his weight against the winch, bracing his bad leg* \"Strands going. Three, four of them. Who checked this rope, eh, friend?\"\nTobbe: *grabs the rope below the frayed section, scarred forearms straining* \"Tobbe has it. Tobbe will not let go.\"\nMira: \"There is a boulder two paces to your left, Tobbe, which would work as a bollard if you could loop the slack around it.\""
+  },
+  {
+   "role": "user",
+   "content": "I grab the spare rope from the lead wagon and tie it to the stuck wagon's front axle while Tobbe holds on."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *grunting, humming through clenched teeth* \"Tobbe is fine. Take your time. No, Tobbe means hurry.\"\nBrennic: *catches the second line and wraps it around the winch drum* \"Got it. Got it. Big man, ease off. Slow.\"\nThe old rope breaks with a crack like a whip. The new line holds, and the wagon creaks up the last few yards onto level ground."
+  },
+  {
+   "role": "user",
+   "content": "I sit down hard on a rock, breathing heavily. \"That was too close.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Close is for dice.\" *dry* \"That was nearly a grave.\"\nTobbe: *taps the wagon's wooden side three times* \"Do not say grave on a mountain. Mountains listen.\"\nMira: *examining the snapped end* \"The fibres are cut cleanly on one side and frayed on the other, which suggests the rope rubbed against a sharp edge on the winch, and I shall have that edge filed down before we go any further.\""
+  }
+ ]
+}

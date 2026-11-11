@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e080",
+ "title": "The Cracked Axle",
+ "turns": [
+  {
+   "role": "user",
+   "content": "There's a loud crack under the supply wagon and it lurches sideways. I jump down and crawl underneath to look."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *peering under* \"Axle. Split along the grain. Told the owner. Nobody listens to a guide.\"\nTobbe: *knocks on the wagon side three times, very fast* \"Bad luck. Tobbe said not to talk about wheels yesterday.\"\nMira: \"I can see the crack quite clearly from here, and it runs almost the whole length, so I do not think rope alone will hold it.\""
+  },
+  {
+   "role": "user",
+   "content": "\"We need a spar. Is there any hardwood near here?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"Halvard's Atlas marks an ash wood on the slope ahead, and ash is what wheelwrights prefer, so I believe we are in luck.\"\nBrennic: \"Ash. Good. Who's carrying it back, eh, friend?\"\nTobbe: *rolls his scarred forearms* \"Tobbe will carry. Tobbe will also hold up the wagon while you fix.\""
+  },
+  {
+   "role": "user",
+   "content": "I cut a straight ash pole and lash it along the cracked axle as a splint while Tobbe lifts the corner of the wagon on his shoulder."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *red-faced, humming through gritted teeth* \"Tobbe is fine. Tobbe is a table leg.\"\nBrennic: *pulls the last knot tight* \"Done. Ugly. Holds. That's life.\"\nMira: \"I have made a note to look for a proper wheelwright at the next town, and I have also measured exactly how long Tobbe held that wagon, which was a very long time.\""
+  }
+ ]
+}

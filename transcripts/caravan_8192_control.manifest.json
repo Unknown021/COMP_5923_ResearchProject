@@ -1,0 +1,7 @@
+{
+ "total_tokens": 8093,
+ "system_tokens": 29,
+ "facts": {},
+ "tokenizer_model": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+ "validation_errors": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e025",
+ "title": "The Echo Cave",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Rain catches us near a cliff, and I spot a wide cave mouth. \"In there. Quickly, before we're soaked.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *ducks his head low under the entrance* \"Tobbe fits. Barely.\"\nBrennic: *shakes water from his hair* \"Caves. Bears like caves. Ever think of that, eh, friend?\"\nMira: \"There are no tracks on the floor, and the smell is only damp stone, so I believe we are quite alone.\""
+  },
+  {
+   "role": "user",
+   "content": "I call out \"Hello!\" into the dark, and the cave throws my voice back again and again."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *eyes bright* \"The echo returns at least five times, which suggests the passage runs very deep, and I would love to measure it.\"\nTobbe: *whispers loudly* \"Shh. The mountain might be sleeping.\" *taps the cave wall twice*\nBrennic: \"Mountain's rock. Rock doesn't sleep. Rock just sits.\""
+  },
+  {
+   "role": "user",
+   "content": "\"No one wanders off exploring,\" I say, looking straight at Mira. \"We wait out the rain here.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *pushes up her spectacles, a little sheepish* \"I was only going to count my paces into the darkness, but I accept that this is a reasonable rule.\"\nTobbe: *strikes a fire with damp kindling, humming* \"Tobbe makes soup. Caves are cosy with soup.\"\nBrennic: \"Cosy. Wet. Dark. My favourite three things.\""
+  }
+ ]
+}

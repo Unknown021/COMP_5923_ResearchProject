@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e073",
+ "title": "Thunder over the Reeds",
+ "turns": [
+  {
+   "role": "user",
+   "content": "Black clouds roll in fast over the marsh. I ride up beside the lead wagon. \"How long have we got?\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *squints at the sky, rubs his scarred ear* \"Ten minutes. Less. Reeds are flat. We're the tallest thing for a mile.\"\nTobbe: *taps the wagon bed three times* \"Tobbe does not like lightning. Lightning does not like Tobbe.\"\nMira: \"Halvard's Atlas marks a stand of willows roughly half a mile ahead, though I must admit his distances in the marsh country are not always reliable.\""
+  },
+  {
+   "role": "user",
+   "content": "I make the call. \"Not the willows, trees draw strikes. Pull the wagons into that dip and get everyone low.\""
+  },
+  {
+   "role": "assistant",
+   "content": "The first crack splits the sky, close enough to taste.\nBrennic: *already turning the mules* \"Dip it is. Smart. You've been rained on before, eh, friend?\"\nTobbe: *scoops up the caravan's two hens under one arm and crouches, humming loudly over the thunder* \"Hush, hush. Tobbe has you.\"\nMira: *kneeling in the mud, still writing* \"I am counting the seconds between flash and thunder, and I am sorry to report it is getting shorter.\""
+  },
+  {
+   "role": "user",
+   "content": "I grab Mira's notebook and stuff it inside my coat. \"Count later. Head down.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *flattens obediently* \"That is reasonable, but please do not crease the third page, because it has the only sketch of the eastern channel.\"\nThe storm passes over them in a roar and is gone, rumbling toward the hills.\nBrennic: *sits up, soaked* \"Still got both my ears. Well. One. Good enough.\""
+  }
+ ]
+}

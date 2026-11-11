@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e024",
+ "title": "The Stray Dog",
+ "turns": [
+  {
+   "role": "user",
+   "content": "A scrawny brown dog has been trailing the caravan for half a day. I toss it a crust. \"Looks like we've got a follower.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *crouches, holding out a huge scarred hand* \"Come, little friend. Tobbe will not hurt you.\"\nThe dog creeps forward, sniffs his fingers, and licks them.\nBrennic: \"Fleas. Ticks. Worms, probably. Charming creature.\"\nMira: \"It has a collar mark worn into its fur, which suggests it once belonged to someone along this road.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Maybe someone in the next village lost it,\" I say. \"We can ask.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: \"That is sensible, and if no one claims it, I would argue it has chosen us quite deliberately.\"\nBrennic: \"Dogs choose whoever feeds them. Like guides. Pay me, I'll follow too.\"\nTobbe: *already carrying the dog under one arm* \"Tobbe will name it Pebble. Just until the owner comes.\""
+  },
+  {
+   "role": "user",
+   "content": "At the village, nobody claims it. I shrug at Tobbe. \"Looks like Pebble's staying.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *grins enormously and hums a happy, tuneless note* \"Pebble stays! Tobbe will cook him a bone.\"\nBrennic: \"Keep him off my bedroll. Deal, eh, friend?\"\nMira: *writes neatly* \"I am adding Pebble to the caravan roster, under the heading of watchdog, although I suspect he is mostly a lapdog.\""
+  }
+ ]
+}

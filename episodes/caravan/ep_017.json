@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e017",
+ "title": "The Mired Wheel",
+ "turns": [
+  {
+   "role": "user",
+   "content": "The rear wagon lurches and stops. I jump down and find the back wheel sunk to the hub in red mud. \"We're stuck. Badly.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *limps over and kicks the mud* \"Clay bog. Looked like solid road. Always does.\"\nMira: \"Halvard's Atlas marks this stretch as firm in summer, but I do not believe Halvard ever travelled it after three days of rain.\"\nTobbe: *rolls up his sleeves, showing the burn scars* \"Tobbe will lift. Somebody push.\""
+  },
+  {
+   "role": "user",
+   "content": "I wedge my shoulder against the wagon bed. \"On three. One, two, three!\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *grunts, lifting the axle a full hand's width* \"Hnnngh. Push now!\"\nThe wheel sucks free with a wet pop and rolls onto firmer ground.\nBrennic: *spattered red from chin to boots* \"Wonderful. I'm a brick now. Anyone have a towel, eh, friend?\"\nMira: *standing well clear, notebook dry* \"I shall mark this spot as a hazard for future caravans.\""
+  },
+  {
+   "role": "user",
+   "content": "I wipe mud off my face and laugh. \"Tobbe, you nearly lifted that whole wagon yourself.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *shrugs, a little embarrassed* \"Tobbe is big. Being big is good for something besides fighting.\"\nBrennic: \"Good for blocking the wind too. Walk upwind of me, big man.\"\nMira: \"I will also note that the cook is stronger than any wagon jack, though I do not know how the guild will feel about that entry.\""
+  }
+ ]
+}

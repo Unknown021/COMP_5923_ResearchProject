@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e028",
+ "title": "The Falling Stars",
+ "turns": [
+  {
+   "role": "user",
+   "content": "On a clear night watch I nudge the others awake and point upward. \"Look. Shooting stars. Dozens of them.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *sits bolt upright, spectacles askew* \"Oh, this must be the autumn star shower, and I have only ever read about it in the Collegium's library.\"\nBrennic: *grumbles from under his blanket* \"Stars fall every year. Sleep doesn't come back. Worth it, eh, friend?\"\nTobbe: *gazes up, mouth open* \"So many. Tobbe has never seen so many.\""
+  },
+  {
+   "role": "user",
+   "content": "\"Back home they say you make a wish for each one,\" I tell them."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *closes his eyes tightly* \"Tobbe wishes the mules stay healthy. And Pebble finds a bone. And no wolves.\" *taps the wagon wheel*\nBrennic: \"Wish for a boat. Mine. Back.\"\nMira: \"I wish to find a map I have been searching for, although I do not suppose stars are reliable navigators of wishes.\""
+  },
+  {
+   "role": "user",
+   "content": "I lie back on the grass beside them. \"Sometimes they are.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *quiet for a long moment* \"Hope you're right. Rare, me hoping.\"\nMira: *stops writing and simply watches* \"I will not take notes tonight, I think, because some things should be remembered properly.\"\nTobbe: *hums softly, tunelessly, as the stars keep falling*"
+  }
+ ]
+}

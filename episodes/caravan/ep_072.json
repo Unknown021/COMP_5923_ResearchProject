@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e072",
+ "title": "The Clipped Coin",
+ "turns": [
+  {
+   "role": "user",
+   "content": "At a roadside stall I buy bread and the baker gives me change. Something feels off about one coin, so I hold it up to the light."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: *plucks it from your fingers and bites it* \"Clipped. Edges shaved. Then dipped. Yellow on the outside, lead underneath.\"\nMira: *leans so close her nose nearly touches it* \"How fascinating. The mint mark is from a city that Halvard's Atlas says stopped striking coins forty years ago.\"\nTobbe: *frowns down at the baker's stall* \"Tobbe does not like cheats. But maybe the baker was cheated too?\""
+  },
+  {
+   "role": "user",
+   "content": "I walk back to the stall and set the coin on the counter. \"Friend, I think someone passed you a bad one. Mind swapping it?\""
+  },
+  {
+   "role": "assistant",
+   "content": "The baker flushes red and fumbles a proper coin from his apron, muttering about a horse trader from the morning.\nBrennic: *under his breath* \"Polite. Wasted on him. Should've asked for a loaf on top, eh, friend?\"\nTobbe: *takes the extra roll the embarrassed baker offers and splits it in three* \"See? Kind words make bread.\""
+  },
+  {
+   "role": "user",
+   "content": "I pocket the clipped coin anyway. \"Might be useful to show the next town watch.\""
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"The watch. Right. They'll thank you. Then fine you for carrying it.\"\nMira: \"If you do not want it, I would very much like to keep it, because I am recording the coinage of each town we pass and this is the most interesting specimen so far.\"\nTobbe: *chewing* \"Tobbe says give it to Mira. Mira keeps everything safe.\""
+  }
+ ]
+}

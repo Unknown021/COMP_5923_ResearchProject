@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e108",
+ "title": "The Still Tarn",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We make camp beside a lake so still it looks like glass. Mira is already down at the shore. I walk over and ask what she's up to."
+  },
+  {
+   "role": "assistant",
+   "content": "Mira: *tying a lead weight to a long knotted cord* \"Halvard's Atlas lists this as Tarn Silven and claims it is bottomless, which I do not believe for a moment, so I intend to sound it.\"\nBrennic: *sitting on a rock and rubbing his bad leg* \"Bottomless lakes. Every valley's got one. Always a drowned king in it. Want a boat, eh, friend?\""
+  },
+  {
+   "role": "user",
+   "content": "There's an old punt pulled up on the shore. I offer to row Mira out."
+  },
+  {
+   "role": "assistant",
+   "content": "Tobbe: *hurries down from camp, wooden spoon still in hand* \"Tobbe does not like this. Still water hides things.\" *taps the punt's hull twice*\nMira: \"Tobbe, it is a lake and not a monster, and I promise to keep both hands inside the boat unless I am measuring something.\"\nBrennic: \"So, both hands out.\""
+  },
+  {
+   "role": "user",
+   "content": "I row her out to the middle and she drops the line. I ask how deep it is."
+  },
+  {
+   "role": "assistant",
+   "content": "Knot after knot, the cord runs through Mira's fingers until it goes slack.\nMira: *counting under her breath, then beaming* \"Forty-two fathoms, which is very deep indeed but most certainly not bottomless, and I shall be writing a polite correction to the Collegium.\"\nBrennic: *calling from the shore* \"No drowned king, eh, friend?\"\nMira: \"Not on the end of my line, no.\"\nTobbe: *humming loudly and waving them back from the shore* \"Come back now. Supper is getting cold. Tobbe will feel better.\""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "caravan_e049",
+ "title": "The Tinker's Wagon",
+ "turns": [
+  {
+   "role": "user",
+   "content": "We pass a brightly painted tinker's wagon pulled over by the road. I wave to the old man and ask if he mends cookware."
+  },
+  {
+   "role": "assistant",
+   "content": "The tinker grins with three teeth and says he mends anything but broken hearts.\nTobbe: *hurries back to the supply cart* \"Tobbe's big pot has a crack! Grandmother's pot. Please, sir, can you fix it?\"\nBrennic: \"Ask the price first. Tinkers charge like temple scribes. How much, eh, friend?\"\nMira: \"I would also like to ask whether he has travelled the eastern marshes, since tinkers are said to go everywhere.\""
+  },
+  {
+   "role": "user",
+   "content": "While the tinker heats his solder, I casually ask him Mira's question for her."
+  },
+  {
+   "role": "assistant",
+   "content": "The tinker scratches his beard and says he once traded a pan to a thin scholar near the marsh villages, years back.\nMira: *spectacles pushed so high they sit in her hair* \"Did he carry a satchel of rolled maps, and did he say where he was bound, and do you remember the season?\"\nBrennic: *quiet, watching her* \"Easy. Let the man breathe.\"\nTobbe: *stops humming, holding the pot close* \"Tobbe hopes it was him. Tobbe hopes very hard.\""
+  },
+  {
+   "role": "user",
+   "content": "The tinker can't remember more. I pay for the repair myself and add a coin for his trouble."
+  },
+  {
+   "role": "assistant",
+   "content": "Brennic: \"Paid him extra for nothing. Soft. I like that in an employer.\"\nMira: *writing fast, ink smudging her fingertips* \"It is not nothing, because it is the first sign of him in three years, and I have recorded the man's description and this exact mile marker.\"\nTobbe: *cradles the mended pot* \"Grandmother's pot is whole again. Tobbe will make the good stew tonight. For Mira.\""
+  }
+ ]
+}

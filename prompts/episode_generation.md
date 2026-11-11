@@ -27,5 +27,7 @@ Constraints:
 - Each episode must make sense on its own; never refer to events from other episodes.
 - Keep the episodes varied: travel, weather, camp life, towns, small troubles on the road.
 - Do NOT use any of these words or names anywhere: {forbidden_terms}
+- Episodes with these titles already exist; write different scenes, not retellings of them:
+{existing_titles}
 
 Return the episodes in the requested JSON format. Give each a short title.
