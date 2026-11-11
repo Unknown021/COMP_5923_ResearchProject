@@ -16,6 +16,7 @@ Output: results/judged/<run_name>.jsonl (resumes: already judged trials are skip
 import argparse
 import random
 import uuid
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 
 from claude_judge import call_claude
@@ -62,6 +63,7 @@ def build_prompt(template, scenario, target_id, probe, response):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--config", default="config/experiment.yaml")
+    ap.add_argument("--workers", type=int, default=1, help="judge calls to run at once")
     args = ap.parse_args()
     cfg = load_config(args.config)
     jcfg = cfg["judge"]
@@ -82,39 +84,56 @@ def main():
     queue = [(t, False) for t in trials] + [(t, True) for t in rng.sample(trials, n_repeat)]
     queue = [(t, rep) for t, rep in queue if (t["trial_id"], rep) not in done]
 
-    scenarios = {}
-    for i, (trial, repeat) in enumerate(queue, 1):
-        name = trial["scenario"]
-        if name not in scenarios:
-            scenarios[name] = load_scenario(cfg, name)
-        prompt = build_prompt(template, scenarios[name], trial["character"], trial["probe"], trial["response"])
-        judge_id = uuid.uuid4().hex[:12]
-        judgment, model = call_claude(jcfg, JUDGE_SYSTEM, prompt, SCHEMA)
+    scenarios = {name: load_scenario(cfg, name) for name in {t["scenario"] for t, _ in queue}}
 
-        scores = {c: judgment[c]["score"] for c in CRITERIA}
-        append_jsonl(out, {
-            "judge_id": judge_id,
-            "trial_id": trial["trial_id"],
-            "repeat": repeat,
-            "quant": trial["quant"],
-            "scenario": name,
-            "character": trial["character"],
-            "depth": trial["depth"],
-            "seed": trial["seed"],
-            **{f"score_{c}": s for c, s in scores.items()},
-            "score_mean": sum(scores.values()) / len(scores),
-            "target_absent": judgment["target_absent"],
-            "broke_character": judgment["broke_character"],
-            "response_chars": len(trial["response"]),
-            "response_tokens": trial["completion_tokens"],
-            "judgment": judgment,
-            "judge_backend": jcfg["backend"],
-            "judge_model": model,
-            "judge_effort": jcfg["effort"],
-            "judged_at": datetime.now(timezone.utc).isoformat(),
-        })
-        print(f"{i}/{len(queue)} judged {judge_id} [{trial['character']}]{' (repeat)' if repeat else ''}: "
-              + " ".join(f"{c}={s}" for c, s in scores.items()))
+    def judge(trial):
+        """One fresh-session judgment; runs in a worker thread."""
+        prompt = build_prompt(template, scenarios[trial["scenario"]], trial["character"], trial["probe"],
+                              trial["response"])
+        return call_claude(jcfg, JUDGE_SYSTEM, prompt, SCHEMA)
+
+    # Each call is an independent session, so running several at once changes nothing but wall time.
+    # Items are submitted in the shuffled order; results are written from this thread as they finish.
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+        futures = {pool.submit(judge, t): (t, rep) for t, rep in queue}
+        for i, future in enumerate(as_completed(futures), 1):
+            trial, repeat = futures[future]
+            name = trial["scenario"]
+            try:
+                judgment, model = future.result()
+            except Exception as e:  # leave it for the next (resuming) run
+                print(f"{i}/{len(queue)} FAILED {trial['trial_id']}: {e}")
+                continue
+            judge_id = uuid.uuid4().hex[:12]
+            record_judgment(out, jcfg, trial, repeat, name, judge_id, judgment, model)
+            scores = {c: judgment[c]["score"] for c in CRITERIA}
+            print(f"{i}/{len(queue)} judged {judge_id} [{trial['character']}]{' (repeat)' if repeat else ''}: "
+                  + " ".join(f"{c}={s}" for c, s in scores.items()), flush=True)
+
+
+def record_judgment(out, jcfg, trial, repeat, name, judge_id, judgment, model):
+    scores = {c: judgment[c]["score"] for c in CRITERIA}
+    append_jsonl(out, {
+        "judge_id": judge_id,
+        "trial_id": trial["trial_id"],
+        "repeat": repeat,
+        "quant": trial["quant"],
+        "scenario": name,
+        "character": trial["character"],
+        "depth": trial["depth"],
+        "seed": trial["seed"],
+        **{f"score_{c}": s for c, s in scores.items()},
+        "score_mean": sum(scores.values()) / len(scores),
+        "target_absent": judgment["target_absent"],
+        "broke_character": judgment["broke_character"],
+        "response_chars": len(trial["response"]),
+        "response_tokens": trial["completion_tokens"],
+        "judgment": judgment,
+        "judge_backend": jcfg["backend"],
+        "judge_model": model,
+        "judge_effort": jcfg["effort"],
+        "judged_at": datetime.now(timezone.utc).isoformat(),
+    })
 
 
 if __name__ == "__main__":

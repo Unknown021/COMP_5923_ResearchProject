@@ -22,6 +22,7 @@ Output: results/scored/<run_name>.jsonl (recall trials only)
 import argparse
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 
 import yaml
@@ -86,6 +87,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--config", default="config/experiment.yaml")
     ap.add_argument("--no-adjudicate", action="store_true", help="skip Claude; flagged trials stay unresolved")
+    ap.add_argument("--workers", type=int, default=1, help="adjudicator calls to run at once")
     args = ap.parse_args()
     cfg = load_config(args.config)
     run = cfg["run_name"]
@@ -105,7 +107,7 @@ def main():
         template = f.read()
 
     facts_by_scenario = {}
-    records = []
+    scored = []
     for trial in read_jsonl(f"{cfg['paths']['raw']}/{run}.jsonl"):
         if trial["probe_type"] != "recall":
             continue
@@ -115,14 +117,30 @@ def main():
         facts = facts_by_scenario[name]
         fact = facts[trial["probe_id"]]
         others = [x for x in facts.values() if x["id"] != fact["id"]]
-
         match, flag = auto_score(trial["response"], fact, others, control=trial["condition"] == "control")
-        tid = trial["trial_id"]
-        if flag and tid not in adjudications and tid not in overrides and not args.no_adjudicate:
-            print(f"adjudicating {tid} ({flag})")
-            adjudications[tid] = adjudicate(cfg["judge"], template, trial, fact)
-            append_jsonl(adjudications_path, adjudications[tid])
+        scored.append((trial, fact, match, flag))
 
+    # Adjudicate flagged trials that have no cached verdict or override; independent sessions,
+    # so they can run in parallel. Verdicts are appended as they arrive (safe to interrupt).
+    pending = [(t, f, flag) for t, f, _, flag in scored
+               if flag and t["trial_id"] not in adjudications and t["trial_id"] not in overrides]
+    if pending and not args.no_adjudicate:
+        print(f"adjudicating {len(pending)} flagged trials ({args.workers} at a time)")
+        with ThreadPoolExecutor(max_workers=args.workers) as pool:
+            futures = {pool.submit(adjudicate, cfg["judge"], template, t, f): t["trial_id"] for t, f, _ in pending}
+            for i, future in enumerate(as_completed(futures), 1):
+                tid = futures[future]
+                try:
+                    adjudications[tid] = future.result()
+                except Exception as e:  # stays unresolved; the next run retries it
+                    print(f"  {i}/{len(pending)} FAILED {tid}: {e}")
+                    continue
+                append_jsonl(adjudications_path, adjudications[tid])
+                print(f"  {i}/{len(pending)} {tid}: correct={adjudications[tid]['correct']}", flush=True)
+
+    records = []
+    for trial, fact, match, flag in scored:
+        tid = trial["trial_id"]
         adj = adjudications.get(tid) if flag else None
         override = overrides.get(tid)
         if override is not None:

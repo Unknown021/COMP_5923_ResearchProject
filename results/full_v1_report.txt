@@ -1,0 +1,183 @@
+
+==============================================================================
+RECALL (full_v1)
+==============================================================================
+Score sources: auto=1267, adjudicator=83
+Main-condition trials flagged for adjudication: 83; adjudicator ruled correct: 2
+
+Control (no facts, no cards; Q8_0): 0/225 correct
+
+Accuracy by quant x depth [Wilson 95% CI]
+                       8K                16K                32K
+quant                                                          
+Q8_0    0.97 [0.91, 0.99]  0.93 [0.85, 0.97]  0.89 [0.80, 0.94]
+Q6_K    0.96 [0.89, 0.99]  0.96 [0.89, 0.99]  0.88 [0.79, 0.94]
+Q5_K_M  0.96 [0.89, 0.99]  0.93 [0.85, 0.97]  0.92 [0.84, 0.96]
+Q4_K_M  0.92 [0.84, 0.96]  0.95 [0.87, 0.98]  0.89 [0.80, 0.94]
+Q3_K_M  0.89 [0.80, 0.94]  0.95 [0.87, 0.98]  0.91 [0.82, 0.95]
+
+Accuracy by quant x position band [Wilson 95% CI]
+position_band              early                mid               late
+quant                                                                 
+Q8_0           1.00 [0.95, 1.00]  0.87 [0.77, 0.93]  0.93 [0.85, 0.97]
+Q6_K           1.00 [0.95, 1.00]  0.89 [0.80, 0.94]  0.91 [0.82, 0.95]
+Q5_K_M         1.00 [0.95, 1.00]  0.84 [0.74, 0.91]  0.97 [0.91, 0.99]
+Q4_K_M         1.00 [0.95, 1.00]  0.83 [0.73, 0.90]  0.93 [0.85, 0.97]
+Q3_K_M         1.00 [0.95, 1.00]  0.91 [0.82, 0.95]  0.84 [0.74, 0.91]
+
+Overall by quant: Q8_0 210/225 (0.933), Q6_K 210/225 (0.933), Q5_K_M 211/225 (0.938), Q4_K_M 207/225 (0.920), Q3_K_M 206/225 (0.916)
+Overall by depth: 8K 353/375 (0.941), 16K 354/375 (0.944), 32K 337/375 (0.899)
+
+H1 paired test vs Q8_0 (items = depth x fact, 45 items; per-item accuracy over 5 seeds)
+ quant  items  items_differing  mean_diff_vs_Q8_0  items_worse  items_better  p_wilcoxon  p_holm
+  Q6_K     45                3              0.000            2             1       1.000   1.000
+Q5_K_M     45                3              0.004            1             2       0.785   1.000
+Q4_K_M     45                5             -0.013            2             3       0.891   1.000
+Q3_K_M     45                8             -0.018            6             2       0.476   1.000
+
+Accuracy per fact (all depths and seeds)
+         position_band  target_position  Q8_0  Q6_K  Q5_K_M  Q4_K_M  Q3_K_M  all
+probe_id                                                                        
+f01              early             0.06  1.00  1.00    1.00    1.00    1.00 1.00
+f02              early             0.12  1.00  1.00    1.00    1.00    1.00 1.00
+f03              early             0.18  1.00  1.00    1.00    1.00    1.00 1.00
+f04              early             0.24  1.00  1.00    1.00    1.00    1.00 1.00
+f05              early             0.30  1.00  1.00    1.00    1.00    1.00 1.00
+f06                mid             0.38  1.00  1.00    1.00    1.00    1.00 1.00
+f07                mid             0.44  1.00  1.00    1.00    1.00    1.00 1.00
+f08                mid             0.50  0.33  0.47    0.20    0.13    0.53 0.33
+f09                mid             0.56  1.00  1.00    1.00    1.00    1.00 1.00
+f10                mid             0.62  1.00  1.00    1.00    1.00    1.00 1.00
+f11               late             0.70  1.00  1.00    1.00    1.00    1.00 1.00
+f12               late             0.76  1.00  1.00    1.00    1.00    1.00 1.00
+f13               late             0.82  1.00  1.00    1.00    1.00    1.00 1.00
+f14               late             0.88  0.67  0.53    0.87    0.67    0.33 0.61
+f15               late             0.94  1.00  1.00    1.00    1.00    0.87 0.97
+
+Conditional logistic regression stratified by fact; informative facts: ['f08', 'f14', 'f15']
+Odds ratios vs Q8_0 and vs 8K
+            coef    OR  OR_low  OR_high     p
+Q6_K       0.003 1.003   0.341    2.947 0.996
+Q5_K_M     0.153 1.165   0.395    3.437 0.782
+Q4_K_M    -0.449 0.638   0.217    1.875 0.414
+Q3_K_M    -0.599 0.549   0.186    1.620 0.277
+depth_16K  0.088 1.092   0.479    2.488 0.834
+depth_32K -1.409 0.244   0.103    0.580 0.001
+
+Trend: bits removed (0 = Q8_0 .. 5 = Q3_K_M) x log2(depth/8K); H3 = interaction term
+                         coef    OR  OR_low  OR_high     p
+bits_removed           -0.483 0.617   0.431    0.882 0.008
+log2depth              -1.706 0.182   0.071    0.464 0.000
+bits_removed:log2depth  0.346 1.413   1.080    1.849 0.012
+Note: seeds are treated as independent within a fact here; the paired item-level test above is the conservative check.
+
+==============================================================================
+PERSONA (full_v1): 225 judged trials, 22 repeats
+==============================================================================
+Flags: target absent 0, broke character 0
+
+Mean scores by quant x depth
+ quant  depth  n  score_knowledge  score_speech  score_traits  score_hallucination  score_distinctness  score_mean  response_tokens
+  Q8_0   8192 15             3.93          3.80          5.00                 5.00                5.00        4.55            59.07
+  Q8_0  16384 15             3.53          4.13          4.93                 4.87                5.00        4.49            79.87
+  Q8_0  32768 15             3.73          4.07          4.80                 4.67                5.00        4.45           115.27
+  Q6_K   8192 15             3.53          3.80          5.00                 4.53                5.00        4.37            90.07
+  Q6_K  16384 15             3.33          3.67          4.93                 4.60                5.00        4.31            84.33
+  Q6_K  32768 15             3.53          4.07          4.73                 4.73                4.87        4.39           119.53
+Q5_K_M   8192 15             4.20          3.73          4.93                 4.87                5.00        4.55            74.93
+Q5_K_M  16384 15             3.53          4.07          4.73                 4.73                5.00        4.41            74.80
+Q5_K_M  32768 15             3.87          3.33          4.93                 4.87                5.00        4.40           125.60
+Q4_K_M   8192 15             4.07          3.93          4.93                 4.87                4.80        4.52            68.53
+Q4_K_M  16384 15             3.80          4.20          4.80                 4.73                5.00        4.51            78.00
+Q4_K_M  32768 15             3.53          4.00          4.73                 4.87                5.00        4.43           123.40
+Q3_K_M   8192 15             4.07          3.87          4.93                 4.93                5.00        4.56            78.13
+Q3_K_M  16384 15             3.60          4.20          4.93                 4.80                5.00        4.51            67.13
+Q3_K_M  32768 15             3.40          3.73          4.60                 4.47                4.93        4.23           128.87
+
+Mean scores by quant
+ quant  n  score_knowledge  score_speech  score_traits  score_hallucination  score_distinctness  score_mean  response_tokens
+  Q8_0 45             3.73          4.00          4.91                 4.84                5.00        4.50            84.73
+  Q6_K 45             3.47          3.84          4.89                 4.62                4.96        4.36            97.98
+Q5_K_M 45             3.87          3.71          4.87                 4.82                5.00        4.45            91.78
+Q4_K_M 45             3.80          4.04          4.82                 4.82                4.93        4.48            89.98
+Q3_K_M 45             3.69          3.93          4.82                 4.73                4.98        4.43            91.38
+
+Mean scores by character
+character  n  score_knowledge  score_speech  score_traits  score_hallucination  score_distinctness  score_mean  response_tokens
+  brennic 75             3.43          3.73          4.84                 4.71                4.99        4.34            71.64
+     mira 75             4.47          3.61          4.83                 4.75                4.97        4.53           107.23
+    tobbe 75             3.24          4.37          4.92                 4.85                4.96        4.47            94.64
+
+Mean scores by depth
+ depth  n  score_knowledge  score_speech  score_traits  score_hallucination  score_distinctness  score_mean  response_tokens
+  8192 75             3.96          3.83          4.96                 4.84                4.96        4.51            74.15
+ 16384 75             3.56          4.05          4.87                 4.75                5.00        4.45            76.83
+ 32768 75             3.61          3.84          4.76                 4.72                4.96        4.38           122.53
+
+H2 score_mean: each quant vs Q8_0, Mann-Whitney U (Holm within per-depth / pooled sets)
+depth  quant  n  mean_Q8_0  mean_quant   diff  p_mannwhitney  p_holm
+   8K   Q6_K 15      4.547       4.373 -0.173          0.067   0.739
+   8K Q5_K_M 15      4.547       4.547  0.000          0.828   1.000
+   8K Q4_K_M 15      4.547       4.520 -0.027          0.619   1.000
+   8K Q3_K_M 15      4.547       4.560  0.013          0.983   1.000
+  16K   Q6_K 15      4.493       4.307 -0.187          0.099   0.993
+  16K Q5_K_M 15      4.493       4.413 -0.080          0.654   1.000
+  16K Q4_K_M 15      4.493       4.507  0.013          0.749   1.000
+  16K Q3_K_M 15      4.493       4.507  0.013          0.881   1.000
+  32K   Q6_K 15      4.453       4.387 -0.067          0.882   1.000
+  32K Q5_K_M 15      4.453       4.400 -0.053          0.566   1.000
+  32K Q4_K_M 15      4.453       4.427 -0.027          0.731   1.000
+  32K Q3_K_M 15      4.453       4.227 -0.227          0.050   0.604
+  all   Q6_K 45      4.498       4.356 -0.142          0.036   0.145
+  all Q5_K_M 45      4.498       4.453 -0.044          0.458   0.916
+  all Q4_K_M 45      4.498       4.484 -0.013          0.826   0.916
+  all Q3_K_M 45      4.498       4.431 -0.067          0.301   0.902
+
+H2 score_distinctness: each quant vs Q8_0, Mann-Whitney U (Holm within per-depth / pooled sets)
+depth  quant  n  mean_Q8_0  mean_quant   diff  p_mannwhitney  p_holm
+   8K   Q6_K 15      5.000       5.000  0.000            NaN   1.000
+   8K Q5_K_M 15      5.000       5.000  0.000            NaN   1.000
+   8K Q4_K_M 15      5.000       4.800 -0.200          0.079   0.951
+   8K Q3_K_M 15      5.000       5.000  0.000            NaN   1.000
+  16K   Q6_K 15      5.000       5.000  0.000            NaN   1.000
+  16K Q5_K_M 15      5.000       5.000  0.000            NaN   1.000
+  16K Q4_K_M 15      5.000       5.000  0.000            NaN   1.000
+  16K Q3_K_M 15      5.000       5.000  0.000            NaN   1.000
+  32K   Q6_K 15      5.000       4.867 -0.133          0.164   1.000
+  32K Q5_K_M 15      5.000       5.000  0.000            NaN   1.000
+  32K Q4_K_M 15      5.000       5.000  0.000            NaN   1.000
+  32K Q3_K_M 15      5.000       4.933 -0.067          0.351   1.000
+  all   Q6_K 45      5.000       4.956 -0.044          0.160   0.479
+  all Q5_K_M 45      5.000       5.000  0.000            NaN   1.000
+  all Q4_K_M 45      5.000       4.933 -0.067          0.082   0.328
+  all Q3_K_M 45      5.000       4.978 -0.022          0.328   0.656
+
+Trend OLS score_mean ~ bits_removed (0 = Q8_0 .. 5) * log2(depth/8K), SEs clustered by item (depth x character)
+                        Coef.  Std.Err.      z  P>|z|  [0.025  0.975]
+Intercept               4.462     0.087 51.326  0.000   4.291   4.632
+bits_removed            0.017     0.012  1.394  0.163  -0.007   0.041
+log2depth              -0.006     0.061 -0.104  0.917  -0.125   0.112
+bits_removed:log2depth -0.021     0.011 -1.901  0.057  -0.043   0.001
+
+Length bias: Spearman(response tokens, score_mean) = -0.001 (p = 0.986)
+Mean persona response tokens by quant: Q8_0 84.7, Q6_K 98.0, Q5_K_M 91.8, Q4_K_M 90.0, Q3_K_M 91.4
+Trend model with response tokens as covariate:
+                        Coef.  Std.Err.      z  P>|z|  [0.025  0.975]
+Intercept               4.446     0.109 40.742  0.000   4.232   4.660
+bits_removed            0.017     0.012  1.379  0.168  -0.007   0.041
+log2depth              -0.012     0.068 -0.177  0.859  -0.145   0.121
+bits_removed:log2depth -0.021     0.011 -1.908  0.056  -0.043   0.001
+response_tokens         0.000     0.001  0.263  0.793  -0.002   0.002
+
+==============================================================================
+JUDGE VALIDATION
+==============================================================================
+Persona judge self-consistency (re-judged in a fresh session)
+        criterion  n  exact  within_1  kappa_qw  mean_abs_diff  spearman
+        knowledge 22  0.773     1.000     0.879            NaN       NaN
+           speech 22  0.818     1.000     0.844            NaN       NaN
+           traits 22  0.864     1.000     0.680            NaN       NaN
+    hallucination 22  0.909     1.000     0.890            NaN       NaN
+     distinctness 22  0.955     1.000     0.645            NaN       NaN
+mean (5 criteria) 22    NaN       NaN       NaN          0.100     0.877
+Recall adjudicator vs human: no human overrides yet
