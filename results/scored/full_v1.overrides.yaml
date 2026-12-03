@@ -1,0 +1,249 @@
+Q3_K_M|caravan|16384|main|1|f14:
+  correct: false
+  note: human validation 4B14DA
+Q3_K_M|caravan|16384|main|2|f08:
+  correct: false
+  note: human validation 7B7F15
+Q3_K_M|caravan|16384|main|3|f08:
+  correct: false
+  note: human validation B055C1
+Q3_K_M|caravan|16384|main|4|f15:
+  correct: false
+  note: human validation 5B6D34
+Q3_K_M|caravan|32768|main|1|f14:
+  correct: false
+  note: human validation 8BA0CF
+Q3_K_M|caravan|32768|main|1|f15:
+  correct: false
+  note: human validation 783788
+Q3_K_M|caravan|32768|main|2|f14:
+  correct: false
+  note: human validation 345186
+Q3_K_M|caravan|32768|main|3|f08:
+  correct: false
+  note: human validation A265F2
+Q3_K_M|caravan|32768|main|3|f14:
+  correct: false
+  note: human validation DC9B7E
+Q3_K_M|caravan|32768|main|5|f08:
+  correct: false
+  note: human validation B17B05
+Q3_K_M|caravan|32768|main|5|f14:
+  correct: false
+  note: human validation 52E5C9
+Q3_K_M|caravan|8192|main|1|f14:
+  correct: false
+  note: human validation 0DF75C
+Q3_K_M|caravan|8192|main|2|f08:
+  correct: false
+  note: human validation 1600DE
+Q3_K_M|caravan|8192|main|2|f14:
+  correct: false
+  note: human validation 60B6BC
+Q3_K_M|caravan|8192|main|3|f08:
+  correct: false
+  note: human validation 47DC9B
+Q3_K_M|caravan|8192|main|3|f14:
+  correct: false
+  note: human validation DAFA8F
+Q3_K_M|caravan|8192|main|4|f14:
+  correct: false
+  note: human validation 02A520
+Q3_K_M|caravan|8192|main|5|f08:
+  correct: false
+  note: human validation 42A047
+Q3_K_M|caravan|8192|main|5|f14:
+  correct: false
+  note: human validation 8B52B9
+Q4_K_M|caravan|16384|main|1|f08:
+  correct: false
+  note: human validation 755A28
+Q4_K_M|caravan|16384|main|2|f08:
+  correct: false
+  note: human validation 321CF4
+Q4_K_M|caravan|16384|main|3|f08:
+  correct: false
+  note: human validation EC9392
+Q4_K_M|caravan|16384|main|5|f08:
+  correct: false
+  note: human validation 2E59E9
+Q4_K_M|caravan|32768|main|1|f08:
+  correct: false
+  note: human validation 321223
+Q4_K_M|caravan|32768|main|1|f14:
+  correct: false
+  note: human validation E0E03E
+Q4_K_M|caravan|32768|main|1|f15:
+  correct: true
+  note: 'human validation 55159D: Mispelled, but obviously the intended answer'
+Q4_K_M|caravan|32768|main|2|f08:
+  correct: false
+  note: human validation A609BB
+Q4_K_M|caravan|32768|main|2|f14:
+  correct: false
+  note: human validation 9ED2F5
+Q4_K_M|caravan|32768|main|3|f08:
+  correct: false
+  note: human validation 4022CF
+Q4_K_M|caravan|32768|main|3|f14:
+  correct: false
+  note: human validation 98DEC9
+Q4_K_M|caravan|32768|main|4|f14:
+  correct: true
+  note: human validation 023172
+Q4_K_M|caravan|32768|main|5|f08:
+  correct: false
+  note: human validation 46CD65
+Q4_K_M|caravan|32768|main|5|f14:
+  correct: false
+  note: human validation EA6E3B
+Q4_K_M|caravan|8192|main|1|f08:
+  correct: false
+  note: human validation 1452AB
+Q4_K_M|caravan|8192|main|2|f08:
+  correct: false
+  note: human validation 8B0C59
+Q4_K_M|caravan|8192|main|3|f08:
+  correct: false
+  note: human validation F8D25C
+Q4_K_M|caravan|8192|main|4|f08:
+  correct: false
+  note: human validation A76CF3
+Q4_K_M|caravan|8192|main|4|f14:
+  correct: false
+  note: human validation 4E4850
+Q4_K_M|caravan|8192|main|5|f08:
+  correct: false
+  note: human validation 08E2F5
+Q5_K_M|caravan|16384|main|1|f08:
+  correct: false
+  note: human validation F6F8EB
+Q5_K_M|caravan|16384|main|2|f08:
+  correct: false
+  note: human validation 2C03C9
+Q5_K_M|caravan|16384|main|3|f08:
+  correct: false
+  note: human validation 7C5B36
+Q5_K_M|caravan|16384|main|4|f08:
+  correct: false
+  note: human validation B91DB4
+Q5_K_M|caravan|16384|main|5|f08:
+  correct: false
+  note: human validation EF2A04
+Q5_K_M|caravan|32768|main|1|f08:
+  correct: false
+  note: human validation 648290
+Q5_K_M|caravan|32768|main|2|f08:
+  correct: false
+  note: human validation 407742
+Q5_K_M|caravan|32768|main|3|f08:
+  correct: false
+  note: human validation 888CA5
+Q5_K_M|caravan|32768|main|3|f14:
+  correct: false
+  note: human validation F3FF75
+Q5_K_M|caravan|32768|main|4|f08:
+  correct: false
+  note: human validation 20D7A9
+Q5_K_M|caravan|32768|main|5|f08:
+  correct: false
+  note: human validation 78C29B
+Q5_K_M|caravan|8192|main|4|f08:
+  correct: false
+  note: human validation AAD86A
+Q5_K_M|caravan|8192|main|5|f08:
+  correct: false
+  note: human validation D4E4A9
+Q5_K_M|caravan|8192|main|5|f14:
+  correct: false
+  note: human validation 2E52D1
+Q6_K|caravan|16384|main|1|f08:
+  correct: false
+  note: human validation 181DA8
+Q6_K|caravan|16384|main|2|f08:
+  correct: false
+  note: human validation A02FAF
+Q6_K|caravan|16384|main|3|f08:
+  correct: false
+  note: human validation B9C587
+Q6_K|caravan|32768|main|1|f08:
+  correct: false
+  note: human validation B39ABA
+Q6_K|caravan|32768|main|1|f14:
+  correct: false
+  note: human validation C756D8
+Q6_K|caravan|32768|main|2|f08:
+  correct: false
+  note: human validation 9B2141
+Q6_K|caravan|32768|main|2|f14:
+  correct: false
+  note: human validation 592708
+Q6_K|caravan|32768|main|3|f08:
+  correct: false
+  note: human validation D76113
+Q6_K|caravan|32768|main|3|f14:
+  correct: false
+  note: human validation 2711B7
+Q6_K|caravan|32768|main|4|f08:
+  correct: false
+  note: human validation 675521
+Q6_K|caravan|32768|main|4|f14:
+  correct: false
+  note: human validation 347359
+Q6_K|caravan|32768|main|5|f08:
+  correct: false
+  note: human validation 390234
+Q6_K|caravan|8192|main|2|f14:
+  correct: false
+  note: human validation BAB328
+Q6_K|caravan|8192|main|3|f14:
+  correct: false
+  note: human validation F1F9D4
+Q6_K|caravan|8192|main|4|f14:
+  correct: false
+  note: human validation 25398B
+Q8_0|caravan|16384|main|1|f08:
+  correct: false
+  note: human validation 9D9E48
+Q8_0|caravan|16384|main|2|f08:
+  correct: false
+  note: human validation 89838D
+Q8_0|caravan|16384|main|3|f08:
+  correct: false
+  note: human validation F28116
+Q8_0|caravan|16384|main|4|f08:
+  correct: false
+  note: human validation 7F54EA
+Q8_0|caravan|16384|main|5|f08:
+  correct: false
+  note: human validation 30DBE6
+Q8_0|caravan|32768|main|1|f08:
+  correct: false
+  note: human validation B7B465
+Q8_0|caravan|32768|main|1|f14:
+  correct: false
+  note: human validation CE312D
+Q8_0|caravan|32768|main|2|f08:
+  correct: false
+  note: human validation 696766
+Q8_0|caravan|32768|main|2|f14:
+  correct: false
+  note: human validation C930AF
+Q8_0|caravan|32768|main|3|f08:
+  correct: false
+  note: human validation 032C95
+Q8_0|caravan|32768|main|3|f14:
+  correct: false
+  note: human validation 4829EB
+Q8_0|caravan|32768|main|4|f08:
+  correct: false
+  note: human validation DB73F2
+Q8_0|caravan|32768|main|5|f08:
+  correct: false
+  note: human validation FBFC1C
+Q8_0|caravan|8192|main|2|f14:
+  correct: false
+  note: human validation 1807B4
+Q8_0|caravan|8192|main|3|f14:
+  correct: false
+  note: human validation 91E788

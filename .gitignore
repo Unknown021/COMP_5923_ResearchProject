@@ -16,3 +16,6 @@ Thumbs.db
 
 # llama-server logs
 logs/
+
+# LibreOffice lock files
+.~lock.*#

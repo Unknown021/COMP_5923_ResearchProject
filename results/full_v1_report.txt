@@ -2,7 +2,7 @@
 ==============================================================================
 RECALL (full_v1)
 ==============================================================================
-Score sources: auto=1267, adjudicator=83
+Score sources: auto=1267, override=83
 Main-condition trials flagged for adjudication: 83; adjudicator ruled correct: 2
 
 Control (no facts, no cards; Q8_0): 0/225 correct
@@ -114,6 +114,15 @@ Mean scores by depth
  16384 75             3.56          4.05          4.87                 4.75                5.00        4.45            76.83
  32768 75             3.61          3.84          4.76                 4.72                4.96        4.38           122.53
 
+Score distribution per criterion, share at 5, and eta^2 (share of variance explained) by factor
+    criterion  1  2   3  4   5  share_at_5  mean    sd  eta2_quant  eta2_character  eta2_depth
+    knowledge  0  7 102 65  51       0.227 3.711 0.851       0.026           0.404       0.044
+       speech  3  0  68 98  56       0.249 3.907 0.816       0.021           0.168       0.016
+       traits  0  0   6 19 200       0.889 4.862 0.416       0.007           0.010       0.039
+hallucination  0  0  11 30 184       0.818 4.769 0.526       0.025           0.014       0.010
+ distinctness  0  0   0  6 219       0.973 4.973 0.161       0.026           0.005       0.014
+score_mean: range 3.2-5.0, 87% of trials in [4.2, 4.8], 2 at 5.0
+
 H2 score_mean: each quant vs Q8_0, Mann-Whitney U (Holm within per-depth / pooled sets)
 depth  quant  n  mean_Q8_0  mean_quant   diff  p_mannwhitney  p_holm
    8K   Q6_K 15      4.547       4.373 -0.173          0.067   0.739
@@ -152,6 +161,44 @@ depth  quant  n  mean_Q8_0  mean_quant   diff  p_mannwhitney  p_holm
   all Q4_K_M 45      5.000       4.933 -0.067          0.082   0.328
   all Q3_K_M 45      5.000       4.978 -0.022          0.328   0.656
 
+H2 score_knowledge: each quant vs Q8_0, Mann-Whitney U (Holm within per-depth / pooled sets)
+depth  quant  n  mean_Q8_0  mean_quant   diff  p_mannwhitney  p_holm
+   8K   Q6_K 15      3.933       3.533 -0.400          0.238   1.000
+   8K Q5_K_M 15      3.933       4.200  0.267          0.403   1.000
+   8K Q4_K_M 15      3.933       4.067  0.133          0.630   1.000
+   8K Q3_K_M 15      3.933       4.067  0.133          0.676   1.000
+  16K   Q6_K 15      3.533       3.333 -0.200          0.492   1.000
+  16K Q5_K_M 15      3.533       3.533  0.000          1.000   1.000
+  16K Q4_K_M 15      3.533       3.800  0.267          0.397   1.000
+  16K Q3_K_M 15      3.533       3.600  0.067          0.874   1.000
+  32K   Q6_K 15      3.733       3.533 -0.200          0.439   1.000
+  32K Q5_K_M 15      3.733       3.867  0.133          0.737   1.000
+  32K Q4_K_M 15      3.733       3.533 -0.200          0.477   1.000
+  32K Q3_K_M 15      3.733       3.400 -0.333          0.254   1.000
+  all   Q6_K 45      3.733       3.467 -0.267          0.113   0.451
+  all Q5_K_M 45      3.733       3.867  0.133          0.458   1.000
+  all Q4_K_M 45      3.733       3.800  0.067          0.695   1.000
+  all Q3_K_M 45      3.733       3.689 -0.044          0.805   1.000
+
+H2 score_speech: each quant vs Q8_0, Mann-Whitney U (Holm within per-depth / pooled sets)
+depth  quant  n  mean_Q8_0  mean_quant   diff  p_mannwhitney  p_holm
+   8K   Q6_K 15      3.800       3.800  0.000          0.857   1.000
+   8K Q5_K_M 15      3.800       3.733 -0.067          0.876   1.000
+   8K Q4_K_M 15      3.800       3.933  0.133          0.595   1.000
+   8K Q3_K_M 15      3.800       3.867  0.067          0.721   1.000
+  16K   Q6_K 15      4.133       3.667 -0.467          0.133   1.000
+  16K Q5_K_M 15      4.133       4.067 -0.067          0.790   1.000
+  16K Q4_K_M 15      4.133       4.200  0.067          0.859   1.000
+  16K Q3_K_M 15      4.133       4.200  0.067          0.824   1.000
+  32K   Q6_K 15      4.067       4.067  0.000          0.737   1.000
+  32K Q5_K_M 15      4.067       3.333 -0.733          0.008   0.096
+  32K Q4_K_M 15      4.067       4.000 -0.067          0.527   1.000
+  32K Q3_K_M 15      4.067       3.733 -0.333          0.243   1.000
+  all   Q6_K 45      4.000       3.844 -0.156          0.255   0.764
+  all Q5_K_M 45      4.000       3.711 -0.289          0.086   0.343
+  all Q4_K_M 45      4.000       4.044  0.044          0.979   1.000
+  all Q3_K_M 45      4.000       3.933 -0.067          0.684   1.000
+
 Trend OLS score_mean ~ bits_removed (0 = Q8_0 .. 5) * log2(depth/8K), SEs clustered by item (depth x character)
                         Coef.  Std.Err.      z  P>|z|  [0.025  0.975]
 Intercept               4.462     0.087 51.326  0.000   4.291   4.632
@@ -180,4 +227,21 @@ Persona judge self-consistency (re-judged in a fresh session)
     hallucination 22  0.909     1.000     0.890            NaN       NaN
      distinctness 22  0.955     1.000     0.645            NaN       NaN
 mean (5 criteria) 22    NaN       NaN       NaN          0.100     0.877
-Recall adjudicator vs human: no human overrides yet
+Recall adjudicator vs human: 100% agreement on 83 trials
+
+Persona judge vs human (author, blind to judge scores, level and depth; 45 items, one per level x depth x character)
+        criterion  n  exact  within_1  kappa_qw  mean_human  mean_judge  human_higher  judge_higher  mean_abs_diff  spearman
+        knowledge 45  0.222     0.556     0.125       4.733       3.733            32             3            NaN       NaN
+           speech 45  0.333     0.844     0.394       4.600       3.867            29             1            NaN       NaN
+           traits 45  0.889     1.000     0.596       4.956       4.844             5             0            NaN       NaN
+    hallucination 45  0.733     0.911     0.155       4.911       4.667            11             1            NaN       NaN
+     distinctness 45  1.000     1.000       NaN       5.000       5.000             0             0            NaN       NaN
+mean (5 criteria) 45    NaN       NaN       NaN       4.840       4.422            40             2          0.489     0.428
+Mean persona score by quant, both raters on the same items (descriptive only)
+        human_mean  judge_mean
+quant                         
+Q8_0         4.911       4.422
+Q6_K         4.578       4.444
+Q5_K_M       4.778       4.333
+Q4_K_M       4.978       4.556
+Q3_K_M       4.956       4.356

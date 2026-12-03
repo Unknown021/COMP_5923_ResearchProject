@@ -155,6 +155,20 @@ def persona_summary(first, by):
     return t
 
 
+def persona_distribution(first):
+    """Counts of each score per criterion, share at the maximum, and eta^2 for quant, character, depth."""
+    rows = []
+    for c in CRITERIA:
+        s = first[f"score_{c}"]
+        counts = s.value_counts().reindex(range(1, 6), fill_value=0)
+        total = ((s - s.mean()) ** 2).sum()
+        eta = {f"eta2_{g}": ((first.groupby(g)[f"score_{c}"].transform("mean") - s.mean()) ** 2).sum() / total
+               for g in ("quant", "character", "depth")}
+        rows.append({"criterion": c, **{str(k): int(v) for k, v in counts.items()},
+                     "share_at_5": (s == 5).mean(), "mean": s.mean(), "sd": s.std(), **eta})
+    return pd.DataFrame(rows)
+
+
 def persona_tests(first, measure):
     rows = []
     for depth in [*sorted(first["depth"].unique()), "all"]:
@@ -383,7 +397,16 @@ def run(cfg):
     print("\nMean scores by character\n" + persona_summary(first, ("character",)).to_string(index=False))
     print("\nMean scores by depth\n" + persona_summary(first, ("depth",)).to_string(index=False))
 
-    for measure in ("score_mean", "score_distinctness"):
+    dist = persona_distribution(first)
+    print("\nScore distribution per criterion, share at 5, and eta^2 (share of variance explained) by factor")
+    print(dist.to_string(index=False, float_format=fmt))
+    dist.to_csv(out_dir / f"{run_name}_persona_distribution.csv", index=False)
+    band = first["score_mean"].between(4.2, 4.8).mean()
+    print(f"score_mean: range {first['score_mean'].min():.1f}-{first['score_mean'].max():.1f}, "
+          f"{band:.0%} of trials in [4.2, 4.8], {int((first['score_mean'] == 5).sum())} at 5.0")
+
+    # knowledge and speech are the two criteria off the ceiling, so they are also tested on their own
+    for measure in ("score_mean", "score_distinctness", "score_knowledge", "score_speech"):
         pt = persona_tests(first, measure)
         print(f"\nH2 {measure}: each quant vs Q8_0, Mann-Whitney U (Holm within per-depth / pooled sets)")
         print(pt.to_string(index=False, float_format=fmt))
@@ -412,6 +435,19 @@ def run(cfg):
               f"agreement on {len(both)} trials")
     else:
         print("Recall adjudicator vs human: no human overrides yet")
+
+    from human_validation import persona_agreement  # imports this module; import here to avoid a cycle
+    human = persona_agreement(cfg)
+    if human is None:
+        print("Persona judge vs human: no grading workbook yet")
+    else:
+        m, table, by_quant = human
+        print(f"\nPersona judge vs human (author, blind to judge scores, level and depth; {len(m)} items,"
+              " one per level x depth x character)")
+        print(table.to_string(index=False, float_format=fmt))
+        print("Mean persona score by quant, both raters on the same items (descriptive only)")
+        print(by_quant.to_string(float_format=fmt))
+        table.to_csv(out_dir / f"{run_name}_persona_human_agreement.csv", index=False)
 
 
 def main():
